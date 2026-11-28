@@ -1,0 +1,1698 @@
+{
+ "snapshot": "2026-11-28",
+ "source_notebook": null,
+ "fetched_by": "live NewsAPI fetch",
+ "articles": {
+  "business": [
+   {
+    "source": {
+     "id": "bloomberg",
+     "name": "Bloomberg"
+    },
+    "author": "Rita Nazareth",
+    "title": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
+    "description": "Wall Street wrapped up a chaotic week with stocks climbing as a rebound in the artificial-intelligence trade gathered pace, reducing demand for Treasuries and haven currencies.",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/asian-stock-futures-signal-gains-oil-climbs-again-markets-wrap",
+    "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iOdOvMMd6jsQ/v0/1200x800.jpg",
+    "publishedAt": "2026-11-27T18:04:30Z",
+    "content": "Wall Street wrapped up a chaotic week with stocks climbing as a rebound in the artificial-intelligence trade gathered pace, reducing demand for Treasuries and haven currencies.\r\nThe AI revival sent t\u2026 [+198 chars]"
+   },
+   {
+    "source": {
+     "id": "nbc-news",
+     "name": "NBC News"
+    },
+    "author": "Ashley Morris",
+    "title": "23+ best deals happening right now during Walmart\u2019s Black Friday sale - NBC News",
+    "description": "Walmart\u2019s Black Friday sale is happening now, and we found the best deals. Find savings starting at $14  on Shark, Beats, Nespresso and more.",
+    "url": "https://www.nbcnews.com/select/shopping/walmart-black-friday-deals-2026-rcna611473",
+    "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261127-BF-walmart-kb-social-V1-cbcde1.png",
+    "publishedAt": "2026-11-27T15:30:57Z",
+    "content": "Black Friday is officially here, and Walmart is currently offeringsome of its lowest prices of the year across categories. Top deals include discounts on Shark hair tools, Beats headphones, Nespresso\u2026 [+9408 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Fox Business"
+    },
+    "author": "Eric Revell",
+    "title": "Are tech founders and CEOs 'too big to fail?' Jensen Huang\u2019s Nvidia return sparks debate - Fox Business",
+    "description": "Jensen Huang's return as Nvidia CEO just 11 days after resigning spotlights \"key-man risk\" and what experts call a lack of succession planning at Big Tech.",
+    "url": "https://www.foxbusiness.com/markets/tech-founders-too-big-fail-jensen-huangs-nvidia-return-sparks-debate",
+    "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/former-nvidia-ceo-jensen-huang-statement.jpg?ve=1&tl=1",
+    "publishedAt": "2026-11-27T15:06:00Z",
+    "content": "The return of Jensen Huang as Nvidia CEO less than two weeks after his resignation is raising questions over whether co-founders and leaders of major tech companies are being viewed as \"too big to fa\u2026 [+4689 chars]"
+   },
+   {
+    "source": {
+     "id": "nbc-news",
+     "name": "NBC News"
+    },
+    "author": "Mili Godio",
+    "title": "Black Friday shopping on a budget? These deals are all under $50 - NBC News",
+    "description": "We found affordable Black Friday deals under $50 on top-rated products, home essentials and gift ideas.",
+    "url": "https://www.nbcnews.com/select/shopping/black-friday-2026-deals-under-50-rcna611475",
+    "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261127-BF-under-50-kb-social-V1-6c8d39.png",
+    "publishedAt": "2026-11-27T14:16:34Z",
+    "content": "Black Friday is officially here, and retailers are discounting thousands of items under $50. Some of the top deals right now include everyday essentials, gift-worthy finds and things you may have bee\u2026 [+10029 chars]"
+   },
+   {
+    "source": {
+     "id": "the-hill",
+     "name": "The Hill"
+    },
+    "author": "Tara Suter",
+    "title": "Hackers break into US Air Force cloud computing platform: Report - The Hill",
+    "description": "Hackers breached the Air Force\u2019s main cloud computing platform in recent weeks, risking sensitive data, according to a new report from Reuters, the latest in a string of cyber incidents and outages at government agencies. Reuters reported Friday that accordin\u2026",
+    "url": "https://thehill.com/policy/defense/6245197-air-force-cloud-one-hack/",
+    "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP040816029637-e1789662109447.jpg?w=1280",
+    "publishedAt": "2026-11-27T13:54:00Z",
+    "content": "Skip to content\r\nHackers breached the Air Force\u2019s main cloud computing platform in recent weeks, risking sensitive data, according to a new report from Reuters, the latest in a string of cyber incide\u2026 [+2291 chars]"
+   },
+   {
+    "source": {
+     "id": "the-wall-street-journal",
+     "name": "The Wall Street Journal"
+    },
+    "author": "WSJ",
+    "title": "France Slips Into Recession as Exports Sag - WSJ",
+    "description": null,
+    "url": "https://www.wsj.com/world/europe/french-economy-slips-into-recession-as-exports-sag-47e934c5",
+    "urlToImage": null,
+    "publishedAt": "2026-11-27T13:39:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": "the-wall-street-journal",
+     "name": "The Wall Street Journal"
+    },
+    "author": "WSJ",
+    "title": "Allstate Joins Growing List of Companies Hit by Tech Outages - WSJ",
+    "description": null,
+    "url": "https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488",
+    "urlToImage": null,
+    "publishedAt": "2026-11-27T12:48:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Newsnationnow.com"
+    },
+    "author": "Tatiana Carter",
+    "title": "Pregnant inmate escapes custody during Whataburger stop in New Mexico - NewsNation",
+    "description": "Taylor was not restrained because of her pregnancy.",
+    "url": "https://www.newsnationnow.com/crime/pregnant-inmate-escapes-rebecca-taylor/",
+    "urlToImage": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/11/Untitled-August-23-2026-at-23.27.37-5-Exclusive-Bug-28.png?w=1280",
+    "publishedAt": "2026-11-27T12:45:33Z",
+    "content": "(NewsNation) A pregnant inmate drove off in a New Mexico corrections vehicle Wednesday while the officers escorting her stopped at a Whataburger, authorities said.\r\nRebecca Taylor, 26, was being take\u2026 [+1202 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "CNBC"
+    },
+    "author": "Deena Zaidi",
+    "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow - CNBC",
+    "description": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
+    "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+    "urlToImage": "https://image.cnbcfm.com/api/v1/image/100825740-157559755r.jpg?v=1538672772&w=1920&h=1080",
+    "publishedAt": "2026-11-27T12:06:17Z",
+    "content": "The S&amp;P 500 fell into a correction on Nov. 20 for the first time since April 2025 as stocks pulled back sharply from October's record highs. \r\nThe market correction, defined as a 10% decline from\u2026 [+3070 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Yahoo Entertainment"
+    },
+    "author": "Andy Lin, Mackenzie Hawkins and Kari Lindberg",
+    "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang - Yahoo Finance",
+    "description": "A pair of Chinese firms installed Nvidia Corp.\u2019s powerful Blackwell semiconductors in a Shanghai data center linked to Alice Huang, the woman at the heart of...",
+    "url": "https://finance.yahoo.com/technology/articles/nvidia-blackwell-chips-turn-china-114546617.html",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/55ab1c1bba56bd928f38e767c91fa3cdd60e0a13711a15af22cac8b98ca436d5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2Fe0b59da1aa7ecda3fc907e68028c0a33.jpg_up.jpg",
+    "publishedAt": "2026-11-27T11:45:46Z",
+    "content": "(Bloomberg) -- A pair of Chinese firms installed Nvidia Corp.'s powerful Blackwell semiconductors in a Shanghai data center linked to Alice Huang, the woman at the heart of a controversy surrounding \u2026 [+8873 chars]"
+   },
+   {
+    "source": {
+     "id": "axios",
+     "name": "Axios"
+    },
+    "author": "Courtenay Brown",
+    "title": "America's new bargain hunt - Axios",
+    "description": "Consumer spending has remained resilient,  but households also appear to be trading down, hunting for deals.",
+    "url": "https://www.axios.com/2026/11/27/consumer-spending-cheap-retail",
+    "urlToImage": "https://images.axios.com/LuTgU1a-uDRqED3S06t0K7Wh6JI=/0x0:1920x1080/1366x768/2026/05/21/1779379718248.jpeg",
+    "publishedAt": "2026-11-27T11:32:45Z",
+    "content": "What they're saying: \"Busy families are watching their budgets and being thoughtful about where they spend,\" Target CEO Michael Fiddelke said last week.\r\n<ul><li>Kohl's CFO Jill Timm said earlier thi\u2026 [+2364 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "CNBC"
+    },
+    "author": "Laya Neelakandan",
+    "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday - CNBC",
+    "description": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
+    "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+    "urlToImage": "https://image.cnbcfm.com/api/v1/image/108548604-1794349959300-gettyimages-2304504774-anotherday36809902_nb5fdvlx.jpeg?v=1795623957&w=1920&h=1080",
+    "publishedAt": "2026-11-27T11:00:01Z",
+    "content": "Economic headwinds have made consumers more cautious but new data and reports from retailers are painting a picture of robust holiday spending through Black Friday and beyond.\r\nThe macroeconomic envi\u2026 [+6693 chars]"
+   },
+   {
+    "source": {
+     "id": "business-insider",
+     "name": "Business Insider"
+    },
+    "author": "Thibault Spirlet",
+    "title": "The AI apocalypse believers putting their money where their fears are - Business Insider",
+    "description": "AI safety experts shared how they're rethinking retirement, savings, and investments as they fear AI could wipe out humanity in the next decades.",
+    "url": "https://www.businessinsider.com/ai-apocalypse-fears-changing-how-researchers-save-invest-retirement-2026-11#article",
+    "urlToImage": "https://i.insider.com/6b0966fd0b69407d788a7124?width=1200&format=jpeg",
+    "publishedAt": "2026-11-27T10:45:00Z",
+    "content": "Adam Gleave, CEO of AI alignment research nonprofit FAR.AI, estimates a 15% chance of an AI-driven catastrophe or human extinction over the next several decades, including a 5% chance within the next\u2026 [+907 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Abcnews.com"
+    },
+    "author": "ABC News - Breaking News, Latest News and Videos",
+    "title": "'GMA' Deals & Steals for Black Friday - ABC News - Breaking News, Latest News and Videos",
+    "description": null,
+    "url": "https://abcnews.com/GMA/Shop/gma-deals-steals-black-friday/story?id\\\\u003d138385185",
+    "urlToImage": null,
+    "publishedAt": "2026-11-27T10:26:55Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": "al-jazeera-english",
+     "name": "Al Jazeera English"
+    },
+    "author": "Al Jazeera Staff",
+    "title": "Why does Elon Musk want to put a million satellite data centres in space? - Al Jazeera",
+    "description": "The US FCC authorised the plan on Wednesday, calling it a first in the history of the country.",
+    "url": "https://www.aljazeera.com/news/2026/11/27/why-does-elon-musk-want-to-put-a-million-satellite-data-centres-in-space",
+    "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0940a4-1795768484.jpg?resize=1920%2C1440",
+    "publishedAt": "2026-11-27T10:24:40Z",
+    "content": "SpaceX founder and billionaire Elon Musks plan to launch a million satellites was approved this week by the United States, as controversy over data centres needed to drive the artificial intelligence\u2026 [+4769 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NPR"
+    },
+    "author": "Alina Selyukh",
+    "title": "Can luxury save Macy\u2019s? - NPR",
+    "description": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself \u2014 as a higher-end destination.",
+    "url": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
+    "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6192x3483+0+323/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fce%2F42%2Fe92e56684604ba12db67369743e2%2Fgettyimages-2305985820.jpg",
+    "publishedAt": "2026-11-27T10:01:00Z",
+    "content": "Sign up for alerts on breaking news and exclusive reporting from NPR\r\nLeaving the Macy's flagship store in New York, the Niesig family visiting from Germany sizes up their loot: a pair of sweatpants \u2026 [+5626 chars]"
+   }
+  ],
+  "entertainment": [
+   {
+    "source": {
+     "id": "mashable",
+     "name": "Mashable"
+    },
+    "author": "Christina Buff",
+    "title": "Best Black Friday streaming deals on Paramount+, Apple TV, HBO Max - Mashable",
+    "description": "The Apple TV, HBO Max, Peacock, and Disney+ Black Friday deals are surprisingly good.",
+    "url": "https://mashable.com/entertainment/black-friday-best-streaming-deals-2026",
+    "urlToImage": "https://helios-i.mashable.com/imagery/articles/050niULV7pPGKO1PdQfAEJy/hero-image.fill.size_1200x675.v1795763163.png",
+    "publishedAt": "2026-11-27T18:47:49Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "The-independent.com"
+    },
+    "author": "Ellie Muir",
+    "title": "Donald Trump Jr. rages over Netflix\u2019s NSFW Hunting Wives teaser - The Independent",
+    "description": "President\u2019s son took issue with video promoting the second season of the steamy murder mystery series",
+    "url": "https://www.the-independent.com/arts-entertainment/tv/news/donald-trump-jr-netflix-hunting-wives-thanksgiving-b3092947.html",
+    "urlToImage": "https://static.the-independent.com/2026/11/27/16/24/MixCollage-27-Nov-2026-11-39-AM-9622.jpg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
+    "publishedAt": "2026-11-27T17:13:00Z",
+    "content": "Donald Trump Jr. is not a fan of Netflixs streamy promo video for the murder mystery series TheHunting Wives.\r\nOn Thursday, the streamer posted a clip featuring characters Sophie (Pitch Perfects Brit\u2026 [+2164 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Variety"
+    },
+    "author": "Ellise Shafer",
+    "title": "Denis Villeneuve Disappointed Dune 3, Avengers Doomsday Release Same Day - Variety",
+    "description": "Denis Villeneuve has revealed he was \"deeply disappointed\" to find out that \"Dune 3\" would premiere on the same day as \"Avengers: Doomsday.\"",
+    "url": "https://variety.com/2026/film/global/denis-villeneuve-disappointed-dune-3-avengers-doomsday-release-same-day-1236959503/",
+    "urlToImage": "https://variety.com/wp-content/uploads/2026/11/dune-doomsday.jpg?w=1000&h=563&crop=1",
+    "publishedAt": "2026-11-27T16:22:00Z",
+    "content": "Denis Villeneuve is not exactly thrilled that \u201cDune: Part Three\u201d will be going head to head with \u201cAvengers: Doomsday\u201d at the box office. \r\nBoth blockbusters will hit theaters on Dec. 18, paving the w\u2026 [+2871 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "BBC News"
+    },
+    "author": null,
+    "title": "Police look for more than 100 gig-goers to help Co-op Live probe - BBC",
+    "description": "Rap fans say people were \"choking\" and \"coughing up blood\" towards the end of Don Toliver's gig.",
+    "url": "https://www.bbc.com/news/articles/c8wy5vnpggnpo",
+    "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/f39f/live/f13ad370-ea7a-11f1-9888-1b7e4a7a7390.png",
+    "publishedAt": "2026-11-27T16:00:39Z",
+    "content": "North West Ambulance Service said it had deployed crews, including its Hazardous Area Response Team, who carried out decontamination \"as a precaution\"."
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Page Six"
+    },
+    "author": "Chris Rogers",
+    "title": "Nicole Scherzinger and fianc\u00e9 Thom Evans split after 7 years together as he shares heartbreaking statement - Page Six",
+    "description": "Evans suggested it was the Pussycat Dolls singer who pulled the plug on their romance.",
+    "url": "https://pagesix.com/2026/11/27/celebrity-news/nicole-scherzinger-and-fiance-thom-evans-split-after-7-years/",
+    "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/11/150184877.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-11-27T14:45:00Z",
+    "content": "Nicole Scherzinger and Thom Evans have called off their engagement.\r\nThe former rugby player announced the pair\u2019s split in an emotional statement shared via his Instagram Stories Friday, suggesting i\u2026 [+3382 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Newser"
+    },
+    "author": "Arden Dier",
+    "title": "Shane Gillis' Ex Says Relationship Led Her to Therapy - Newser",
+    "description": "Grace Brassel alleges controlling behavior that landed her in therapy",
+    "url": "https://www.newser.com/story/400668/shane-gillis-ex-says-relationship-led-her-to-therapy.html",
+    "urlToImage": "https://cdn.newser.com/image/1727008-12-20261127090504.jpeg",
+    "publishedAt": "2026-11-27T14:35:00Z",
+    "content": "Shane Gillis' ex says her role as \"stay-at-home girlfriend\" ended with panic attacks, harassment from his fans, and a therapist helping her \"deprogram\" from the relationship. In an essay for the Cut,\u2026 [+827 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "The-independent.com"
+    },
+    "author": "Katie Rosseinsky",
+    "title": "Taylor Swift: Victim or victimiser \u2013 what do Vanity Fair\u2019s \u2018easter eggs\u2019 tell us? - The Independent",
+    "description": "A blockbuster article appears to take aim at Taylor Swift\u2019s public persona \u2013 without ever actually naming her. Katie Rosseinsky takes a look at who\u2019s who in a piece that is proving divisive",
+    "url": "https://www.the-independent.com/life-style/taylor-swift-vanity-fair-mastermind-b3092765.html",
+    "urlToImage": "https://static.the-independent.com/2026/11/27/12/41/GettyImages-2197310482.jpg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
+    "publishedAt": "2026-11-27T14:30:00Z",
+    "content": "Its the magazine piece that has everyone talking without ever directly naming its subject. \r\nEarlier this week, Vanity Fairpublished an article titled The Mastermind, written by its staff writer May \u2026 [+9970 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "The-independent.com"
+    },
+    "author": "Lauren Morris",
+    "title": "Jeremy Clarkson points out irony of Gordon Ramsay hosting Top Gear - The Independent",
+    "description": "Presenter hosted BBC show from 2002 until his firing in 2015",
+    "url": "https://www.the-independent.com/arts-entertainment/tv/news/jeremy-clarkson-top-gear-gordon-ramsay-b3092217.html",
+    "urlToImage": "https://static.the-independent.com/2026/11/26/10/00/MixCollage-26-Nov-2026-10-31-AM-3528.jpg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
+    "publishedAt": "2026-11-27T14:25:00Z",
+    "content": "Gordon Ramsay is set to host the next iteration of Top Gear, just as ex-host Jeremy Clarkson continues to expand into hospitality with his farm businesses and the irony is not lost on the presenter. \u2026 [+2413 chars]"
+   },
+   {
+    "source": {
+     "id": "cbs-news",
+     "name": "CBS News"
+    },
+    "author": "Seyed Rahim Bathaei, Imtiaz  Tyab",
+    "title": "Singer Parastoo Ahmadi's flogging is far from a unique case as women in Iran face targeted violence - CBS News",
+    "description": "Singer Parastoo Ahmadi's 74 lashes for daring to sing without her hair covered is not a unique case in Iran. Other women are being killed, some by their own families.",
+    "url": "https://www.cbsnews.com/news/iran-parastoo-ahmadi-lashes-iranian-women-face-violence/",
+    "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/27/e0e52b28-2347-408a-a0f2-d13bbad75417/thumbnail/1200x630/488125456e7e45740ba3806680ef2be1/romina-ashrafi-iran.png",
+    "publishedAt": "2026-11-27T14:21:26Z",
+    "content": "Helia Fattahi told her parents she was pregnant. She was not married. They allegedly killed her.\r\nIranian police arrested both parents after the killing on Nov. 21 in Sanandaj, a city in the mountain\u2026 [+6502 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "TMZ"
+    },
+    "author": "TMZ Staff",
+    "title": "Pete Davidson and Elsie Hewitt Spend Thanksgiving Together After Breakup - TMZ",
+    "description": "For Pete Davidson and Elsie Hewitt, co-parenting when you're no longer dating really stinks ... or, at least it did during one particularly pungent car ride together.",
+    "url": "https://www.tmz.com/2026/11/27/pete-davidson-and-elsie-hewitt-celebrate-thanksgiving/",
+    "urlToImage": "https://imagez.tmz.com/image/5c/16by9/2026/11/27/5ce11ddc6bc64c6abad739159732c149_xl.png",
+    "publishedAt": "2026-11-27T14:11:12Z",
+    "content": "For Pete Davidson and Elsie Hewitt, co-parenting when you're no longer dating really stinks ... or, at least it did during one particularly pungent car ride together.\r\nDespite breaking up a couple mo\u2026 [+1618 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Page Six"
+    },
+    "author": "Eric Todisco",
+    "title": "Jennifer Lopez reunites with her twins for Thanksgiving after becoming empty nester - Page Six",
+    "description": "Lopez expressed her \u201cgratitude\u201d in getting to watch her new concert film with her entire family on Thanksgiving.",
+    "url": "https://pagesix.com/2026/11/27/parents/jennifer-lopez-reunites-with-her-twins-for-thanksgiving/",
+    "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/11/150179850.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-11-27T13:15:00Z",
+    "content": "Jennifer Lopez\u2019s twins are home for the holidays. \r\nThe \u201cDo It Well\u201d singer spent Thanksgiving with her 18-year-old twins, Max and Oskar Mu\u00f1iz, on their first college break. \r\nLopez, 57, posted a gro\u2026 [+3779 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Nintendo Life"
+    },
+    "author": "Jim Norman",
+    "title": "Pok\u00e9mon Winds & Waves Release Date Speculation Rises From Gap In Anime Scheduling - Nintendo Life",
+    "description": "Raised eye Browt",
+    "url": "https://www.nintendolife.com/news/2026/11/pokemon-winds-and-waves-release-date-speculation-rises-from-gap-in-anime-scheduling",
+    "urlToImage": "https://images.nintendolife.com/7a9407df611f7/1280x720.jpg",
+    "publishedAt": "2026-11-27T13:15:00Z",
+    "content": "Image: The Pok\u00e9mon Company\r\nWe know that Pok\u00e9mon Winds and Waves will launch on Switch 2 at some point in 2027, but that's it. The Pok\u00e9mon Company is still keeping quiet about the upcoming Gen 10 ent\u2026 [+2184 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Page Six"
+    },
+    "author": "Nola Ojomu",
+    "title": "Gisele B\u00fcndchen shares rare photos of husband Joaquim Valente, their baby and her kids with Tom Brady - Page Six",
+    "description": "The Brazilian supermodel gave insight into the sweet bond between her kids as she told fans to treasure the \u201cgoodness\u201d in life in a heartfelt Thanksgiving post.",
+    "url": "https://pagesix.com/2026/11/27/celebrity-news/gisele-bundchen-shares-rare-photos-of-husband-joaquim-valente-their-baby-and-her-kids-with-tom-brady/",
+    "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/11/150171129.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-11-27T12:29:00Z",
+    "content": "Gisele B\u00fcndchen shared heartwarming photos of her three children as she expressed her gratitude for life on Thursday.\r\nThe supermodel who shares kids Benjamin, 16, and Vivian, 13, with ex-husband Tom\u2026 [+2613 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NPR"
+    },
+    "author": "Bob Mondello",
+    "title": "17 films to see before New Year's, from Oscar-bait to blockbusters - NPR",
+    "description": "This winter, Pedro Pascal plays a cellist, Julianne Moore takes on community theater, and Andrew Garfield shows us Sam Altman's rise at the head of OpenAI.",
+    "url": "https://www.npr.org/2026/11/27/nx-s1-6010507/avengers-doomsday-dune-part-three-artificial-jumanji-the-debut-movies-in-theaters",
+    "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4313x2427+0+176/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2F5d%2F2dccfd9d41f6bd90c7f4fd3a920d%2Frev-1-dun3-t1-0054rv3-high-res-jpeg.jpeg",
+    "publishedAt": "2026-11-27T12:00:00Z",
+    "content": "Hollywood's heading into the holidays on a high note. Odysseus and Spider-Man led cinemas to the biggest summer ever at the box office. Since then, studio hits have been jockeying with indie surprise\u2026 [+6151 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NPR"
+    },
+    "author": "The Associated Press",
+    "title": "French cinema star G\u00e9rard Depardieu ordered to stand trial for rape and sexual assault - NPR",
+    "description": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts.",
+    "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
+    "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2888x1625+0+151/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa9%2Fea%2Ff523d8f84dfa9012828ba7f8a0e5%2Fap26330526061869.jpg",
+    "publishedAt": "2026-11-27T11:49:50Z",
+    "content": "PARIS G\u00e9rard Depardieu, for decades one of France's most celebrated actors, has been ordered to stand trial on charges of raping and sexually assaulting a young actress, authorities said Thursday, le\u2026 [+3548 chars]"
+   },
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": null,
+    "title": "Comedian Tim Robinson calls police 'dirty pigs' under memorial tribute to killed K-9 officer - Fox News",
+    "description": "Comedian Tim Robinson called Burbank police \"dirty pigs\" under a memorial video for slain K-9 Spike and accused the department of deleting his comments, which police deny.",
+    "url": "https://www.foxnews.com/media/comedian-tim-robinson-calls-police-dirty-pigs-memorial-tribute-killed-k9-officer",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/TIM-ROBINSON-FOX-NEWS.png",
+    "publishedAt": "2026-11-27T11:00:48Z",
+    "content": "Comedian Tim Robinson unleashed profane comments against a Southern California police department on Instagram, calling officers \"dirty pigs\" beneath a tribute to a killed police dog.\r\nThe \"I Think Yo\u2026 [+4105 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "New York Post"
+    },
+    "author": "Maverick Avila, Jared Downing",
+    "title": "Inside alleged pedophile Thomas Markle\u2019s paradise in the Philippines \u2014 where mothers pimp out their own kids - New York Post",
+    "description": "Markle\u2019s onetime tropical getaway hosts a horrific sex bazaar where underage girls walk the streets and parents sell their kids\u2019 bodies in-person and online.",
+    "url": "https://nypost.com/2026/11/27/world-news/inside-alleged-pedophile-thomas-markles-paradise-in-the-philippines-where-mothers-pimp-out-their-own-kids/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/newspress-collage-ezmq05mln-1795734022046.jpg?quality=75&strip=all&1795716058&w=1200",
+    "publishedAt": "2026-11-27T11:00:00Z",
+    "content": "CEBU, The Philippines The island paradise where Thomas Markles alleged child porn cache was first discovered has become an infamous sex trafficking destination for foreign pervs and the youngest vict\u2026 [+5869 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Variety"
+    },
+    "author": "Ellise Shafer",
+    "title": "Justin Timberlake Was \u2018Really Reluctant\u2019 to Make Tell-All Documentary: \u2018I\u2019ve Gone Through a Lot in the Last Five Years\u2019 - Variety",
+    "description": "Justin Timberlake is opening up about his decision to participate in an upcoming tell-all documentary, saying he was initially \"really reluctant.\"",
+    "url": "https://variety.com/2026/tv/news/justin-timberlake-reluctant-doc-big-revelations-1236959282/",
+    "urlToImage": "https://variety.com/wp-content/uploads/2026/11/jt.jpg?w=1000&h=563&crop=1",
+    "publishedAt": "2026-11-27T10:27:00Z",
+    "content": "Justin Timberlake is opening up about his decision to participate in an upcoming tell-all documentary, saying he was initially \u201creally reluctant.\u201d \r\nAs Variety first reported, the singer is the subje\u2026 [+2665 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Variety"
+    },
+    "author": "Marta Balaga",
+    "title": "Chiwetel Ejiofor Was Afraid to Make \u2018Backrooms\u2019 Because of Director Kane Parsons\u2019 Age: \u2018He Was So Young!\u2019 - Variety",
+    "description": "Chiwetel Ejiofor talks hit horror movie 'Backrooms' and working with YouTuber-turned-director Kane Parsons at Torino Film Festival.",
+    "url": "https://variety.com/2026/film/global/chiwetel-ejiofor-backrooms-kane-parsons-1236959030/",
+    "urlToImage": "https://variety.com/wp-content/uploads/2026/11/Chiwetel-Ejiofor-Kane-Parsons.jpg?w=1000&h=563&crop=1",
+    "publishedAt": "2026-11-27T10:21:00Z",
+    "content": "Chiwetel Ejiofor had his doubts when he was first approached to make the hit horror film \u201cBackrooms.\u201d\r\nDirected by Kane Parsons, a YouTuber-turned-director, the film was produced for $10 million and \u2026 [+2956 chars]"
+   }
+  ],
+  "health": [
+   {
+    "source": {
+     "id": null,
+     "name": "New York Post"
+    },
+    "author": "McKenzie Beard",
+    "title": "I\u2019m an oncologist \u2014 here\u2019s exactly what I\u2019d do if someone in my family was diagnosed with cancer - New York Post",
+    "description": "\u201cIt\u2019s the same treatment everyone gets, but just run properly from the start.\u201d",
+    "url": "https://nypost.com/2026/11/27/health/oncologist-reveals-5-things-hed-do-if-a-family-member-got-cancer/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150188698.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-11-27T16:20:00Z",
+    "content": "Few things are more frightening than learning someone you love has cancer.\r\nWhen a loved one receives the news, finding the right treatment often becomes a top priority. But navigating the medical sy\u2026 [+5385 chars]"
+   },
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": null,
+    "title": "Health affects of nicotine pouches 'remain to be seen,' expert says - Fox News",
+    "description": "Emergency medicine physician Dr. Stephanie Widmer discusses the biggest health and wellness trends of the year. She weighs in on the health affects of nicotine and zero-proof alcohol.",
+    "url": "https://www.foxnews.com/video/6408951173112",
+    "urlToImage": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/e3b23496-ab07-4ea8-bd5c-e7981d4c045f/37508510-4845-465b-9b8e-27363a42f302/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
+    "publishedAt": "2026-11-27T13:48:20Z",
+    "content": "\u00a92026 Fox News Network, LLC. All rights reserved. This material may not be published, broadcast, rewritten, or redistributed. All market data delayed 20 minutes."
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Prevention.com"
+    },
+    "author": "Korin Miller",
+    "title": "Millions of Americans Have This Condition. It Might Raise Your Risk of Alzheimer\u2019s by 53% - Prevention",
+    "description": "New research suggests that having type 2 diabetes can raise the risk of Alzheimer\u2019s disease. Here\u2019s why.",
+    "url": "https://www.prevention.com/health/a74510750/type-2-diabetes-alzheimers-risk-study/",
+    "urlToImage": "https://hips.hearstapps.com/hmg-prod/images/4d8f49e6-33f2-4870-993b-f11f64e31e5a.jpeg?crop=1xw:0.751498127341xh;center,top&resize=1200:*",
+    "publishedAt": "2026-11-27T13:12:01Z",
+    "content": "For years, scientists have flagged a link between type 2 diabetes and a higher risk of developing dementia. But new research has uncovered just how common this association is.\r\nThe review and meta-an\u2026 [+6315 chars]"
+   },
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": null,
+    "title": "Supplements in the spotlight as longevity doctor shares his personal daily routine - Fox News",
+    "description": "Dr. Kien Vuu shares his daily supplement stack, from creatine and NMN to glutathione, each supporting muscle health, cellular energy and longevity.",
+    "url": "https://www.foxnews.com/health/supplements-spotlight-longevity-doctor-shares-personal-daily-routine",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/handful-pills.jpg",
+    "publishedAt": "2026-11-27T13:00:26Z",
+    "content": "Nearly eight in 10 Americans take at least one dietary supplement for their health, according to a September 2026 Pew Research Center survey yet clinicians warn that routine supplementation isn't alw\u2026 [+5704 chars]"
+   },
+   {
+    "source": {
+     "id": "the-washington-post",
+     "name": "The Washington Post"
+    },
+    "author": "Shannon Osaka",
+    "title": "The surprising reason some people sleep better than others - The Washington Post",
+    "description": "People with more economic stability tend to sleep more, and more consistently, a new study shows.",
+    "url": "https://www.washingtonpost.com/health/2026/11/27/poorer-americans-are-more-likely-have-poor-sleep-study-shows/",
+    "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/Y2NILDHFC6LPVUL6N2YETR7VKE_size-normalized.jpg&w=1440",
+    "publishedAt": "2026-11-27T12:15:00Z",
+    "content": "In the United States, wealth and socioeconomic status is a great determiner of health. The top 1 percent of male income earners, for example, live on average 15 years longer than the bottom 1 percent\u2026 [+177 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "HuffPost"
+    },
+    "author": null,
+    "title": "Doctors Say This 'Embarrassing' Symptom Could Be A Warning Sign Of Colorectal Cancer - HuffPost",
+    "description": "It can indicate a more advanced stage of the disease or can be a sign of a different medical condition.",
+    "url": "https://www.huffpost.com/entry/doctors-say-this-embarrassing-symptom-could-be-a-warning-sign-of-colorectal-cancer-g_l_6b047c37e4b0da866ee19a5c",
+    "urlToImage": "https://img.huffingtonpost.com/asset/69b814d817000060722b212d.jpeg?cache=lwKdVUgxWM&ops=500_281%2Cscalefit_1200_630",
+    "publishedAt": "2026-11-27T12:00:19Z",
+    "content": "The statistics for colon cancer and rectal cancer often combined and referred to as colorectal cancer are both scary and important to know. For example, colon cancer is the fourth most common cancer \u2026 [+7158 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "The Philadelphia Inquirer"
+    },
+    "author": "Kayla Yup",
+    "title": "Philly-area cancer vaccine trials show new promise after decades of setbacks in the field - Inquirer.com",
+    "description": "Researchers at Jefferson and Penn are developing vaccines designed to train the immune system to recognize and attack cancer cells. The field has seen progress this year after decades of setbacks.",
+    "url": "https://www.inquirer.com/health/cancer-vaccine-jefferson-university-of-pennsylvania-20261127.html",
+    "urlToImage": "https://www.inquirer.com/resizer/v2/DJHSHQMPWVFPNBAWA3EJCE2HFE.jpg?auth=2647180b7005d7e3ea654a38a6eba46ae2db8fbffe0a67872aa3d78295eb87e0&width=760&height=507&smart=true",
+    "publishedAt": "2026-11-27T10:01:00Z",
+    "content": "Listen to article\u00a00:00 min\r\nAfter finishing treatment for Stage 3 colon cancer in 2022, Colby Johnson was ready to try anything that might keep her cancer from returning. \r\nThe then 26-year-old enrol\u2026 [+9179 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NPR"
+    },
+    "author": "Allison Aubrey",
+    "title": "12 strategies to cut your risk of dementia. Take this quiz to start - NPR",
+    "description": "Here's something you can do as you gather with family and friends this holiday season: Take a free, five-minute quiz to assess your brain health. You'll learn simple changes to keep your mind sharp.",
+    "url": "https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn",
+    "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5714x3214+0+429/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffb%2F9c%2F9713cdb545dbb1fb84bae3122894%2Fgettyimages-2272594799.jpg",
+    "publishedAt": "2026-11-27T10:00:00Z",
+    "content": "Follow the Your Turn newsletter and listen to the Your Turn podcast on the NPR app or wherever you get your podcasts.\r\nIt's one of the biggest fears about getting older: losing your memory. A growing\u2026 [+4547 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "ScienceAlert"
+    },
+    "author": "Peter Dockrill",
+    "title": "Driving a Car May Exert a Hidden Effect on Your Heart, Study Reveals - ScienceAlert",
+    "description": "Driving a car seems like the ultimate free ride.",
+    "url": "https://www.sciencealert.com/driving-a-car-may-exert-a-hidden-effect-on-your-heart-study-reveals",
+    "urlToImage": "https://www.sciencealert.com/images/2026/11/female-driver.jpg",
+    "publishedAt": "2026-11-27T09:03:52Z",
+    "content": "Driving a car seems like the ultimate free ride.\r\nYou sit in a stationary position while the vehicle does all the work, transporting your body at speeds your legs could never hope to reach.\r\nBut what\u2026 [+4883 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Science Daily"
+    },
+    "author": null,
+    "title": "One type of physical activity is linked to a 20% higher dementia risk - Science Daily",
+    "description": "A massive study has revealed that exercising for pleasure and performing physical labor at work may have surprisingly different implications for brain health. While recreational exercise was linked to a 24% lower dementia risk, physically demanding work was a\u2026",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261125045246.htm",
+    "urlToImage": "https://www.sciencedaily.com/images/1920/tired-warehouse-worker.webp",
+    "publishedAt": "2026-11-27T08:46:39Z",
+    "content": "Regular physical activity has long been recognized as a way to help protect against dementia. However, new research from the University of Southern California (USC) suggests that the circumstances in\u2026 [+8296 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "LancasterOnline"
+    },
+    "author": "Staff Writer",
+    "title": "Dr. John E. Hoover - LancasterOnline",
+    "description": "Dr. John E. Hoover, 62, lovingly known as Dad, Papa, and Dr. John, was welcomed into the presence of his Savior, Jesus Christ, on November 24th, 2026. He passed in",
+    "url": "https://lancasteronline.com/obituaries/dr-john-e-hoover/article_a58e4bea-7b0a-5eab-bb87-8a8f9e210c23.html",
+    "urlToImage": "https://bloximages.newyork1.vip.townnews.com/lancasteronline.com/content/tncms/assets/v3/editorial/6/fe/6feda0d0-7de9-5490-b071-e2ec5a736b97/6b091cb9a3199.image.jpg?crop=1260%2C662%2C0%2C492&resize=1200%2C630&order=crop%2Cresize",
+    "publishedAt": "2026-11-27T05:45:16Z",
+    "content": "Dr. John E. Hoover, 62, lovingly known as Dad, Papa, and Dr. John, was welcomed into the presence of his Savior, Jesus Christ, on November 24th, 2026. He passed in the comfort of his home with his lo\u2026 [+3998 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "KXAN.com"
+    },
+    "author": "KXAN Austin",
+    "title": "Rabid dog found in San Marcos as Texas rabies cases top 2025 totals - KXAN Austin",
+    "description": null,
+    "url": "https://www.kxan.com/news/rabid-dog-found-in-san-marcos-as-texas-rabies-cases-top-2025-totals/",
+    "urlToImage": null,
+    "publishedAt": "2026-11-27T00:09:51Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Science Daily"
+    },
+    "author": null,
+    "title": "This dietary supplement may have an unexpected benefit for the brain - Science Daily",
+    "description": "A naturally derived dietary supplement called urolithin A may help the brain get more oxygen and nutrients when it needs them most. In a randomized clinical trial involving 50 middle-aged adults with obesity, researchers found that taking the supplement daily\u2026",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261125045311.htm",
+    "urlToImage": "https://www.sciencedaily.com/images/1920/man-holding-supplement-capsule.webp",
+    "publishedAt": "2026-11-26T23:36:30Z",
+    "content": "A dietary supplement known as urolithin A may help the brain meet its increased demand for oxygen and nutrients during mentally challenging activities. In a clinical trial led by researchers at the U\u2026 [+3849 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Eatingwell.com"
+    },
+    "author": "https://www.facebook.com/EatingWell/",
+    "title": "Cardiologists Want You to Throw Away This One Common Kitchen Item ASAP\u2014Here\u2019s What We\u2019d Use Instead - EatingWell",
+    "description": "Cardiologists recommend replacing your plastic containers with non-toxic glass and silicone alternatives. Shop tested favorites at Amazon.",
+    "url": "https://www.eatingwell.com/cardiologists-urge-you-to-stop-using-plastic-containers-12258311",
+    "urlToImage": "https://www.eatingwell.com/thmb/m3ahd_IixWYkDhnV2MRmo1uEQg8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/etw-everyday-kitchen-item-may-be-harming-your-heart-health-tout-1a2e5603e3ae46efa6b6babf23b38108.jpg",
+    "publishedAt": "2026-11-26T23:00:00Z",
+    "content": "The heart is the pillar of the body. Because of that, many different health concerns can impact it, including what you ingest. Its clear that preparing heart-healthy food at homewhatever that looks l\u2026 [+4062 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Science Daily"
+    },
+    "author": null,
+    "title": "For decades, scientists may have misunderstood how brain cells work - Science Daily",
+    "description": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers. By analyzing recordings from 43 regions of the mouse brain, researchers discovere\u2026",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
+    "urlToImage": "https://www.sciencedaily.com/images/1920/brain-neurons-complex-structure.webp",
+    "publishedAt": "2026-11-26T21:37:59Z",
+    "content": "Even before a new neuroscience study appeared in Nature, its preliminary version had been downloaded more than 11,000 times. The research addresses one of the oldest and most hotly debated questions \u2026 [+7698 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Jocoreport.com"
+    },
+    "author": "https://www.facebook.com/johnstoncountyreport",
+    "title": "Smithfield Father To Ride 112 Miles In Memory Of Wife Lost To Cancer - JoCo Report",
+    "description": "112 Miles For Emily SMITHFIELD \u2013 This Thanksgiving will be especially difficult for Bryan Vazquez and his two children. It will be their first without his wife, Emily, who died in July following a battle with stomach cancer. But rather than allowing grief to \u2026",
+    "url": "https://jocoreport.com/smithfield-father-to-ride-112-miles-in-memory-of-wife-lost-to-cancer/",
+    "urlToImage": "https://jocoreport.com/wp-content/uploads/2026/11/Bryan-Vazquez-FI.jpg",
+    "publishedAt": "2026-11-26T20:36:00Z",
+    "content": "112 Miles For Emily \r\nEmily Vazquez, left, and her husband, Bryan, in a photo taken before her death. Emily died July 20, 2026, at age 32 following a battle with stomach cancer. Bryan plans to ride h\u2026 [+4514 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Science.org"
+    },
+    "author": null,
+    "title": "Advancing undergraduates\u2019 skills for communicating science with the public - Science | AAAS",
+    "description": "Interdisciplinary communication and education research can help the next generation of science communicators address cultural conflicts",
+    "url": "https://www.science.org/doi/10.1126/science.aee9867",
+    "urlToImage": "https://www.science.org/pb-assets/images/logos/Science-1626713665517.png",
+    "publishedAt": "2026-11-26T19:13:10Z",
+    "content": "eLetters is a forum for ongoing peer review. eLetters are not edited, proofread, or indexed, but they are screened. eLetters should provide substantive and scholarly commentary on the article. Neithe\u2026 [+506 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Science.org"
+    },
+    "author": null,
+    "title": "Mitochondrial profiling links tumor genotype to metabolic and immune vulnerabilities in liver cancer - Science | AAAS",
+    "description": "Although oncogenic alterations influence tumor metabolism, how they impose distinct metabolic programs within a shared tissue remains poorly defined. We developed mitochondrial profiling platforms comparing metabolites and proteins in primary liver ...",
+    "url": "https://www.science.org/doi/10.1126/science.aeb7608",
+    "urlToImage": "https://www.science.org/cms/asset/358b7337-3168-4895-97fa-df7c1d553a42/science.aeb7608-keyimage.gif",
+    "publishedAt": "2026-11-26T19:05:10Z",
+    "content": "eLetters is a forum for ongoing peer review. eLetters are not edited, proofread, or indexed, but they are screened. eLetters should provide substantive and scholarly commentary on the article. Neithe\u2026 [+506 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "WLS-TV"
+    },
+    "author": "Diane Pathieu",
+    "title": "Loeys-Dietz Syndrome: Glen Ellyn mom and her 3 adult kids undergo open-heart surgery after genetic testing shows LDS mutation - ABC7 Chicago",
+    "description": "The family carries a rare genetic disorder called Loeys-Dietz Syndrome.",
+    "url": "https://abc7chicago.com/post/loeys-dietz-syndrome-glen-ellyn-mom-3-adult-kids-undergo-open-heart-surgery-genetic-testing-shows-lds-mutation/20086056/",
+    "urlToImage": "https://cdn.abcotvs.com/dip/images/20086034_112626-wls-heart-surgery-diane-11a-vid.jpg?w=1600",
+    "publishedAt": "2026-11-26T18:02:13Z",
+    "content": "CHICAGO (WLS) -- For the Wagner family, the scars on their chests are now symbols of survival.\r\nIn the span of six months, 66-year-old Annette Wagner and three of her six children underwent major ope\u2026 [+2688 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "New York Post"
+    },
+    "author": "Rachel Sacks",
+    "title": "The bizarre disorder that makes people feel lost all the time \u2014 even at home - New York Post",
+    "description": "Getting lost is a common experience, but some get turned around everyday, even in familiar places, and deal with the disorientation their entire lives.",
+    "url": "https://nypost.com/2026/11/26/health/the-bizarre-disorder-that-makes-people-feel-lost-all-the-time/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/crop-42129696.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-11-26T18:00:00Z",
+    "content": "They\u2019re not getting lost, just taking the scenic route or dealing with a lifelong disability.\r\nGetting lost is a common experience, whether navigating a foreign country or simply getting turned aroun\u2026 [+3470 chars]"
+   }
+  ],
+  "science": [
+   {
+    "source": {
+     "id": null,
+     "name": "ScienceAlert"
+    },
+    "author": "Michelle Starr",
+    "title": "Physicist Finds a Mathematical Way to Make Wormholes Safe For Human Travel - ScienceAlert",
+    "description": "It could take a mere six days to cruise through a wormhole, without having to fire the starship thrusters even once.",
+    "url": "https://www.sciencealert.com/physicist-finds-a-mathematical-way-to-make-wormholes-safe-for-human-travel",
+    "urlToImage": "https://www.sciencealert.com/images/2026/11/astronaut-wormhole-1200x675.png",
+    "publishedAt": "2026-11-27T12:03:56Z",
+    "content": "It could take a mere six days to cruise through a wormhole, without having to fire the starship thrusters even once.\r\nThat's the scenario described by physicist Mauricio Cataldo of the University of \u2026 [+7671 chars]"
+   },
+   {
+    "source": {
+     "id": "new-scientist",
+     "name": "New Scientist"
+    },
+    "author": "Karmela Padavic-Callaghan, Karmela Padavic-Callaghan",
+    "title": "Particles not seen before have been observed in a quantum simulator - New Scientist",
+    "description": "Physicists long held that all particles fall under categories of bosons or fermions, but a new experiment offers evidence that a third and long-debated class is possible after all",
+    "url": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator/",
+    "urlToImage": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322115076.jpg",
+    "publishedAt": "2026-11-27T12:00:00Z",
+    "content": "Signatures of paraparticles were seen in a quantum system containing 16 qubits\r\nAfter decades of being dismissed, a group of particles called paraparticles have been seen emerging inside a quantum si\u2026 [+2976 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Skyatnightmagazine.com"
+    },
+    "author": "Iain Todd",
+    "title": "The Space Station passing in front of the Sun. But wait til you see the whole image... - BBC Sky at Night Magazine",
+    "description": "An ISS solar transit image shows the International Space Station passing in front of the Sun, along with two active solar regions.",
+    "url": "https://www.skyatnightmagazine.com/news/iss-solar-transit-image",
+    "urlToImage": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/634452a6-75f8-4242-9889-d66f73e5ed3f/thumbnails/7cf30942-c006-46d4-9fce-7aa559b448c6.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&platform=WEB&w=1200",
+    "publishedAt": "2026-11-27T09:34:04Z",
+    "content": "Have you ever seen the International Space Station in the night sky?\r\nWell what about the International Space Station passing in front of the Sun?!\r\nThis is not something we'd recommend, of course, a\u2026 [+2283 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NASA"
+    },
+    "author": "Robert Nemiroff, Jerry Bonnell, Cecilia Chirenti, Keighley Rockcliffe",
+    "title": "APOD: 2026 November 27 \u2013 The Moon Watchers - NASA Science (.gov)",
+    "description": null,
+    "url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
+    "urlToImage": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/Plenilunio1_2048r.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+    "publishedAt": "2026-11-27T05:05:00Z",
+    "content": "Explanation:On November 24, all denizens of our fair planet could watch the Moon rise opposite the setting Sun. Easy to spot in twilight skies above fields, fences, backyards, and even stone walls, t\u2026 [+517 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "ScienceAlert"
+    },
+    "author": "Michelle Starr",
+    "title": "Scientists Cracked Open a Mars Meteorite And Found a Huge Surprise - Yahoo",
+    "description": "We've never seen this before.",
+    "url": "https://www.sciencealert.com/scientists-cracked-open-a-mars-meteorite-and-found-a-huge-surprise",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/6e3603ac615535ffa2108fab85ddd3dc69ba026d4a4977556f209f50e9e52b9f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsciencealert_160%2Fcf41274edf8a1c4c43a8c99736c2cefe.png",
+    "publishedAt": "2026-11-27T02:01:00Z",
+    "content": "A closer look inside a meteorite that landed on Earth from Mars revealed an unexpected treasure.\r\nHidden inside a fragment of rock, scientists found a few grains of garnet a mineral that has never be\u2026 [+5019 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Greekreporter.com"
+    },
+    "author": "Abdul Moeed",
+    "title": "How Modern Humans Drove Neanderthals Toward Extinction - GreekReporter.com",
+    "description": "Modern humans played a decisive role in the extinction of Neanderthals by disrupting their population recovery, a new study suggests.",
+    "url": "https://greekreporter.com/2026/11/27/modern-humans-drove-neanderthals-extinction/",
+    "urlToImage": "https://greekreporter.com/wp-content/uploads/2026/04/neanderthal-mother-with-child-credit-jaroslav-a-polak-wikimedia-commons-cc0.jpg",
+    "publishedAt": "2026-11-27T01:01:59Z",
+    "content": "Neanderthal mother with child. Credit: Jaroslav A. Pol\u00e1k / Wikimedia Commons / CC0\r\nThe expansion of modern humans across Europe drove Neanderthals closer to extinction by making it harder for their \u2026 [+2952 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Mental Floss"
+    },
+    "author": "Eden Gordon",
+    "title": "7 Cryptids Supposedly Roaming the Pacific Northwest - Mental Floss",
+    "description": "You've heard of Bigfoot, but the forests and lakes of Oregon and Washington are supposedly haunted by a whole host of mysterious mutants.",
+    "url": "https://www.mentalfloss.com/culture/folklore-mythology/cryptids-pacific-northwest",
+    "urlToImage": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_2885,w_3573,h_2009/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/GettyImages/mmsport/mentalfloss/01m8a85a7h0vsr8kgt72.jpg",
+    "publishedAt": "2026-11-27T01:00:00Z",
+    "content": "Spend some time wandering through the forests of the Pacific Northwest, and youll quickly understand why so many cryptids are said to have been spotted there. Those damp woods feel deeply alive and i\u2026 [+4831 chars]"
+   },
+   {
+    "source": {
+     "id": "business-insider",
+     "name": "Business Insider"
+    },
+    "author": "Truman Dickerson",
+    "title": "A Stanford physicist drops an AI-assisted theory that has scientists at odds - Business Insider",
+    "description": "Stanford physicist Venkatesa Chandrasekaran says he used OpenAI's GPT-6 Astra to tackle quantum gravity, igniting debate.",
+    "url": "https://www.businessinsider.com/stanford-physicist-openai-astra-quantum-gravity-smart-people-say-2026-11#article",
+    "urlToImage": "https://i.insider.com/6b08918273f126f9eccbae40?width=1200&format=jpeg",
+    "publishedAt": "2026-11-26T23:50:00Z",
+    "content": "A scientist using ChatGPT's Astra model may have made progress on the biggest unsolved problems in physics.\r\nAnd people have thoughts.\r\nVenkatesa Chandrasekaran, a physicist at Stanford who is also e\u2026 [+3982 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "fox8.com"
+    },
+    "author": "Rex Smith",
+    "title": "Local astronomer explains fireball that flashed across Northeast Ohio sky - FOX 8 News",
+    "description": "A bright green fireball that streaked across the evening sky on Wednesday caught the attention of people all over the region.",
+    "url": "https://fox8.com/news/local-astronomer-explains-fireball-that-flashed-across-northeast-ohio-sky/",
+    "urlToImage": "https://fox8.com/wp-content/uploads/sites/12/2026/11/northeast-ohio-meteor.jpg?w=1280",
+    "publishedAt": "2026-11-26T21:35:57Z",
+    "content": "CLEVELAND (WJW) A bright green fireball that streaked across the evening sky on Wednesday caught the attention of people all over the region.\r\nFOX 8 viewers in cities like North Ridgeville, New Frank\u2026 [+2347 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Futura"
+    },
+    "author": "Futura Team, Ghislaine Laussel, Futura Team\u00a0and\u00a0Ghislaine Laussel",
+    "title": "In 2015, a prospector in Australia dug up a heavy reddish rock and hoped for gold inside. Three years later, a museum told him it was a 4.6-billion-year-old meteorite - Futura, le m\u00e9dia qui explore le monde",
+    "description": "The discovery dates back to May 2015. David Hole was prospecting with a metal detector in Maryborough Regional Park, approximately 1.2 miles south of the town, in the Australian state of Victoria. The region experienced a gold rush in the 19th century and rem\u2026",
+    "url": "https://www.futura-sciences.com/en/in-2015-a-prospector-in-australia-dug-up-a-heavy-reddish-rock-and-hoped-for-gold-inside-three-years-later-a-museum-told-him-it-was-a-4-6-billion-year-old-meteorite_903345/",
+    "urlToImage": "https://www.futura-sciences.com/en/wp-content/uploads/2026/11/meteorite-systeme-solaire.webp",
+    "publishedAt": "2026-11-26T21:23:36Z",
+    "content": "The discovery dates back to May 2015. David Hole was prospecting with a metal detector in Maryborough Regional Park, approximately 1.2 miles south of the town, in the Australian state of Victoria. Th\u2026 [+3634 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Phys.Org"
+    },
+    "author": "Shreejaya Karantha",
+    "title": "JWST studies a tiny, metal-poor galaxy with just a fraction of the sun's oxygen abundance - Phys.org",
+    "description": "Astronomers using the James Webb Space Telescope (JWST) have studied one of the most metal-poor galaxies known. Seen as it was around 12.2 billion years ago, LAP2 is a tiny system with a stellar mass comparable to that of a massive star cluster. The research \u2026",
+    "url": "https://phys.org/news/2026-11-jwst-tiny-metal-poor-galaxy.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/2026/jwst-studies-an-extrem.jpg",
+    "publishedAt": "2026-11-26T20:00:01Z",
+    "content": "Zoom-in on the region of the LAP2 system, from a stack of F090W, F115W, F150W, and F200W, all PSF-matched to the F200W; the positions of both counter-images 'a' and 'b' are shown (the latter along wi\u2026 [+6561 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Phys.Org"
+    },
+    "author": "Sam Jarman",
+    "title": "Runaway pulsar escapes the remnant of its own supernova - Phys.org",
+    "description": "A team of astronomers has spotted a rare example of a pulsar that has escaped the cloud of debris left by the supernova explosion in which it formed. Led by Rohit Dokara, formerly at the Max Planck Institute for Radio Astronomy, the team made the discovery by\u2026",
+    "url": "https://phys.org/news/2026-11-runaway-pulsar-remnant-supernova.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/runaway-pulsar-escapes.jpg",
+    "publishedAt": "2026-11-26T18:50:02Z",
+    "content": "A team of astronomers has spotted a rare example of a pulsar that has escaped the cloud of debris left by the supernova explosion in which it formed. Led by Rohit Dokara, formerly at the Max Planck I\u2026 [+6037 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Live Science"
+    },
+    "author": "Patrick Pester",
+    "title": "Oldest male orca on record may be 65 \u2014 and was identified by historical atomic bomb testing - Live Science",
+    "description": "Researchers might have identified the oldest male orca ever recorded after testing for radioactive traces of atomic bombs in the teeth of whales stranded in Scotland.",
+    "url": "https://www.livescience.com/animals/orcas/oldest-male-orca-on-record-may-have-been-identified-thanks-to-historical-atomic-bomb-testing",
+    "urlToImage": "https://cdn.mos.cms.futurecdn.net/szHt9dU6zaSF5Di5ugivg6-2560-80.jpg",
+    "publishedAt": "2026-11-26T18:20:31Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Newser"
+    },
+    "author": "Rob Quinn",
+    "title": "He's the Fourth Man to Become a Father in Space - Newser",
+    "description": "Canadian astronaut Joshua Kutryk will meet his baby daughter in March",
+    "url": "https://www.newser.com/story/400646/hes-the-fourth-man-to-become-a-father-in-space.html",
+    "urlToImage": "https://cdn.newser.com/image/1726803-12-20261126125004.jpeg",
+    "publishedAt": "2026-11-26T18:20:00Z",
+    "content": "Canadian astronaut Joshua Kutryk just landed a new title while orbiting 250 miles above Earth: dad of three. The Canadian Space Agency says his wife, Heather, gave birth to a baby girl on Tuesday whi\u2026 [+1623 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Space.com"
+    },
+    "author": "Anthony Wood",
+    "title": "Venus shines at its brightest in the predawn sky this week. Here's where to look - Space",
+    "description": "Venus reaches peak brightness in the predawn sky this week, here's how to find it.",
+    "url": "https://www.space.com/stargazing/venus-shines-at-its-brightest-in-the-predawn-sky-this-week-heres-where-to-look-nov-27-2026",
+    "urlToImage": "https://cdn.mos.cms.futurecdn.net/L8EGfoybRtmyRMkZgLF48Z-2000-80.jpg",
+    "publishedAt": "2026-11-26T17:00:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Archaeologymag.com"
+    },
+    "author": "Dario Radley",
+    "title": "Giant deer bones with possible butchery marks hint at humans in Ireland centuries earlier than known - Archaeology News Online Magazine",
+    "description": "Giant deer bones from Ballynamintra Cave in Ireland show possible butchery marks, hinting at Ice Age hunters 13,500 years ago.",
+    "url": "https://archaeologymag.com/2026/11/giant-deer-bones-with-butchery-marks-in-ireland/",
+    "urlToImage": "https://archaeologymag.com/wp-content/uploads/giant-deer-bones-irish-cave-1.jpg",
+    "publishedAt": "2026-11-26T16:59:27Z",
+    "content": "Two giant deer bones from Ballynamintra Cave in County Waterford, Ireland, carry marks which look like butchery. One of them dates to roughly 13,500 years ago, when hunter-gatherers already lived in \u2026 [+3694 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Gizmodo.com"
+    },
+    "author": "Passant Rabie",
+    "title": "ESA's Hera Mission Reveals Stadium-Sized Crater on Dimorphos - Gizmodo",
+    "description": "The impact sent Dimorphos into a chaotic tumble, and one face flattened with a large crater.",
+    "url": "https://gizmodo.com/nasas-dart-mission-left-a-stadium-sized-crater-on-an-asteroid-and-we-just-got-the-pictures-to-prove-it-2000845935",
+    "urlToImage": "https://gizmodo.com/app/uploads/2026/11/hera-dimorphos-crater-1200x675.jpg",
+    "publishedAt": "2026-11-26T16:52:29Z",
+    "content": "In 2022, NASA crashed a spacecraft into an asteroid at nearly 15,000 miles per hour (24,000 kilometers per hour) as a first-of-its-kind test of a planetary defense system designed to alter the trajec\u2026 [+3622 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Autonocion.com"
+    },
+    "author": null,
+    "title": "A see-through animal that tows a chain of up to 20 clones of itself has been drifting 920 to 7,200 feet down off California for more than two decades, and after thousands of remote-controlled sub sightings scientists have finally named it the first salp that lives onl - Autonocion",
+    "description": "A see-through glass salp that tows up to 20 clones lives 920 to 7,200 feet down off California. It's the first salp known to live only in the deep sea.",
+    "url": "https://www.autonocion.com/us/glass-salp-deep-sea-new-species/",
+    "urlToImage": "https://www.autonocion.com/us/wp-content/uploads/2026/11/glass-salp-vitreosalpa-gemini.jpg",
+    "publishedAt": "2026-11-26T16:20:00Z",
+    "content": "B\r\nKEY POINT 1 OF 4Paragraph 3\r\nThe glass salp, Vitreosalpa gemini, lives between 920 and 7,200 feet down and is the first salp known to spend its whole life in the deep sea.\r\nShow me in the article\r\u2026 [+10122 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Medical Xpress"
+    },
+    "author": null,
+    "title": "New evidence suggests heart cells transmit electrical signals through more than direct connections - Medical Xpress",
+    "description": "Your heart may beat 3 billion times or more over a long lifetime. Across 75 years or longer, it carries on without a thought while you sleep, work and exercise.",
+    "url": "https://medicalxpress.com/news/2026-11-evidence-heart-cells-transmit-electrical.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/3-billion-beats-scient.jpg",
+    "publishedAt": "2026-11-26T15:00:01Z",
+    "content": "Your heart may beat 3 billion times or more over a long lifetime. Across 75 years or longer, it carries on without a thought while you sleep, work and exercise.\r\nBehind this familiar rhythm is an ext\u2026 [+7112 chars]"
+   }
+  ],
+  "sports": [
+   {
+    "source": {
+     "id": null,
+     "name": "NBCSports.com"
+    },
+    "author": "Mike Florio",
+    "title": "Friday\u2019s game gives Steelers fans a chance to chime in on recent events - NBC Sports",
+    "description": "Much has been said from the folks at the middle of the current clusterfudge at the confluence of three rivers.",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fridays-game-gives-steelers-fans-a-chance-to-chime-in-on-recent-events",
+    "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/c342037/2147483647/strip/true/crop/7729x4348+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F12%2F4c5037904660b8f89fed2dec8df0%2F2305462503.jpg",
+    "publishedAt": "2026-11-27T16:35:59Z",
+    "content": "Much has been said from the folks at the middle of the current clusterfudge at the confluence of three rivers. One very important constituency has yet to chime in.\r\nLater today, Steelers fans will ge\u2026 [+968 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NBCSports.com"
+    },
+    "author": "Josh Alper",
+    "title": "Parker Washington out on Sunday with a shoulder injury - NBC Sports",
+    "description": "Jaguars wide receiver Parker Washington was involved in one of the biggest plays of last Sunday's loss to the Giants, but that won't be the case against the Titans this Sunday.",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/parker-washington-out-on-sunday-with-a-shoulder-injury",
+    "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/dbafc6b/2147483647/strip/true/crop/4000x2250+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8d%2Fe6%2F77112e17496592fc1d763b39b3af%2F2305948577.jpg",
+    "publishedAt": "2026-11-27T15:40:59Z",
+    "content": "Jaguars wide receiver Parker Washington was involved in one of the biggest plays of last Sundays loss to the Giants, but that wont be the case against the Titans this Sunday. \r\nHead coach Liam Coen t\u2026 [+543 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "BBC News"
+    },
+    "author": "Sally Freedman",
+    "title": "Arsenal head coach Slegers leaves by mutual consent - BBC",
+    "description": "Arsenal part company with head coach Renee Slegers by mutual consent after a disappointing start to the season.",
+    "url": "https://www.bbc.com/sport/football/articles/cmy49d5kpw78o",
+    "urlToImage": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e62d/live/61999920-ea77-11f1-a828-d384c0290f6b.jpg",
+    "publishedAt": "2026-11-27T15:35:33Z",
+    "content": "Slegers' departure comes after weeks of pressure as Arsenal's WSL form continued to deteriorate.\r\nWhile the Dutch coach delivered the Women's Champions League and Women's Champions Cup, results in th\u2026 [+1920 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NBCSports.com"
+    },
+    "author": "Josh Alper",
+    "title": "T.J. Edwards: Fourth down pass to Jahmyr Gibbs a look we saw all week - NBC Sports",
+    "description": "The Bears had a hard time stopping Lions running back Jahmyr Gibbs throughout Thursday's game in Detroit, so it made sense that the Lions put the ball in Gibbs's hands on fourth down with just over two minutes left to play.",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-edwards-fourth-down-pass-to-jahmyr-gibbs-a-look-we-saw-all-week",
+    "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/902ab86/2147483647/strip/true/crop/3600x2025+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1d%2F9c%2F6b907cc743209da955c962e6e975%2F2306501053.jpg",
+    "publishedAt": "2026-11-27T15:30:29Z",
+    "content": "The Bears had a hard time stopping Lions running back Jahmyr Gibbs throughout Thursdays game in Detroit, so it made sense that the Lions put the ball in Gibbss hands on fourth down with just over two\u2026 [+872 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "MLB.com"
+    },
+    "author": "Bryan Hoch",
+    "title": "Arms aplenty, but questions remain: Where Yankees' roster stands - MLB.com",
+    "description": "Two weeks after the Yankees took their final postseason swings, Hal Steinbrenner expressed disappointment with the club\u2019s hitters, noting, \u201cThat is certainly one part of the organization and the team that I\u2019m going to be looking at from top to bottom.\u201d\nMore t\u2026",
+    "url": "https://www.mlb.com/news/yankees-2027-roster-outlook-offseason-needs",
+    "urlToImage": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/zkkvtvr2g8njw0conepj.jpg",
+    "publishedAt": "2026-11-27T15:09:55Z",
+    "content": "Two weeks after the Yankees took their final postseason swings, Hal Steinbrenner expressed disappointment with the clubs hitters, noting, That is certainly one part of the organization and the team t\u2026 [+6564 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "The Ringer"
+    },
+    "author": null,
+    "title": "The Winners and Losers of Thanksgiving Football - The Ringer",
+    "description": "The Eagles ruined Jerry Jones\u2019s holiday, Caleb Williams led an epic rally in Detroit, the Bills outlasted the Chiefs, and the Rams ran over the Packers",
+    "url": "https://www.theringer.com/2026/11/27/nfl/winners-losers-nfl-thanksgiving-slate-caleb-williams-mvp-race-joe-milton-brian-schottenheimer-hot-seat-harrison-butker-missed-field-goal",
+    "urlToImage": "https://wp.theringer.com/wp-content/uploads/2026/11/cropped-ThanksgivingWinnersLosers112726_Getty-Ringer-scaled-2.jpg",
+    "publishedAt": "2026-11-27T15:09:17Z",
+    "content": "Getty Images/Ringer illustration\r\nEvery week this NFL season, we will break down the highs and lowsand everything in betweenfrom the most recent slate of pro football.\u00a0 This Thanksgiving, three games\u2026 [+20710 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Bring Me The News"
+    },
+    "author": "Bring Me The News",
+    "title": "Vikings have a clear path to NFC North crown after Bears stun Lions - Bring Me The News",
+    "description": null,
+    "url": "https://bringmethenews.com/minnesota-sports/vikings-have-a-clear-path-to-nfc-north-crown-after-bears-stun-lions",
+    "urlToImage": null,
+    "publishedAt": "2026-11-27T15:07:07Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Motorsport.com"
+    },
+    "author": "Filip Cleeren",
+    "title": "F1 Qatar GP: Kimi Antonelli leads Mercedes 1-2 in tricky FP1 - Motorsport.com",
+    "description": "Kimi Antonelli tops George Russell in first free practice at Formula 1's Qatar Grand Prix",
+    "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-fp1-report-10878251/10878251/",
+    "urlToImage": "https://cdn-1.motorsport.com/images/amp/0Zq8mM46/s6/andrea-kimi-antonelli-mercedes.jpg",
+    "publishedAt": "2026-11-27T14:40:58Z",
+    "content": "2026 Formula 1 world champion Kimi Antonelli has comfortably topped first free practice at the Qatar Grand Prix, holding off Mercedes team-mate George Russell as drivers grappled with the tricky Lusa\u2026 [+3355 chars]"
+   },
+   {
+    "source": {
+     "id": "bleacher-report",
+     "name": "Bleacher Report"
+    },
+    "author": "Joel Reuter",
+    "title": "7 Buzzer-Beater MLB Free Agency, Trade Predictions Before Lockout - Bleacher Report",
+    "description": "The MLB offseason is on the clock, not because Opening Day is near, but because an imminent lockout will freeze all transactions at 11:59 p.m. ET on Dec. 1.",
+    "url": "https://bleacherreport.com/articles/25537513-7-buzzer-beater-mlb-free-agency-trade-predictions-lockout",
+    "urlToImage": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-11/2266569991_1_large_cropped.jpg?w=1121&h=630",
+    "publishedAt": "2026-11-27T14:16:14Z",
+    "content": "6 of 7Contract Prediction: Two years, $40 million\r\nTyler Mahle was a completely different pitcher last year after joining the Braves in a trade deadline deal with the Giants:\r\nSF: 18 GS, 5.13 ERA, 1.\u2026 [+713 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Motorsport.com"
+    },
+    "author": "Autosport Staff",
+    "title": "LIVE: F1 Qatar GP updates - FP1 | Live text - Motorsport.com",
+    "description": "Live updates from the opening F1 free practice session at the Qatar Grand Prix",
+    "url": "https://www.motorsport.com/f1/live-text/f1-qatar-gp-follow-fp1-from-lusail-with-live-timing-/1128420/",
+    "urlToImage": "https://cdn-1.motorsport.com/images/amp/YP74Vj82/s6/andrea-kimi-antonelli-mercedes-3.jpg",
+    "publishedAt": "2026-11-27T13:07:09Z",
+    "content": "Antonelli remains top, half a second clear of Russell, with Hadjar, Norris, Piastri, Verstappen, Leclerc, Hamilton, Lindblad, and Gasly completing the top 10.\u00a0\r\nMercedes looking strong at the moment."
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "SB Nation"
+    },
+    "author": "Ricky O'Donnell",
+    "title": "The Goo Goo Dolls\u2019 halftime show was cut by NBC, and fans were blaming the same person - SB Nation",
+    "description": "Fans are furious that NBC cut short the Goo Goo Dolls halftime show for more Aaron Rodgers talk.",
+    "url": "https://www.sbnation.com/nfl/1137524/goo-goo-dolls-halftime-show-cut-nbc-fans-blame-aaron-rodgers",
+    "urlToImage": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/11/Screenshot-2026-11-26-at-11.15.29-PM.png?quality=90&strip=all&crop=0%2C0%2C100%2C82.622284938083&w=1200",
+    "publishedAt": "2026-11-27T13:01:11Z",
+    "content": "The 2026 NFL Thanksgiving slate delivered in almost every way possible. Fans were treated to three amazing games that all came down to the buzzer. The Chicago Bears started the day with a wild comeba\u2026 [+2534 chars]"
+   },
+   {
+    "source": {
+     "id": "espn",
+     "name": "ESPN"
+    },
+    "author": "ESPN staff",
+    "title": "Rivalry Week live: Top plays and playoff analysis - ESPN",
+    "description": "It's the final week of the regular season. Here are the best plays, moments and CFP implications.",
+    "url": "https://www.espn.com/college-football/story/_/id/50596213/rivalry-week-live-cfp-takeaways",
+    "urlToImage": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1127%2Fr1752024_1296x729_16%2D9.jpg",
+    "publishedAt": "2026-11-27T13:00:00Z",
+    "content": "We've had chaos and upsets just about every week of the season. Now Rivalry Week arrives with the last chance for teams to notch a signature win or impress the College Football Playoff committee.\r\nBe\u2026 [+1443 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "MMA Fighting"
+    },
+    "author": "Alexander K. Lee",
+    "title": "Morning Report: Chael Sonnen suggests radical interpretation of existing eye poke rules - MMA Fighting",
+    "description": "Chael Sonnen makes a surprising discovery regarding how eye pokes are adjudicated.",
+    "url": "https://www.mmafighting.com/ufc/523455/morning-report-chael-sonnen-suggests-radical-interpretation-of-existing-eye-poke-rules",
+    "urlToImage": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2025/10/gettyimages-2242956312.jpg?quality=90&strip=all&crop=0%2C5.148678423571%2C100%2C78.544694554334&w=1200",
+    "publishedAt": "2026-11-27T13:00:00Z",
+    "content": "Chael Sonnen doesnt think MMA needs to look far to fix its eye poke problem: The solution has been there all along.\r\nResponding to a viewer who sent him an excerpt from the Unified Rules of MMA, Sonn\u2026 [+5769 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Motorsport.com"
+    },
+    "author": "Rachit Thukral",
+    "title": "Marc Marquez explains decision behind shock MotoGP retirement - Motorsport.com",
+    "description": "Having largely remained silent about his physical health this year, Marquez reveals how he had been \u201csuffering\u201d on the bike and why he felt now was the time to pull out of MotoGP",
+    "url": "https://www.motorsport.com/motogp/news/marc-marquez-explains-decision-behind-shock-motogp-retirement/10878184/",
+    "urlToImage": "https://cdn-1.motorsport.com/images/amp/0JXRDQRY/s6/marc-marquez-ducati-team.jpg",
+    "publishedAt": "2026-11-27T12:41:37Z",
+    "content": "Marc Marquez has opened up on his sudden decision to retire from\u00a0MotoGP, admitting his compromised physical state left him at the limit in 2026.\r\nHaving announced that he will hang up his helmet at t\u2026 [+5165 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NBCSports.com"
+    },
+    "author": "Josh Alper",
+    "title": "Jerry Jones: We\u2019ve had damning setbacks, but we won\u2019t make a coaching change - NBC Sports",
+    "description": "Cowboys owner Jerry Jones has stuck with head coach Brian Schottenheimer through a number of painful losses, but Thursday's loss to the Eagles felt like the team reached a new low.",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-weve-had-damning-setbacks-but-we-wont-make-a-coaching-change",
+    "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/3afc8c8/2147483647/strip/true/crop/5293x2977+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd5%2F26%2F0b854f284d91a4e1b27a7e6bd964%2F2306427157.jpg",
+    "publishedAt": "2026-11-27T12:31:58Z",
+    "content": "Cowboys owner Jerry Jones has stuck with head coach Brian Schottenheimer through a number of painful losses, but Thursdays loss to the Eagles felt like the team reached a new low. \r\nDallas led 31-10 \u2026 [+1214 chars]"
+   },
+   {
+    "source": {
+     "id": "espn",
+     "name": "ESPN"
+    },
+    "author": "Dave McMenamin",
+    "title": "Why Walker Kessler is the X factor for Luka Doncic and the Lakers this season - ESPN",
+    "description": "Doncic's first request when he became a Laker? Get an 'A-list' big man. It took a year, but Kessler is that man in Los Angeles.",
+    "url": "https://www.espn.com/nba/story/_/id/50599642/los-angeles-lakers-luka-doncic-walker-kessler-nba",
+    "urlToImage": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1126%2Fr1751451_1296x729_16%2D9.jpg",
+    "publishedAt": "2026-11-27T12:05:26Z",
+    "content": "EVEN INSIDE a busy hotel lobby, one with 30-foot ceilings, a gilded life-sized horse statue, a jungle-gym-looking apparatus covering the bar area and an oversized, magenta, metallic art installation \u2026 [+11048 chars]"
+   },
+   {
+    "source": {
+     "id": "espn",
+     "name": "ESPN"
+    },
+    "author": "Brady Henderson",
+    "title": "Why the Seahawks are turning back to quarterback Sam Darnold vs. the 49ers - ESPN",
+    "description": "Drew Lock has been 'fantastic' filling in for Darnold, who has struggled with injuries but is on track to face 9-1 San Francisco on Sunday.",
+    "url": "https://www.espn.com/nfl/story/_/id/50609180/why-seahawks-starting-qb-sam-darnold-49ers-week-12",
+    "urlToImage": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1127%2Fr1751940_1296x729_16%2D9.jpg",
+    "publishedAt": "2026-11-27T11:00:00Z",
+    "content": "RENTON, Wash. -- Having coached Ben Roethlisberger and the Pittsburgh Steelers to a Super Bowl title 18 years ago, Mike Tomlin was speaking from experience when he weighed in on the Seattle Seahawks'\u2026 [+6620 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NBCSports.com"
+    },
+    "author": "Michael David Smith",
+    "title": "Andy Reid: New York overturned Rashee Rice catch, not a call I agree with - NBC Sports",
+    "description": "The most pivotal call on Thanksgiving night was a replay review that went against the Chiefs.",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-new-york-overturned-rashee-rice-catch-not-a-call-i-agree-with",
+    "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/996560a/2147483647/strip/true/crop/6000x3375+0+312/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F66%2Fdb%2Fff35dd574a3db94d12707f03d07e%2F2306504940.jpg",
+    "publishedAt": "2026-11-27T09:49:36Z",
+    "content": "Chiefs coach Andy Reid was not happy with the NFLs officiating office in New York over a crucial call in the final minutes of the Thanksgiving night loss to the Bills.\r\nWith the Chiefs facing third-a\u2026 [+1360 chars]"
+   }
+  ],
+  "technology": [
+   {
+    "source": {
+     "id": null,
+     "name": "Tom's Guide"
+    },
+    "author": "https://www.tomsguide.com/author/lloyd-coombes, https://www.tomsguide.com/author/peter-wolinski, https://www.tomsguide.com/author/nikita-achanta, https://www.tomsguide.com/author/tony-polanco, https://www.tomsguide.com/author/scott-younker, https://www.tomsguide.com/author/jeff-parsons, https://www.tomsguide.com/author/rory-mellon",
+    "title": "I found the best Black Friday PS5 deals LIVE: console stock updates, $54 DualSense controllers and games from $9 - Tom's Guide",
+    "description": "The best PS5 Black Friday deals for every budget",
+    "url": "https://www.tomsguide.com/live/news/ps5-black-friday-deals-november-27-2026",
+    "urlToImage": "https://cdn.mos.cms.futurecdn.net/Pbn8TY868G6zDeCew6Egvm-2560-80.png",
+    "publishedAt": "2026-11-27T18:30:03Z",
+    "content": "2026-11-27T18:45:03.117ZBecome like a pro with the DualSense Edge controller\r\n(Image credit: Future)\r\nTake your PS5 gaming to the next level with the DualSense Edge. Sony's first official \"pro\" contr\u2026 [+33629 chars]"
+   },
+   {
+    "source": {
+     "id": "cnn",
+     "name": "CNN"
+    },
+    "author": "Mike Andronico",
+    "title": "I\u2019m obsessed with my Nintendo Switch 2. Here are 28 Black Friday deals you should actually shop for yours - CNN",
+    "description": "Our gaming expert has rounded up the Nintendo Switch Black Friday deals you should actually shop, from great console bundles to huge savings on games and gear.",
+    "url": "https://www.cnn.com/cnn-underscored/deals/nintendo-switch-black-friday-deals-2026-11-27",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/switch-2-review-cnnu-8.jpg?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2026-11-27T17:22:00Z",
+    "content": "Want more deals? Visit CNN Underscoreds Guide to Black Friday for wall-to-wall coverage of the best discounts to be found during the biggest shopping event of the year.\r\nThe Nintendo Switch 2 has nev\u2026 [+7554 chars]"
+   },
+   {
+    "source": {
+     "id": "ars-technica",
+     "name": "Ars Technica"
+    },
+    "author": "Lee Hutchinson",
+    "title": "The best Black Friday deals Ars could find - Ars Technica",
+    "description": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
+    "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+    "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/black_friday_matrix-1152x648-1795796083.jpg",
+    "publishedAt": "2026-11-27T17:05:37Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "AppleInsider"
+    },
+    "author": "Christine McKee",
+    "title": "Apple Black Friday deals have landed on MacBooks, iPads, Studio Display - AppleInsider",
+    "description": "Black Friday is officially here, and with it are some of the lowest prices on record. Save up to $800 across Apple's hardware lines, plus grab streaming deals, monitor discounts, and more.",
+    "url": "https://appleinsider.com/articles/26/11/27/best-black-friday-apple-deals-deliver-up-to-800-off-macs-ipads-airpods-watch",
+    "urlToImage": "https://media.appleinsider.com/gallery/70033-147612-black-friday-apple-deals-2026-1-copy-xl.jpg",
+    "publishedAt": "2026-11-27T16:17:15Z",
+    "content": "Black Friday Apple deals offer up to $800 off - Image credit: Apple\r\nIf you buy through our links, we may get a commission. Read our ethics policy.\r\nBlack Friday is officially here, and with it are s\u2026 [+9671 chars]"
+   },
+   {
+    "source": {
+     "id": "google-news",
+     "name": "Google News"
+    },
+    "author": "ESPN",
+    "title": "'Grand Theft Auto VI' sports and activities breakdown - ESPN",
+    "description": null,
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51ajQtSkZmN01BWk1LY0JzX3FQaktQdzlTNGFSMDBNRGdRMXI4MzlfeUJGZDFSRUFOdWN4RjUzMWJLNlhxRWF0c0t4X2dVY0NLYUlZR29LWkpSVHgzeXlNa3VtZUZNU2dWM3ZhMmhlU1lfWXR0TEdtRC1oX20?oc=5",
+    "urlToImage": null,
+    "publishedAt": "2026-11-27T14:55:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": "cnn",
+     "name": "CNN"
+    },
+    "author": "Mike Andronico",
+    "title": "Here are the 26 best Black Friday laptop deals on products we\u2019ve tested and love - CNN",
+    "description": "Computers are too pricey these days, so our PC expert found the best Black Friday laptop and desktop deals that bring them back to a reasonable price.",
+    "url": "https://www.cnn.com/cnn-underscored/deals/black-friday-laptop-computer-deals-2026-11-27",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/apple-imac-m6-cnnu-03.jpg?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2026-11-27T14:35:00Z",
+    "content": "Want more deals? Visit CNN Underscoreds Guide to Black Friday for wall-to-wall coverage of the best discounts to be found during the biggest shopping event of the year.\r\nBlack Friday is officially un\u2026 [+5864 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Nintendo Life"
+    },
+    "author": "Jim Norman",
+    "title": "Watch: Team Cherry's 'Cherry Time!' Special Presentation - Live! - Nintendo Life",
+    "description": "And we want them all!",
+    "url": "https://www.nintendolife.com/news/2026/11/team-cherry-uses-the-pull-of-silksong-to-highlight-a-trio-of-wonderful-looking-indies",
+    "urlToImage": "https://images.nintendolife.com/f019befa6a610/1280x720.jpg",
+    "publishedAt": "2026-11-27T14:30:00Z",
+    "content": "Just when we thought that we couldn't have any more respect for Team Cherry, the dev goes and uses its platform to highlight even more adorable-looking indies coming out of Australia.\r\nThe Cherry Tim\u2026 [+2113 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Yahoo Entertainment"
+    },
+    "author": "Rani Molla",
+    "title": "Apple gains smartphone share as memory crunch squeezes budget Android phones - Yahoo Finance",
+    "description": "Apple's share of US smartphone shipments jumped to 57% in the third quarter from 50% a year earlier as rising memory costs squeezed makers of budget Android...",
+    "url": "https://finance.yahoo.com/technology/article/apple-gains-smartphone-share-as-memory-crunch-squeezes-budget-android-phones-134124966.html",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/17d9a6aa7d8f7c5ce4c3d8949478d241132a5969543e1f5dfb9aaa43ea7b7565/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Feaafd7da-a771-444d-b2f2-7c7c4fdec417",
+    "publishedAt": "2026-11-27T13:41:24Z",
+    "content": "Apple's share of US smartphone shipments jumped to 57% in the third quarter from 50% a year earlier as rising memory costs squeezed makers of budget Android phones, according to Counterpoint Research\u2026 [+1944 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Rock Paper Shotgun"
+    },
+    "author": "Callum Williams",
+    "title": "All safe codes in GTA 6 and where to find them - Rock Paper Shotgun",
+    "description": "This page lists every single safe code in GTA 6, including where to find the safes and how to figure out the safe solutions.",
+    "url": "https://www.rockpapershotgun.com/gta-6-all-safe-codes",
+    "urlToImage": "https://assetsio.gnwcdn.com/gta-6-safe-codes-header_W2J6yx4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+    "publishedAt": "2026-11-27T13:06:50Z",
+    "content": "Regardless of whether you're exploring criminal compounds or strange research outposts in GTA 6, you'll frequently come across locked safes full of cash, valuables and illegal goods to fence off. Ann\u2026 [+11743 chars]"
+   },
+   {
+    "source": {
+     "id": "the-verge",
+     "name": "The Verge"
+    },
+    "author": "Andrew Webster",
+    "title": "Grand Theft Auto VI is a different kind of GTA \u2014 so it needed a different kind of ending - The Verge",
+    "description": "GTA 6 producer Rob Nelson explains Rockstar\u2019s approach to the ending and post-game of the new open-world game.",
+    "url": "https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending",
+    "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+    "publishedAt": "2026-11-27T13:00:00Z",
+    "content": "<ul><li></li><li></li><li></li></ul>\r\nGTA VI producer Rob Nelson explains Rockstars approach to letting players explore Vice City after the main story.\r\nGTA VI producer Rob Nelson explains Rockstars \u2026 [+3712 chars]"
+   },
+   {
+    "source": {
+     "id": "business-insider",
+     "name": "Business Insider"
+    },
+    "author": "Steven Cohen",
+    "title": "Don't miss your chance to bag a Black Friday MacBook deal from $649 - Business Insider",
+    "description": "Apple's MacBooks are getting solid Black Friday deals, including the already budget-friendly MacBook Neo.",
+    "url": "https://www.businessinsider.com/guides/deals/best-prime-day-macbook-deals-2026-11-27#article",
+    "urlToImage": "https://i.insider.com/6b05fd170b69407d788a64d0?width=1200&format=jpeg",
+    "publishedAt": "2026-11-27T12:54:00Z",
+    "content": "MacBooks are popular laptops, but they're not exactly known for being cheap. Rising memory and storage costs have also led to price increases. But these Black Friday MacBook deals help take some of t\u2026 [+3427 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Eurogamer.net"
+    },
+    "author": "Chris Tapsell",
+    "title": "Rockstar boss \"so grateful\" to have kept GTA 6's big prologue twist a secret - and reveals Tom\u00e1s' story could have been very different - Eurogamer.net",
+    "description": "Rockstar Games' head of development Rob Nelson discusses Jason and Lucia's backstory, and how it was shaped, and almost changed, by GTA 6's big prologue secret.",
+    "url": "https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret",
+    "urlToImage": "https://assetsio.gnwcdn.com/GTA-6-review-21.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+    "publishedAt": "2026-11-27T11:31:00Z",
+    "content": "If you've played the first 20 minutes or so of Grand Theft Auto 6, you'll know there's a hugely significant plot revelation there - one Rockstar somehow managed to keep entirely secret until the game\u2026 [+5849 chars]"
+   },
+   {
+    "source": {
+     "id": "mashable",
+     "name": "Mashable"
+    },
+    "author": "Joseph Green",
+    "title": "The Pok\u00e9mon TCG 30th Celebration Elite Trainer Box is back in stock for Black Friday: Buy at market price - Mashable",
+    "description": "No, the $59.99 deal has not returned.",
+    "url": "https://mashable.com/life/nov-27-pokemon-tcg-30th-celebration-elite-trainer-box-black-friday-deal",
+    "urlToImage": "https://helios-i.mashable.com/imagery/articles/014YVM1vYIgcEsDBBqAnkIs/hero-image.fill.size_1200x675.v1795775449.jpg",
+    "publishedAt": "2026-11-27T11:26:27Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Pure Xbox"
+    },
+    "author": "Craig Reid",
+    "title": "Eight Xbox Games Are Releasing Today, Including A Dark Fantasy 'Shooter-MOBA' On Xbox Game Pass (November 27) - Pure Xbox",
+    "description": "\"Every run challenges you to adapt, survive, and master new combinations\"",
+    "url": "https://www.purexbox.com/news/2026/11/eight-xbox-games-are-releasing-today-including-a-dark-fantasy-shooter-moba-on-xbox-game-pass-november-27",
+    "urlToImage": "https://images.purexbox.com/55c2fb5c9501e/1280x720.jpg",
+    "publishedAt": "2026-11-27T11:00:00Z",
+    "content": "It's the final Friday of November and we've got some new Xbox games for you.\r\nToday's spotlight goes to Arkheron, described as a fast-paced, team-based PvP game that looks very MOBA-ish. And unless t\u2026 [+2403 chars]"
+   },
+   {
+    "source": {
+     "id": "ign",
+     "name": "IGN"
+    },
+    "author": "Simon Cardy",
+    "title": "Rockstar North Co-Studio Head Discusses Pre-Launch GTA 6 Criminal Profile Concern - IGN",
+    "description": "Rockstar North co-studio head Rob Nelson knew some GTA 6 players would \"reject\" new systems like criminal profiles, but insisted \"you can still do whatever you wanted to do before.\"",
+    "url": "https://www.ign.com/articles/rockstar-north-boss-knew-some-gta-6-players-would-reject-new-systems-like-criminal-profiles-but-insists-you-can-still-do-whatever-you-wanted-to-do-before",
+    "urlToImage": "https://assets-prd.ignimgs.com/2026/11/27/gtavi-18-1795774411645.jpg?width=1280&format=jpg&auto=webp&quality=80",
+    "publishedAt": "2026-11-27T10:22:56Z",
+    "content": "GTA 6 is by far the furthest Rockstar has pushed one of its games on a gameplay level. Perhaps nothing showcases that more than the criminal profile system ticking away in the background at all times\u2026 [+3742 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NPR"
+    },
+    "author": "Sequoia Carrillo",
+    "title": "Screen free tweens try their hand at Dungeons & Dragons - NPR",
+    "description": "Some parents, fed up with screens, have found an analog oasis in the role-playing game invented in the 1970s.",
+    "url": "https://www.npr.org/2026/11/27/nx-s1-6042445/screen-free-tweens-try-their-hand-at-dungeons-dragons",
+    "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+156/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F2e%2F399887fb4ec881e2707d4ab12793%2Fd-d-lead-photo.jpg",
+    "publishedAt": "2026-11-27T10:00:00Z",
+    "content": "Dungeons &amp; Dragons has captivated players for more than fifty years.\r\nIn its early days, some parents complained that the role-playing game kept kids holed up inside for hours at a time. NPR even\u2026 [+2166 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "BBC News"
+    },
+    "author": "Paul Carter",
+    "title": "The tech that reads the state of our mind from the way we play a video game - BBC",
+    "description": "Our brains produce signals depending on whether we're feeling positive or downbeat. Tech being trialled in Japan might be able to gauge it from just the way our eyes move.",
+    "url": "https://www.bbc.com/future/article/20261126-the-tech-that-reads-the-state-of-our-mind-from-the-way-we-play-a-video-game",
+    "urlToImage": "https://ychef.files.bbci.co.uk/624x351/p0pq1qcc.jpg",
+    "publishedAt": "2026-11-27T10:00:00Z",
+    "content": "\"You might say, well, what's wrong with talking to the patients as well?\" says Szonya Durant, of the Department of Psychology at Royal Holloway, University of London, who is not involved in the proje\u2026 [+140 chars]"
+   },
+   {
+    "source": {
+     "id": "mashable",
+     "name": "Mashable"
+    },
+    "author": "Mashable Team",
+    "title": "Wordle today: The answer and hints for November 27, 2026 - Mashable",
+    "description": "Here are some tips and tricks to help you find the answer to \"Wordle\" #1987.",
+    "url": "https://mashable.com/entertainment/wordle-today-answer-november-27-2026",
+    "urlToImage": "https://helios-i.mashable.com/imagery/articles/06YKDrm4zU9IH06mYGBglIQ/hero-image.fill.size_1200x675.v1795532275.jpg",
+    "publishedAt": "2026-11-27T09:07:19Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "WindowsLatest"
+    },
+    "author": "Abhijith M B",
+    "title": "No Windows 12 yet: Windows boss says Microsoft must prove its AI is useful to \"earn permission,\" after users pushed back on Copilot in Windows 11 - Windows Latest",
+    "description": "No Windows 12 release date yet, as Pavan Davuluri says Windows 11 quality, reliability and useful AI must come first after Copilot backlash.",
+    "url": "https://www.windowslatest.com/2026/11/27/no-windows-12-yet-windows-boss-says-microsoft-must-prove-its-ai-is-useful-to-earn-permission-after-users-pushed-back-on-copilot-in-windows-11/",
+    "urlToImage": "https://www.windowslatest.com/wp-content/uploads/2026/11/Windows-chief-says-Microsoft-is-prioritizing-Windows-11-reliability-and-performance-before-moving-to-Windows-12.jpg",
+    "publishedAt": "2026-11-27T08:45:25Z",
+    "content": "Microsoft has no Windows 12 release date to share, as Windows chief Pavan Davuluri says the company\u2019s priority right now is making Windows 11 faster and more reliable, and proving that its AI feature\u2026 [+5861 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "PhoneArena"
+    },
+    "author": "PhoneArena",
+    "title": "Amazon's improved Galaxy Z Fold 8 Black Friday deal saves you up to $450 on the best foldable around - PhoneArena",
+    "description": null,
+    "url": "https://www.phonearena.com/news/samsung-galaxy-z-fold-8-amazon-improved-black-friday-deal-best-foldable-huge-discount_id185170",
+    "urlToImage": null,
+    "publishedAt": "2026-11-27T08:42:31Z",
+    "content": null
+   }
+  ],
+  "general": [
+   {
+    "source": {
+     "id": "bloomberg",
+     "name": "Bloomberg"
+    },
+    "author": "Rita Nazareth",
+    "title": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
+    "description": "Wall Street wrapped up a chaotic week with stocks climbing as a rebound in the artificial-intelligence trade gathered pace, reducing demand for Treasuries and haven currencies.",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-26/asian-stock-futures-signal-gains-oil-climbs-again-markets-wrap",
+    "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iOdOvMMd6jsQ/v0/1200x800.jpg",
+    "publishedAt": "2026-11-27T18:04:30Z",
+    "content": "Wall Street wrapped up a chaotic week with stocks climbing as a rebound in the artificial-intelligence trade gathered pace, reducing demand for Treasuries and haven currencies.\r\nThe AI revival sent t\u2026 [+198 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "New York Post"
+    },
+    "author": "Ally Goelz",
+    "title": "Real cause of death of Deb Fischer\u2019s husband revealed after Nebraska senator\u2019s office first said he \u2018passed away peacefully\u2019 - New York Post",
+    "description": "Nebraska Sen. Deb Fischer\u2019s office revealed her husband Bruce, 75, died by suicide, reversing a statement that he passed away peacefully.",
+    "url": "https://nypost.com/2026/11/27/us-news/real-cause-of-death-of-deb-fischers-husband-revealed-after-nebraska-senators-office-first-said-he-passed-away-peacefully/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/senator-deb-fischer-husband-suicide-death-comp-2.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-11-27T17:26:58Z",
+    "content": "Nebraska Sen. Deb Fischers husband, Bruce, died by suicide, her office revealed on Friday, reversing a previous statement that he had passed away peacefully while spending time outdoors.\r\nThe family \u2026 [+2211 chars]"
+   },
+   {
+    "source": {
+     "id": "ars-technica",
+     "name": "Ars Technica"
+    },
+    "author": "Lee Hutchinson",
+    "title": "The best Black Friday deals Ars could find - Ars Technica",
+    "description": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
+    "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+    "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/black_friday_matrix-1152x648-1795796083.jpg",
+    "publishedAt": "2026-11-27T17:05:37Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "AppleInsider"
+    },
+    "author": "Christine McKee",
+    "title": "Apple Black Friday deals have landed on MacBooks, iPads, Studio Display - AppleInsider",
+    "description": "Black Friday is officially here, and with it are some of the lowest prices on record. Save up to $800 across Apple's hardware lines, plus grab streaming deals, monitor discounts, and more.",
+    "url": "https://appleinsider.com/articles/26/11/27/best-black-friday-apple-deals-deliver-up-to-800-off-macs-ipads-airpods-watch",
+    "urlToImage": "https://media.appleinsider.com/gallery/70033-147612-black-friday-apple-deals-2026-1-copy-xl.jpg",
+    "publishedAt": "2026-11-27T16:17:15Z",
+    "content": "Black Friday Apple deals offer up to $800 off - Image credit: Apple\r\nIf you buy through our links, we may get a commission. Read our ethics policy.\r\nBlack Friday is officially here, and with it are s\u2026 [+9671 chars]"
+   },
+   {
+    "source": {
+     "id": "the-washington-post",
+     "name": "The Washington Post"
+    },
+    "author": "David L. Stern",
+    "title": "Trump defends Putin friendship that Zelensky calls \u2018strange\u2019 - The Washington Post",
+    "description": "Asked about their relationship, President Donald Trump said: \u201cWe want to make a deal,\u201d blaming the Russian and Ukrainian leaders' \u201chate\u201d as the biggest problem keeping them from peace.",
+    "url": "https://www.washingtonpost.com/world/2026/11/27/trump-defends-putin-friendship-that-zelensky-calls-strange/",
+    "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/A2NQ5XW4H5S6POXORLFBU777ZA.jpg&w=1440",
+    "publishedAt": "2026-11-27T15:57:06Z",
+    "content": "KYIV President Donald Trump again defended his relationship with Russian President Vladimir Putin, as Ukrainian President Volodymyr Zelensky called their friendship strange and likened it to being fr\u2026 [+73 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "BBC News"
+    },
+    "author": null,
+    "title": "Marching bands scramble to cover costs after Thanksgiving parade rearranged - BBC",
+    "description": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
+    "url": "https://www.bbc.com/news/articles/ckd71ypy9e8eo",
+    "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/4438/live/a0415f90-ea78-11f1-a094-5fdc692f3e33.jpg",
+    "publishedAt": "2026-11-27T15:15:19Z",
+    "content": "Meanwhile, a group from Hawaii, the N Koa Alii Hawaii All-State Marching Band, said it too would still be able to participate in the parade, also because of emergency fundraising by families, friends\u2026 [+49 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Page Six"
+    },
+    "author": "Chris Rogers",
+    "title": "Nicole Scherzinger and fianc\u00e9 Thom Evans split after 7 years together as he shares heartbreaking statement - Page Six",
+    "description": "Evans suggested it was the Pussycat Dolls singer who pulled the plug on their romance.",
+    "url": "https://pagesix.com/2026/11/27/celebrity-news/nicole-scherzinger-and-fiance-thom-evans-split-after-7-years/",
+    "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/11/150184877.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-11-27T14:45:00Z",
+    "content": "Nicole Scherzinger and Thom Evans have called off their engagement.\r\nThe former rugby player announced the pair\u2019s split in an emotional statement shared via his Instagram Stories Friday, suggesting i\u2026 [+3382 chars]"
+   },
+   {
+    "source": {
+     "id": "cnn",
+     "name": "CNN"
+    },
+    "author": "Mike Andronico",
+    "title": "Here are the 26 best Black Friday laptop deals on products we\u2019ve tested and love - CNN",
+    "description": "Computers are too pricey these days, so our PC expert found the best Black Friday laptop and desktop deals that bring them back to a reasonable price.",
+    "url": "https://www.cnn.com/cnn-underscored/deals/black-friday-laptop-computer-deals-2026-11-27",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/apple-imac-m6-cnnu-03.jpg?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2026-11-27T14:35:00Z",
+    "content": "Want more deals? Visit CNN Underscoreds Guide to Black Friday for wall-to-wall coverage of the best discounts to be found during the biggest shopping event of the year.\r\nBlack Friday is officially un\u2026 [+5864 chars]"
+   },
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": null,
+    "title": "US pilot tells Trump which fighter jet is \u2018world\u2019s greatest\u2019 during Thanksgiving phone call - Fox News",
+    "description": "An F-16 pilot told President Donald Trump the jet is the \"world's greatest\" during a Thanksgiving call, saying \"you couldn't pay me to switch airplanes.\"",
+    "url": "https://www.foxnews.com/politics/us-pilot-tells-trump-which-fighter-jet-worlds-greatest-thanksgiving-phone-call",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/Trump_Melania_calls.jpg",
+    "publishedAt": "2026-11-27T14:25:40Z",
+    "content": "President Donald Trump learned what the \"world's greatest\" fighter jet is, according to an F-16 pilot, during a phone call on Thanksgiving Day.\r\n\"So could I ask, before I give my little speech to you\u2026 [+3385 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "TMZ"
+    },
+    "author": "TMZ Staff",
+    "title": "Pete Davidson and Elsie Hewitt Spend Thanksgiving Together After Breakup - TMZ",
+    "description": "For Pete Davidson and Elsie Hewitt, co-parenting when you're no longer dating really stinks ... or, at least it did during one particularly pungent car ride together.",
+    "url": "https://www.tmz.com/2026/11/27/pete-davidson-and-elsie-hewitt-celebrate-thanksgiving/",
+    "urlToImage": "https://imagez.tmz.com/image/5c/16by9/2026/11/27/5ce11ddc6bc64c6abad739159732c149_xl.png",
+    "publishedAt": "2026-11-27T14:11:12Z",
+    "content": "For Pete Davidson and Elsie Hewitt, co-parenting when you're no longer dating really stinks ... or, at least it did during one particularly pungent car ride together.\r\nDespite breaking up a couple mo\u2026 [+1618 chars]"
+   },
+   {
+    "source": {
+     "id": "politico",
+     "name": "Politico"
+    },
+    "author": "Kyle Cheney",
+    "title": "Legacy of Jan. 6 to follow Trump to the end of his presidency - Politico",
+    "description": "A Democratic Congress, long-running lawsuits and attempts by pardoned rioters to get paid will keep Jan. 6 at the forefront of Trump\u2019s final chapter in office.",
+    "url": "https://www.politico.com/news/2026/11/27/january-6-congress-legal-cases-01183293",
+    "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F29%2Fbe%2F1f6ac1a945e6b5b32c96d4e985e6%2Ftrump-capitol-riot-48591.jpg",
+    "publishedAt": "2026-11-27T14:00:00Z",
+    "content": "President Donald Trumps first term was defined by the way it culminated: In a violent attack by his supporters on the Capitol on Jan. 6, 2021, aimed at halting the transfer of power to Joe Biden.\r\nDe\u2026 [+898 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Motorsport.com"
+    },
+    "author": "Autosport Staff",
+    "title": "LIVE: F1 Qatar GP updates - FP1 | Live text - Motorsport.com",
+    "description": "Live updates from the opening F1 free practice session at the Qatar Grand Prix",
+    "url": "https://www.motorsport.com/f1/live-text/f1-qatar-gp-follow-fp1-from-lusail-with-live-timing-/1128420/",
+    "urlToImage": "https://cdn-1.motorsport.com/images/amp/YP74Vj82/s6/andrea-kimi-antonelli-mercedes-3.jpg",
+    "publishedAt": "2026-11-27T13:07:09Z",
+    "content": "Antonelli remains top, half a second clear of Russell, with Hadjar, Norris, Piastri, Verstappen, Leclerc, Hamilton, Lindblad, and Gasly completing the top 10.\u00a0\r\nMercedes looking strong at the moment."
+   },
+   {
+    "source": {
+     "id": "al-jazeera-english",
+     "name": "Al Jazeera English"
+    },
+    "author": "Yashraj Sharma",
+    "title": "Trump embraced Xi, then slapped new tariffs on China: What\u2019s his game plan? - Al Jazeera",
+    "description": "US president\u2019s new tariff regime targets China hardest, just weeks before Trump and Xi meet again in Miami.",
+    "url": "https://www.aljazeera.com/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan",
+    "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b095eba50-1795776186_f9e197-1795779007.jpg?resize=1200%2C630&quality=80",
+    "publishedAt": "2026-11-27T12:56:54Z",
+    "content": "In February 2025, US President Donald Trump marked his return to office by kick-starting a trade war with China.\r\nNew tariffs, amid accusations that China was failing to prevent the flow of drugs int\u2026 [+8126 chars]"
+   },
+   {
+    "source": {
+     "id": "al-jazeera-english",
+     "name": "Al Jazeera English"
+    },
+    "author": "Heba Habib",
+    "title": "Italians killed in Kuwait: Why is Iran denying responsibility? - Al Jazeera",
+    "description": "Iran has openly claimed its strikes on Gulf states throughout the war. So why is it denying an attack on Kuwait?",
+    "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility",
+    "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26314321265071-1795775512_bde16a-1795775563.jpg?resize=1200%2C630&quality=80",
+    "publishedAt": "2026-11-27T11:55:06Z",
+    "content": "Two Italian technicians were killed in a drone attack on a military site in Kuwait on Thursday, the first European civilians to die amid the United States-Israel war on Iran.\r\nThe victims were named \u2026 [+11602 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Yahoo Entertainment"
+    },
+    "author": "Andy Lin, Mackenzie Hawkins and Kari Lindberg",
+    "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang - Yahoo Finance",
+    "description": "A pair of Chinese firms installed Nvidia Corp.\u2019s powerful Blackwell semiconductors in a Shanghai data center linked to Alice Huang, the woman at the heart of...",
+    "url": "https://finance.yahoo.com/technology/articles/nvidia-blackwell-chips-turn-china-114546617.html",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/55ab1c1bba56bd928f38e767c91fa3cdd60e0a13711a15af22cac8b98ca436d5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2Fe0b59da1aa7ecda3fc907e68028c0a33.jpg_up.jpg",
+    "publishedAt": "2026-11-27T11:45:46Z",
+    "content": "(Bloomberg) -- A pair of Chinese firms installed Nvidia Corp.'s powerful Blackwell semiconductors in a Shanghai data center linked to Alice Huang, the woman at the heart of a controversy surrounding \u2026 [+8873 chars]"
+   },
+   {
+    "source": {
+     "id": "cnn",
+     "name": "CNN"
+    },
+    "author": "John Fritze",
+    "title": "Supreme Court to tackle AR-15 bans in blockbuster Second Amendment case - CNN",
+    "description": "Fourteen years after a lone gunman carried out the deadliest elementary school shooting in American history, the Supreme Court is turning to a bitter legal fight over whether communities may outlaw the type of weapon used in that massacre \u2014 a popular class of\u2026",
+    "url": "https://www.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/2025-03-06t203308z-913210762-mt1usatoday25596982-rtrmadp-3-an-employee-holds-an-ar-15-a-semi-automatic-22-caliber-1.jpg?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2026-11-27T11:00:16Z",
+    "content": "Fourteen years after a lone gunman carried out the deadliest elementary school shooting in American history, the Supreme Court is turning to a bitter legal fight over whether communities may outlaw t\u2026 [+9375 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "CNBC"
+    },
+    "author": "Laya Neelakandan",
+    "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday - CNBC",
+    "description": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
+    "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+    "urlToImage": "https://image.cnbcfm.com/api/v1/image/108548604-1794349959300-gettyimages-2304504774-anotherday36809902_nb5fdvlx.jpeg?v=1795623957&w=1920&h=1080",
+    "publishedAt": "2026-11-27T11:00:01Z",
+    "content": "Economic headwinds have made consumers more cautious but new data and reports from retailers are painting a picture of robust holiday spending through Black Friday and beyond.\r\nThe macroeconomic envi\u2026 [+6693 chars]"
+   }
+  ]
+ }
+}

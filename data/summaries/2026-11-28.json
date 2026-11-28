@@ -1,0 +1,33 @@
+{
+ "clusters": [
+  {
+   "title": "Black Friday and Retail Deals",
+   "summary": "Shoppers are hitting the stores and online platforms for extensive Black Friday sales as inflation drives a heavy focus on budget-friendly bargains. Tech items, streaming services, and retail goods are seeing massive discounts and heavy consumer engagement."
+  },
+  {
+   "title": "Financial Markets and Economic Trends",
+   "summary": "US stock futures are rallying with a notable tech rebound, even as broader market corrections and international recessions loom. Economic pressures and inflation continue to shape consumer habits and corporate performance worldwide."
+  },
+  {
+   "title": "Scientific Discoveries and Space Exploration",
+   "summary": "Researchers and astronomers have unveiled fascinating new findings, ranging from Martian meteorites and wormhole physics to unique deep-sea creatures and space telescope observations. Meanwhile, missions like ESA's Hera continue to reveal intricate details about asteroids."
+  },
+  {
+   "title": "Health, Medical Research, and Wellness",
+   "summary": "Recent medical studies are shedding light on cancer treatments, dementia risks, and brain cell functions, offering new hope through innovative vaccine trials and genetic testing. Experts are also sharing daily wellness tips, dietary supplement insights, and advice on mitigating health hazards."
+  },
+  {
+   "title": "Sports Highlights and League Updates",
+   "summary": "Athletic competitions are in full swing with Thanksgiving football recaps, Formula 1 Grand Prix practice updates, and major roster moves across baseball and hockey. Teams and players are navigating injuries, trades, and high-stakes rivalry matchups."
+  },
+  {
+   "title": "Gaming Industry and Tech Releases",
+   "summary": "The gaming community is buzzing with deep dives into upcoming titles like Grand Theft Auto VI, hardware discounts, and console restocks for Black Friday. Tech companies are also adjusting strategies as AI integration and memory constraints shape the market."
+  },
+  {
+   "title": "Global Politics and Policy",
+   "summary": "International relations remain tense as leaders navigate foreign policy strategies, defense reports, and trade tariffs. Domestically, the Supreme Court prepares to hear major cases while political figures address ongoing legislative and security challenges."
+  }
+ ],
+ "global_summary": "Today's news highlights a bustling marketplace driven by extensive Black Friday shopping and recovering financial markets amidst ongoing economic caution. Scientific and medical advancements continue to make headlines with breakthrough space discoveries and new insights into health and disease. Meanwhile, sports leagues are deep into competitive season matchups, the gaming industry prepares for major title rollouts, and international political developments keep global attention focused on security and trade."
+}
