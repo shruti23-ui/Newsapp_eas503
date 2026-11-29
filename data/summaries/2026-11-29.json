@@ -1,0 +1,25 @@
+{
+ "clusters": [
+  {
+   "title": "Technology and Artificial Intelligence Developments",
+   "summary": "Recent developments in the tech sector feature OpenAI filing a counter-suit against Apple over alleged trade secret theft. Meanwhile, artificial intelligence is increasingly shaping consumer habits, including playing a prominent role as a shopper during Black Friday sales."
+  },
+  {
+   "title": "Sports Highlights and Weekend Action",
+   "summary": "The sports world is buzzing with intense college football matchups, including intense rivalry games and securing spots in championship brackets. In professional basketball, star performances like Victor Wembanyama outdueling Luka Doncic captivated fans as the NBA Cup knockout stage was officially set."
+  },
+  {
+   "title": "Black Friday Deals and Retail Shopping",
+   "summary": "Shoppers are taking advantage of massive discounts across major retail platforms as Black Friday sales continue to dominate the weekend. Tech enthusiasts are finding steep price cuts on popular items like MacBooks, AirPods, and various television models."
+  },
+  {
+   "title": "Scientific Discoveries and Space Exploration",
+   "summary": "Astronomers and physicists have reported fascinating new discoveries, ranging from a giant structure lurking in deep space to evidence of an Earth-like planet hiding beyond Neptune. Researchers are also exploring complex quantum physics problems and innovative approaches to space travel."
+  },
+  {
+   "title": "Health and Medical Research Breakthroughs",
+   "summary": "Recent medical studies offer new insights into healthy aging, highlighting dietary changes to reduce blood sugar spikes and identifying common vitamins linked to sleep quality. Additionally, researchers continue to track international health challenges, including ongoing vaccine trials and disease outbreaks."
+  }
+ ],
+ "global_summary": "Today's news highlights significant developments across technology, featuring major corporate legal battles and shifting AI trends. Sports fans are captivated by high-stakes college football rivalries and professional basketball matchups, while shoppers take advantage of extensive Black Friday retail deals. Meanwhile, the scientific community shares groundbreaking space discoveries and important health research insights."
+}
