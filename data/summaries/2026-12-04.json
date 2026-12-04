@@ -1,0 +1,25 @@
+{
+ "clusters": [
+  {
+   "title": "Entertainment & Culture Awards",
+   "summary": "Critics and award bodies are releasing their comprehensive year-end lists highlighting the best movies, TV shows, and music of 2026. Meanwhile, major streaming platforms and networks are rolling out renewals, first-look photos, and casting updates for upcoming projects."
+  },
+  {
+   "title": "Health & Medical Research",
+   "summary": "Recent health headlines cover a mix of wellness trends, disease updates, and scientific breakthroughs. Experts are warning the public about dangerous online health challenges while medical professionals issue new masking guidelines and track rising COVID and flu cases."
+  },
+  {
+   "title": "Science & Space Exploration",
+   "summary": "Astronomers and physicists continue to uncover major cosmic secrets, from detailed Milky Way maps to deep-sea creature mechanics and quantum physics advancements. Space agencies are also making strides with missions like NASA's Europa Clipper and new orbital debris defense shields."
+  },
+  {
+   "title": "Sports & League Updates",
+   "summary": "Athletic leagues across professional and college sports are facing major roster shifts, coaching hot seats, and structural format changes. Football, basketball, and soccer analysts are breaking down weekly matchups, trade ramifications, and upcoming postseason outlooks."
+  },
+  {
+   "title": "Gaming & Technology",
+   "summary": "The gaming industry is buzzing with studio acquisitions, hardware updates, and anticipated franchise reveals ahead of upcoming award shows. Meanwhile, tech companies face regulatory scrutiny and employee protests over rapid AI integration and security vulnerabilities."
+  }
+ ],
+ "global_summary": "Today's news spans a wide array of developments, highlighted by year-end entertainment roundups, critical health advisories, and major scientific space milestones. In the worlds of sports and gaming, leagues are shifting formats while major studios announce high-profile acquisitions and game reveals. Additionally, financial markets, tech policy, and political updates round out the global landscape."
+}
