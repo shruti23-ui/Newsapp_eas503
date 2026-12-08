@@ -1,21 +1,25 @@
 {
  "clusters": [
   {
-   "title": "NFL Week 13 and Sports Action",
-   "summary": "The weekend's NFL slate brought intense matchups, including the Browns' 27-10 victory over the Bengals and the 49ers' win against the Giants. Meanwhile, Scottie Scheffler triumphed at the Hero World Challenge to claim a $1 million prize. Other updates covered notable player injuries and college football playoff rankings."
+   "title": "Nvidia Scrutiny and Tech Market Selloff",
+   "summary": "Nvidia faces a flurry of intense legal, regulatory, and corporate challenges, including a board lawsuit over CEO Jensen Huang, hidden Beijing agreements, and a compliance officer search. Meanwhile, a broader tech sector selloff hit major indices like the Dow, S&P 500, and Nasdaq amid mounting pressure on artificial intelligence and cybersecurity stocks."
   },
   {
-   "title": "Global Conflicts and International Politics",
-   "summary": "Recent international developments include a Houthi drone strike damaging a skyscraper in the Saudi capital and a friendly fire F-16 crash in the Mideast. In domestic politics, Senator Chuck Schumer announced he will not seek re-election in 2028. Meanwhile, Gadi Eisenkot is positioned to become Israel's next prime minister."
+   "title": "Health, Medicine, and Scientific Research",
+   "summary": "Recent health news highlights the growing popularity and medical adoption of GLP-1 weight loss drugs, alongside new warnings from the World Health Organization regarding cannabis and emerging disease outbreaks. In scientific discovery, researchers are unlocking insights into everything from deep space mapping and quantum states to childhood roots of dementia and cancer susceptibility genes."
   },
   {
-   "title": "Tech, AI, and Gaming Updates",
-   "summary": "The gaming community continues to discuss the massive cultural and gameplay impacts following the release of GTA 6. In the tech sector, companies are exploring new AI agent frameworks and facing ongoing cybersecurity challenges. Apple and other tech giants are also navigating shifting hardware and software strategies."
+   "title": "Entertainment and Pop Culture Updates",
+   "summary": "The entertainment industry is buzzing with high-profile casting announcements, film trailers, and nostalgic remasters, including a new 'Simpsons Movie' parody and 4K updates for classic series like 'The Sopranos.' Personalities and musicians are also making headlines through major tour announcements, family milestones, and public tributes."
   },
   {
-   "title": "Health and Scientific Discoveries",
-   "summary": "New medical studies highlight potential risks associated with popular sleep supplements and various lifestyle habits. In space exploration and astronomy, researchers continue to map distant black holes and analyze solar wind data. Other stories focus on preventative health tips and dietary advice for winter."
+   "title": "Sports Highlights and Betting Scandals",
+   "summary": "The sports world is navigating a mix of high-stakes college football playoff rankings, NFL weekly matchups, and major integrity concerns involving sports betting scandals. Notable developments include guilty verdicts for pitch-rigging in baseball and staggering multi-million dollar gambling admissions connected to professional basketball."
+  },
+  {
+   "title": "Consumer Tech, Gaming, and Software",
+   "summary": "Technology companies are rolling out new software updates, operating system candidate releases, and hardware sales ahead of the holiday season. Industry reports also cover emerging AI features, anti-tracking technology, and upcoming video game showcases like The Game Awards."
   }
  ],
- "global_summary": "Today's news spans a wide variety of topics, highlighted by a busy weekend of NFL football and sports tournaments. International developments feature political shifts in Israel alongside ongoing conflicts in the Middle East. Meanwhile, the tech and gaming industries are heavily focused on AI advancements and the fallout from major game releases."
+ "global_summary": "Today's news spans across multiple sectors, highlighted by significant corporate and legal pressure facing tech giant Nvidia amidst a wider market selloff. In the medical and scientific fields, developments in weight loss drugs, global health warnings, and groundbreaking space and biological research take center stage. Meanwhile, the entertainment and sports worlds are active with major upcoming releases, tour announcements, college playoff rankings, and ongoing sports betting investigations. Finally, consumer technology updates focus on new software releases, upcoming gaming showcases, and evolving AI integrations."
 }
