@@ -1,0 +1,25 @@
+{
+ "clusters": [
+  {
+   "title": "Cybersecurity Breaches Impact States and Systems",
+   "summary": "Recent cyberattacks have knocked state payroll systems offline and triggered a state of emergency in Maryland. Meanwhile, critical Microsoft IIS zero-day vulnerabilities are actively being exploited by criminals."
+  },
+  {
+   "title": "Health Outbreaks and New Medical Approvals",
+   "summary": "U.S. measles cases have surpassed 7,000 across 45 states alongside confirmed deaths acknowledged by the CDC. In other pharmaceutical news, the FDA has approved Eli Lilly's Foundayo pill for Type 2 diabetes."
+  },
+  {
+   "title": "Space Exploration and Astronomical Discoveries",
+   "summary": "NASA's Voyager 1 briefly lost communication before a system reboot restored contact, while astronauts faced a sudden medical evaluation aboard the ISS. Astronomers have also made new findings regarding exomoons, distant dead galaxies, and dark matter-dominated formations."
+  },
+  {
+   "title": "Gaming Industry Announcements and Updates",
+   "summary": "The Game Awards 2026 brought major franchise announcements, including a new Injustice 3 game and an Ace Attorney title for the Switch 2. Developers also shared updates on upcoming remakes like BioShock and KOTOR."
+  },
+  {
+   "title": "Major Boxing Match and Sports Highlights",
+   "summary": "Anthony Joshua secured a victory over Tyson Fury in the long-awaited 'Battle of Britain' boxing event. Across other sports, various college football coaching updates and NFL injury reports are shaping the upcoming week."
+  }
+ ],
+ "global_summary": "Recent national news features significant cybersecurity challenges impacting state systems alongside ongoing health updates regarding measles outbreaks and new pharmaceutical approvals. In science and technology, space agencies continue managing remote missions while gaming conventions reveal major upcoming releases. Additionally, sports headlines are dominated by high-profile boxing matches and routine professional league updates."
+}
