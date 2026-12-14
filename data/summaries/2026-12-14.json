@@ -1,0 +1,25 @@
+{
+ "clusters": [
+  {
+   "title": "Markets, Economy, and Financial Concerns",
+   "summary": "Wall Street is experiencing growing bear market worries as rate hikes and slowing revenue growth impact major tech and banking sectors. Analysts and investors are debating the long-term impacts of Federal Reserve policies on market stability and economic health."
+  },
+  {
+   "title": "Artificial Intelligence and Cybersecurity Threats",
+   "summary": "Lawmakers and tech experts are ramping up warnings regarding AI-fueled cyberattacks, leading to federal security reviews and urgent calls to action. Meanwhile, researchers continue to uncover sophisticated vulnerabilities involving automated phishing and malicious exploitation of software keys."
+  },
+  {
+   "title": "Health Outbreaks and Medical Discoveries",
+   "summary": "Health officials are tracking rising measles cases and the spread of new COVID-19 variants across several states. In medical research, scientists have uncovered novel biological insights regarding brain fluid flow during sleep and gut health traits associated with longevity."
+  },
+  {
+   "title": "Space Exploration and Astronomical Discoveries",
+   "summary": "NASA and international space agencies have shared major updates ranging from lunar rover tracking to unprecedented telescope observations of distant galaxies. Meanwhile, astronauts faced unexpected medical evaluations aboard the International Space Station, prompting a prompt return to Earth."
+  },
+  {
+   "title": "Global News and Political Developments",
+   "summary": "Political leaders are navigating shifting trade policies, government funding bills, and international diplomatic agreements. At the same time, communities are responding to tragic local incidents, severe industrial accidents, and ongoing public demonstrations."
+  }
+ ],
+ "global_summary": "Today's news highlights growing economic and market anxieties alongside significant advancements and threats in artificial intelligence and cybersecurity. Public health officials are closely monitoring rising infectious disease outbreaks, while astronomers share groundbreaking discoveries from across the solar system. Globally, political developments and tragic local events continue to shape headlines across industries."
+}
