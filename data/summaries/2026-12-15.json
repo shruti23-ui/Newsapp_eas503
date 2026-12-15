@@ -1,0 +1,17 @@
+{
+ "clusters": [
+  {
+   "title": "Entertainment & Celebrity Industry News",
+   "summary": "Recent celebrity news covers the passing of notable figures like Journey drummer Deen Castronovo and actor Lee Majors, alongside milestone birthdays for legends like Dick Van Dyke. Meanwhile, Hollywood and Broadway continue to navigate shifting schedules, casting updates, and various cultural events."
+  },
+  {
+   "title": "Health, Viruses, and Medical Studies",
+   "summary": "Public health officials are tracking rising COVID-19 hospitalizations and localized measles outbreaks as the winter holiday season approaches. Concurrently, new scientific and medical studies offer fresh insights into everyday health habits, diet risks, and sleep patterns."
+  },
+  {
+   "title": "Tech, Cybersecurity, and AI Developments",
+   "summary": "Cybersecurity experts are responding to critical vulnerabilities affecting government and enterprise servers, including major exploits linked to Microsoft infrastructure. At the same time, artificial intelligence continues to drive discussions across entertainment, finance, and hardware manufacturing."
+  }
+ ],
+ "global_summary": "Today's news spans major developments across global financial markets, technology breakthroughs, and public health updates ahead of the holidays. Entertainment and sports headlines also capture significant attention with recent industry passings, weekend game results, and cultural milestones. Overall, stories highlight ongoing challenges in cybersecurity, economic forecasting, and international diplomacy."
+}
