@@ -1,25 +1,33 @@
 {
  "clusters": [
   {
-   "title": "Financial Markets and Economic Shifts",
-   "summary": "Global stock markets face pressure and volatility amid tech sector adjustments, corporate debt concerns, and central economic updates. Analysts watch closely as currency risks, market selloffs, and shifting corporate strategies impact investor confidence."
+   "title": "Stock Market Decline and Corporate Moves",
+   "summary": "Major stock indices dropped as the Dow fell 500 points and the S&P 500 and Nasdaq declined amid pressure on bank stocks. Meanwhile, Oracle stock jumped following a strong earnings and revenue beat, and AstraZeneca announced a multi-billion dollar acquisition of US biotech firm Rhythm."
   },
   {
-   "title": "Health, Medicine, and Disease Outbreaks",
-   "summary": "Public health officials report rising concerns over various illnesses, including measles outbreaks, deadly seasonal sicknesses, and emerging viral threats. Meanwhile, new medical studies highlight links between lifestyle habits, chronic conditions, and wellness treatments."
+   "title": "AI Advancements and Industry Developments",
+   "summary": "Nvidia is planning a revival after its stock erased recent gains, even as it reportedly pauses AI chip shipments to China. Other developments include new music AI tools from Google, Apple integrating advanced features for developers, and growing discussions surrounding AI safety frameworks."
   },
   {
-   "title": "Space Exploration and Astronomical Discoveries",
-   "summary": "Astronomers and space agencies celebrate major discoveries, including mysterious structures at the edge of the solar system and rare meteorite finds. Space programs also advance their latest rocket tests, satellite launches, and deep-space imaging missions."
+   "title": "Healthcare, Disease Outbreaks, and Medical Research",
+   "summary": "Health officials are monitoring rising cases of respiratory illnesses, COVID variants, and a surging flu season impacting multiple regions. Meanwhile, new studies highlight breakthroughs in cancer detection, Alzheimer's research, and the physical impacts of various pharmaceutical treatments."
   },
   {
-   "title": "Artificial Intelligence and Tech Industry Updates",
-   "summary": "Major technology companies roll out new artificial intelligence capabilities, voice-controlled interfaces, and software updates amidst ongoing industry debate. At the same time, regulators and firms navigate security challenges, user backlash, and strategic shifts."
+   "title": "Astronomical Discoveries and Space Exploration",
+   "summary": "Astronomers have uncovered distant cosmic wonders, including a massive early-universe galaxy cluster and a record-breaking pair of supermassive black holes. Additionally, NASA and private space programs continue their missions with recent spacecraft flybys and propulsion tests."
   },
   {
-   "title": "Professional Sports and League Developments",
-   "summary": "Athletes, teams, and leagues across football, basketball, and collegiate sports manage high-stakes game outcomes, contract disputes, and roster changes. Coaches and organizations address performance challenges as regular seasons push toward playoff races."
+   "title": "Sports Updates and League Shifts",
+   "summary": "The sports world is seeing heavy movement across college football and professional leagues, including coaching changes, playoff race implications, and player drafts. Notable updates span NFL power rankings, college football eligibility rulings, and ongoing preparations for upcoming international athletic events."
+  },
+  {
+   "title": "Consumer Tech, Gaming, and Software Updates",
+   "summary": "Apple released new developer betas and updated its software ecosystem, while gaming communities discuss upcoming titles and hardware rumors like the Nintendo Switch 2 Pro Controller. Cybersecurity concerns also arose as phishing kits targeted thousands of Microsoft 365 accounts."
+  },
+  {
+   "title": "Global Politics and Government Actions",
+   "summary": "Political leaders are navigating major shifts, highlighted by Mike Johnson delivering his final speech as House speaker and discussions surrounding international trade and defense. Additionally, Russia and Ukraine completed a massive exchange of thousands of prisoners of war."
   }
  ],
- "global_summary": "Global news spans fluctuating financial markets, ongoing public health vigilance, and groundbreaking astronomical discoveries. The technology sector continues to advance artificial intelligence tools while addressing regulatory and security hurdles. Meanwhile, sports leagues navigate intense competition, roster adjustments, and high-profile games as teams push toward the postseason."
+ "global_summary": "Financial markets faced a downturn with falling stock indices, while corporate acquisitions and strong earnings reports provided bright spots for individual companies. In the technology and science sectors, advancements in artificial intelligence, new consumer tech updates, and major astronomical discoveries made headlines. Meanwhile, public health officials urged caution amid rising seasonal respiratory illnesses, and global politics saw significant diplomatic and leadership developments."
 }
