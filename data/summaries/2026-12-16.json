@@ -1,0 +1,25 @@
+{
+ "clusters": [
+  {
+   "title": "Financial Markets and Economic Shifts",
+   "summary": "Global stock markets face pressure and volatility amid tech sector adjustments, corporate debt concerns, and central economic updates. Analysts watch closely as currency risks, market selloffs, and shifting corporate strategies impact investor confidence."
+  },
+  {
+   "title": "Health, Medicine, and Disease Outbreaks",
+   "summary": "Public health officials report rising concerns over various illnesses, including measles outbreaks, deadly seasonal sicknesses, and emerging viral threats. Meanwhile, new medical studies highlight links between lifestyle habits, chronic conditions, and wellness treatments."
+  },
+  {
+   "title": "Space Exploration and Astronomical Discoveries",
+   "summary": "Astronomers and space agencies celebrate major discoveries, including mysterious structures at the edge of the solar system and rare meteorite finds. Space programs also advance their latest rocket tests, satellite launches, and deep-space imaging missions."
+  },
+  {
+   "title": "Artificial Intelligence and Tech Industry Updates",
+   "summary": "Major technology companies roll out new artificial intelligence capabilities, voice-controlled interfaces, and software updates amidst ongoing industry debate. At the same time, regulators and firms navigate security challenges, user backlash, and strategic shifts."
+  },
+  {
+   "title": "Professional Sports and League Developments",
+   "summary": "Athletes, teams, and leagues across football, basketball, and collegiate sports manage high-stakes game outcomes, contract disputes, and roster changes. Coaches and organizations address performance challenges as regular seasons push toward playoff races."
+  }
+ ],
+ "global_summary": "Global news spans fluctuating financial markets, ongoing public health vigilance, and groundbreaking astronomical discoveries. The technology sector continues to advance artificial intelligence tools while addressing regulatory and security hurdles. Meanwhile, sports leagues navigate intense competition, roster adjustments, and high-profile games as teams push toward the postseason."
+}
