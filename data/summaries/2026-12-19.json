@@ -1,0 +1,25 @@
+{
+ "clusters": [
+  {
+   "title": "Entertainment and Pop Culture",
+   "summary": "The new 'Avengers: Doomsday' movie has broken box office records with a massive preview opening despite receiving mixed critical review scores. Meanwhile, various celebrity updates, relationship revelations, and sports highlights capture public attention across the entertainment industry."
+  },
+  {
+   "title": "Health and Disease Outbreaks",
+   "summary": "Public health concerns grow as measles outbreaks and rising COVID hotspots prompt renewed scrutiny from medical officials and lawmakers. Additionally, new studies explore health guidelines, longevity secrets, and scientific breakthroughs regarding memory and disease tracking."
+  },
+  {
+   "title": "Technology and AI Developments",
+   "summary": "Major developments in artificial intelligence feature rising cyberattacks from state actors, hardware theft incidents involving Nvidia chips, and new productivity tools. Tech companies continue pushing local AI integrations while navigating security warnings and hardware updates."
+  },
+  {
+   "title": "Science and Space Discoveries",
+   "summary": "Astronomers and physicists have achieved record-breaking milestones, including near-freezing superconductivity and gravitational-wave signals. Meanwhile, space agencies map ancient planetary structures on Mars and prepare for upcoming lunar and astronaut missions."
+  },
+  {
+   "title": "Global News and Politics",
+   "summary": "International affairs feature leadership changes, central bank rate hikes, and legal updates including Luigi Mangione's sentencing. Domestic policy debates continue over regional legislation, delivery models, and public infrastructure projects."
+  }
+ ],
+ "global_summary": "Today's news spans record-breaking entertainment openings, pressing public health outbreaks, and rapid advancements in artificial intelligence and space exploration. Global markets and political landscapes experience shifts through new central bank policies, security warnings, and legislative battles. Meanwhile, scientific breakthroughs in physics and astronomy continue to reshape our understanding of the universe."
+}
