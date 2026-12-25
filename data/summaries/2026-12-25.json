@@ -1,0 +1,25 @@
+{
+ "clusters": [
+  {
+   "title": "Stock Market and Financial Updates",
+   "summary": "Stocks closed higher in a shortened trading session, raising investor hopes for a year-end Santa Claus rally. Meanwhile, extreme volatility in major tech stocks like Nvidia and macroeconomic pressures continue to define a wild year on Wall Street."
+  },
+  {
+   "title": "Artificial Intelligence Advancements and Backlash",
+   "summary": "Rapid advancements in artificial intelligence, including claims that models are now smarter than humans, are meeting growing public and regulatory pushback. Industry leaders continue to debate the future trajectory of superintelligence and commercial AI integration."
+  },
+  {
+   "title": "Healthcare and Disease Outbreaks",
+   "summary": "Health officials are tracking rising measles outbreaks and declaring emergencies in multiple regions while urging caution regarding seasonal flu and COVID-19 hospitalizations. Meanwhile, researchers are making strides with experimental cancer vaccines and studying gut-brain connections."
+  },
+  {
+   "title": "Space Exploration and Astronomy Discoveries",
+   "summary": "Astronomers and space agencies are celebrating major milestones, from the Webb telescope spotting possible first-generation stars to the Voyager 1 spacecraft returning science data once again. Additionally, astronauts are conducting urgent Christmas Eve spacewalks to perform critical space station repairs."
+  },
+  {
+   "title": "Sports and Holiday Entertainment",
+   "summary": "The NFL and NBA are gearing up for high-stakes holiday weekend matchups, playoff race implications, and fantasy football finales. Concurrently, movie box offices are surging as blockbuster films draw massive holiday crowds."
+  }
+ ],
+ "global_summary": "Global news is marked by significant developments in artificial intelligence regulation, fluctuating financial markets hoping for a year-end rally, and ongoing public health alerts regarding measles and winter viruses. In science and technology, space agencies are celebrating new astronomical discoveries while executing critical station repairs. Meanwhile, entertainment, sports leagues, and holiday box offices are experiencing massive engagement as the year draws to a close."
+}
