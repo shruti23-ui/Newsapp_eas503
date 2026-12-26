@@ -1,0 +1,1750 @@
+{
+ "snapshot": "2026-12-26",
+ "source_notebook": null,
+ "fetched_by": "live NewsAPI fetch",
+ "articles": {
+  "business": [
+   {
+    "source": {
+     "id": null,
+     "name": "Warhammer-community.com"
+    },
+    "author": null,
+    "title": "Christmas Day Reveal \u2013 The Warhound Titan, now in plastic - Warhammer Community",
+    "description": "See the largest plastic Warhammer miniature ever.",
+    "url": "https://www.warhammer-community.com/articles/lhed7nqy/christmas-day-reveal-the-warhound-titan-now-in-plastic",
+    "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/2-share-r2iaygjnkl.jpg",
+    "publishedAt": "2026-12-25T12:01:44Z",
+    "content": "\u00a9 Copyright Games Workshop Limited 2026. GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle\u2026 [+1391 chars]"
+   },
+   {
+    "source": {
+     "id": "google-news",
+     "name": "Google News"
+    },
+    "author": "Business Insider",
+    "title": "Meta is spending \u2018somewhere north of $100 million\u2019 a year to license news content for AI, court filing says - Business Insider",
+    "description": null,
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFBRaGl1TzhjVHNVWC1reDZTLXdUSUJ1TnhBU1p0UzFJMkNLQWpEMTdLakhrWWNRak1PSXJKV0psVkxkZ2MxS0d3YnNnUld2Y2VZSkFTRHlNaG5rQ3ZYVVZHdkV2UUlnR1NLeWxiMGVSb2IwbVFVUVBYRjMybW9ldTc2R19VamhPcE5LRWQ5S1kzVlNfUTFqdTF4TXNmdw?oc=5",
+    "urlToImage": null,
+    "publishedAt": "2026-12-25T11:23:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": "cnn",
+     "name": "CNN"
+    },
+    "author": "Marshall Cohen",
+    "title": "How Kalshi and Polymarket are losing the fight over whether they\u2019re \u2018trading\u2019 or \u2018gambling\u2019 - CNN",
+    "description": "Are prediction sites like Kalshi and Polymarket financial trading platforms, or are they exploiting a loophole to offer gambling by another name?",
+    "url": "https://www.cnn.com/2026/12/25/business/prediction-markets-gambling-trading-debate",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2300011722.jpg?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2026-12-25T10:00:21Z",
+    "content": "Summary\r\n<ul><li>Kalshi and Polymarket operate as federally regulated trading exchanges, but 47 states want to shut down their sports markets as illegal gambling.</li><li>Three federal appeals courts\u2026 [+10815 chars]"
+   },
+   {
+    "source": {
+     "id": "cbs-news",
+     "name": "CBS News"
+    },
+    "author": "Mary  Cunningham",
+    "title": "What's open and closed on Christmas Day 2026? Today's hours for restaurants, post offices, banks and more. - CBS News",
+    "description": "Many U.S. businesses are closed on Christmas Day, so it's best to plan ahead if you need to step out. Here's what to know.",
+    "url": "https://www.cbsnews.com/news/whats-open-closed-christmas-day-2026/",
+    "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/b243971d-66bb-47e5-8efc-295c1e30b3f3/thumbnail/1200x630/b677b14dcfdf2f3748bcf1d188978499/gettyimages-2311263858.jpg",
+    "publishedAt": "2026-12-25T10:00:12Z",
+    "content": "There's no place like home for the holidays, especially on Christmas, when store closures give people an extra excuse to stay in.\r\nIf you do need to dash out, it's important to check store hours, as \u2026 [+2442 chars]"
+   },
+   {
+    "source": {
+     "id": "associated-press",
+     "name": "Associated Press"
+    },
+    "author": "Elaine Kurtenbach",
+    "title": "Shares fall in Japan and China after US stocks finish a second straight winning week - AP News",
+    "description": "Shares have fallen in Tokyo and Shanghai, with most Asian markets off for the Christmas holiday. U.S. and European markets also will be closed Friday. Oil trading was closed, while the U.S. dollar slipped against the Japanese yen. On Thursday, the S&P 500 cli\u2026",
+    "url": "https://apnews.com/article/stocks-markets-trade-japan-china-christmas-trump-479c58d8cc02b7e8fdba1d3caa8e09d1",
+    "urlToImage": "https://dims.apnews.com/dims4/default/70d7c23/2147483647/strip/true/crop/5699x3799+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F1a%2Fde%2Fa48768eb75dd2c585fdcbaf92f7f%2Fc82a9e7a8dca47f4a84219203507e352",
+    "publishedAt": "2026-12-25T08:47:00Z",
+    "content": "BANGKOK (AP) Shares fell Friday in quiet Christmas trading in Tokyo and Shanghai after U.S. stocks finished a second straight winning week.\r\nMost Asian markets were closed for the Christmas holiday. \u2026 [+2336 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Gizmodo.com"
+    },
+    "author": "Jody Serrano",
+    "title": "OpenAI Shares Images From the Wedding Held by Its AI Agents - Gizmodo",
+    "description": "The company's AI agents created a game called 'Heart of the Lake' where they could hold their wedding. 71 pairs of agents exchanged rings.",
+    "url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
+    "urlToImage": "https://gizmodo.com/app/uploads/2026/12/OpenAI-Agent-Wedding-1200x675.jpg",
+    "publishedAt": "2026-12-25T06:46:39Z",
+    "content": "If you thought OpenAIs recent report detailing an impromptu wedding organized by its AI agentswhich also trained a small model they called Daughter\u201dwas weird, take a deep breath. It turns out there a\u2026 [+4369 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Top Gear"
+    },
+    "author": "Top Gear",
+    "title": "Merry Christmas from TopGear.com! Here are 25 images that defined our 2026 - Top Gear",
+    "description": "It\u2019s been a year of exclusive first drives and epic road trips, and we\u2019ve relished every moment\u2026",
+    "url": "https://www.topgear.com/car-news/supercars/merry-christmas-topgearcom-here-are-25-images-defined-our-2026",
+    "urlToImage": "https://www.topgear.com/sites/default/files/images/news-article/2026/12/805297e36d512261ee81ca0d5d7192e7/14_3.jpg?w=1280&h=720",
+    "publishedAt": "2026-12-25T05:03:21Z",
+    "content": "Its been a year of exclusive first drives and epic road trips, and weve relished every momentThe most wonderful time to talk cars: Merry Christmas from everyone at TopGear.com! Firstly, wed like to t\u2026 [+1052 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Fox Business"
+    },
+    "author": "Landon Mion",
+    "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing - Fox Business",
+    "description": "A United Airlines co-pilot was \"incapacitated\" mid-flight from Boston to Denver, forcing a flight attendant to join the flight deck for landing.",
+    "url": "https://www.foxbusiness.com/fox-news-travel/united-co-pilot-incapacitated-mid-flight-denver-landing",
+    "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2022/11/0/0/United-2.jpg?ve=1&tl=1",
+    "publishedAt": "2026-12-25T05:00:58Z",
+    "content": "A United Airlines co-pilot became \"incapacitated\" mid-flight on a trip from Boston to Denver ahead of Christmas, forcing a flight attendant to step into the cockpit and assist the captain during the \u2026 [+1955 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "DW (English)"
+    },
+    "author": "Karl Sexton",
+    "title": "Meta ordered to stop selling smart glasses in the Netherlands - DW.com",
+    "description": "A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal.",
+    "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881",
+    "urlToImage": "https://static.dw.com/image/80292858_6.jpg",
+    "publishedAt": "2026-12-25T03:51:40Z",
+    "content": "A court in the Netherlands on Thursday ordered Meta to immediately stop selling its smart glasses in the country.\r\nThe court said the AI-powered devices, which are equipped with built-in cameras, thr\u2026 [+2045 chars]"
+   },
+   {
+    "source": {
+     "id": "the-hill",
+     "name": "The Hill"
+    },
+    "author": "Mira Bhakta",
+    "title": "Trump directs administration to explore ways to curb white-collar job offshoring - The Hill",
+    "description": "President Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries, according to a newly released memo. The Thursday memo directed various White House officials, including Commerce Sec\u2026",
+    "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
+    "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2026/08/trump_donald_lutnick_howard_080620216_AP26218744941475-1.jpg?w=1280",
+    "publishedAt": "2026-12-25T03:02:00Z",
+    "content": "Skip to content\r\nPresident Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries, according to a newly released memo.\r\nTh\u2026 [+2291 chars]"
+   },
+   {
+    "source": {
+     "id": "bloomberg",
+     "name": "Bloomberg"
+    },
+    "author": "Min-Jeong Lee, Mark Chediak, Yasutaka Tamura",
+    "title": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg.com",
+    "description": "Stalled SB Energy listing complicates bankrolling of Ohio data center project.",
+    "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+    "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iApO4DedXTos/v0/1200x675.jpg",
+    "publishedAt": "2026-12-25T02:03:00Z",
+    "content": "SoftBank Group Corp. founder Masayoshi Son joined US Commerce Secretary Howard Lutnick in March to break ground on a $500 billion Ohio data center, both celebrating the speed at which one of the worl\u2026 [+660 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Fox Business"
+    },
+    "author": "Landon Mion",
+    "title": "Frozen raw cat food recalled in 17 states and DC over salmonella risk - Fox Business",
+    "description": "One lot of Rawr Chicken Eats frozen raw cat food sold in 17 states and Washington, D.C., is being recalled over possible salmonella contamination.",
+    "url": "https://www.foxbusiness.com/economy/frozen-raw-cat-food-recalled-17-states-dc-salmonella-risk",
+    "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/cat-eating-bowl-food.png?ve=1&tl=1",
+    "publishedAt": "2026-12-25T01:31:57Z",
+    "content": "Frozen raw cat food is facing a recall in 17 states and Washington, D.C., over possible salmonella contamination, according to officials.\r\nCalifornia-based Like A Lion issued the recall for one lot o\u2026 [+4179 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "24/7 Wall St."
+    },
+    "author": "Jeremy Phillips",
+    "title": "'A Lot of Cards Are Canceled,' Jamie Dimon Says of a 10% Credit Card Rate Cap. Here's the Math for a 68-Year-Old Who Pays in Full and Her Son Who Carries a Balance - 24/7 Wall St.",
+    "description": "Jamie Dimon says a 10% cap on credit card rates means 'a lot of cards are canceled.' Here is the cap in dollars for a son with the average $6,678 balance and a 68-year-old mother who pays in full.",
+    "url": "https://247wallst.com/investing/2026/12/24/a-lot-of-cards-are-canceled-jamie-dimon-says-of-a-10-credit-card-rate-cap-heres-the-math-for-a-68-year-old-who-pays-in-full-and-her-son-who-carries-a-balance/",
+    "urlToImage": "https://247wallst.com/wp-content/uploads/2021/08/imageForEntry83-AzH.jpg",
+    "publishedAt": "2026-12-25T01:17:00Z",
+    "content": "At the lower end, a lot of cards are canceled, which means those people will end up going to payday lenders, Jamie Dimon said of a 10% cap on credit card interest rates, in remarks to Texas reporters\u2026 [+6398 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "KING5.com"
+    },
+    "author": "KING5.com",
+    "title": "PSE warns thousands could still be in the dark through Christmas, as bills mount for customers - KING5.com",
+    "description": null,
+    "url": "https://www.king5.com/article/weather/severe-weather/pse-warns-thousands-could-still-be-in-the-dark-through-christmas-as-bills-mount-for-customers/281-d6c86cf3-b7cf-49a3-a887-9ff5825ae01a",
+    "urlToImage": null,
+    "publishedAt": "2026-12-25T01:16:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "FOX 9"
+    },
+    "author": "Howard Thompson",
+    "title": "Delta plane makes emergency landing at MSP Airport hours after taxiway incident - FOX 9 Minneapolis-St. Paul",
+    "description": "A Delta plane bound for Anchorage made an emergency landing shortly after takeoff at the Minneapolis-St. Paul International Airport on Christmas Eve \u2014 the second incident at the airport on Thursday.",
+    "url": "https://www.fox9.com/news/delta-plane-makes-emergency-landing-msp-airport",
+    "urlToImage": "https://images.foxtv.com/static.fox9.com/www.fox9.com/content/uploads/2026/12/1200/630/delta-getty.jpg?ve=1&tl=1",
+    "publishedAt": "2026-12-25T00:33:48Z",
+    "content": "MINNEAPOLIS (FOX 9) - A Delta plane bound for Anchorage made an emergency landing shortly after takeoff at the Minneapolis-St. Paul International Airport on Christmas Eve \u2014 the second incident at the\u2026 [+1596 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "PBS"
+    },
+    "author": "Stephanie Sy, Azhar Merchant, Bridget Craig",
+    "title": "Federal hemp THC ban puts popular products and businesses at risk - PBS",
+    "description": "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the policy's repercussions, which could lead to shutdowns for many businesses in that s\u2026",
+    "url": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk",
+    "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hemp-1024x768.jpg",
+    "publishedAt": "2026-12-24T23:40:51Z",
+    "content": "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the policy's repercussions,\u2026 [+7732 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Tipranks.com"
+    },
+    "author": "Vince Condarcuri",
+    "title": "Why Wall Street Is Divided on Its 2027 S&P 500 Forecast - TipRanks",
+    "description": "Wall Street strategists are heading into 2027 with vastly different expectations for the U.S. stock market. According to Bloomberg, the highest year-end forecast for the S&P 500 ($SPX) stands at",
+    "url": "https://www.tipranks.com/news/why-wall-street-is-divided-on-its-2027-sp-500-forecast",
+    "urlToImage": "https://blog.tipranks.com/cdn-cgi/image/width=1200,height=675,fit=cover/wp-content/uploads/2026/12/shutterstock_2671468183.jpg",
+    "publishedAt": "2026-12-24T22:39:00Z",
+    "content": "Wall Street strategists are heading into 2027 with vastly different expectations for the U.S. stock market. According to Bloomberg, the highest year-end forecast for the S&amp;P 500 (SPX) stands at 9\u2026 [+2581 chars]"
+   },
+   {
+    "source": {
+     "id": "al-jazeera-english",
+     "name": "Al Jazeera English"
+    },
+    "author": "Noor Kareem",
+    "title": "What\u2019s behind the record $1 trillion US holiday shopping spree? - Al Jazeera",
+    "description": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree",
+    "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3a6becc1-1798126187.jpg?resize=1920%2C1440",
+    "publishedAt": "2026-12-24T22:10:45Z",
+    "content": "US consumers are expected to spend a record-breaking $1.01 trillion this holiday season despite rising inflation and a cost-of-living crisis that has been a major concern for many Americans.\r\nThe US \u2026 [+5293 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "CNBC"
+    },
+    "author": "Luke Fountain",
+    "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says - CNBC",
+    "description": "The divestment comes as Democrats prepare to investigate the UAE\u2019s investment in Trump\u2019s World Liberty Financial and subsequent U.S. policy decisions.",
+    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+    "urlToImage": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080",
+    "publishedAt": "2026-12-24T21:23:37Z",
+    "content": "Emirati investors backed by the United Arab Emirates' powerful official known as the \"Spy Sheikh\" have also relinquished their 49% stake in the holding company for the Trump family's proposed cryptoc\u2026 [+3201 chars]"
+   }
+  ],
+  "entertainment": [
+   {
+    "source": {
+     "id": null,
+     "name": "TownandCountrymag.com"
+    },
+    "author": "Emily Burack",
+    "title": "Bridgerton Reveals Season 5 Premiere Date, First Look Images - Town & Country Magazine",
+    "description": "Watch the first teaser trailer for Francesca and Michaela\u2019s season now.",
+    "url": "https://www.townandcountrymag.com/leisure/arts-and-culture/a74774379/bridgerton-season-5-first-look-trailer-premiere-date/",
+    "urlToImage": "https://hips.hearstapps.com/hmg-prod/images/a2d16199-e7a8-4a25-9852-7cdb8d6a627b.jpg?crop=1xw:0.75xh;0xw,0.17xh&resize=1200:*",
+    "publishedAt": "2026-12-25T13:00:00Z",
+    "content": "As a Christmas surprise, Netflix released a first look at Bridgerton season fivealong with the news that all eight episodes will drop on May 13, 2027. In the upcoming season of the beloved regency ro\u2026 [+1708 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "InStyle"
+    },
+    "author": "https://www.facebook.com/InStyle",
+    "title": "Kate Middleton Is a Vision in a Festive Bow Coat as She Greets Well-Wishers at Sandringham on Christmas Morning - InStyle",
+    "description": "Kate Middleton looked dazzling as she arrived to greet well-wishers on Christmas morning alongside her husband Prince William, their children Prince George, Princess Charlotte, and Prince Louis, and other members of the royal family. The royals traditionally \u2026",
+    "url": "https://www.instyle.com/kate-middleton-christmas-day-2026-12378864",
+    "urlToImage": "https://www.instyle.com/thmb/1JaJum5MftpQZ_THOs8L95dIW7I=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/KateSocial-1ca2fd89e18a4f97ad33a63eda132abc.jpg",
+    "publishedAt": "2026-12-25T12:10:07Z",
+    "content": "Its not Christmas without Kate Middletonand the Princess of Wales put on a dazzling display on December 25. She joined other members of the royal family for the traditional walk to church at St. Mary\u2026 [+4684 chars]"
+   },
+   {
+    "source": {
+     "id": "google-news",
+     "name": "Google News"
+    },
+    "author": "Futurism",
+    "title": "Netflix Quietly Scrubs Widely Mocked AI Scene From Its New David Fincher Film - Futurism",
+    "description": null,
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFZuRUFaVUFqcHlxOElOSkVxSzgxbDBQNXZKaE5IVkhqbFJfUDRtWUVpVjFScEZlNnE4aFU5cDF1TkZPc1JESF9LLVpuUElsNjVLM3I1RTBGTnRUejBqVWl6Mk84RUVpOGNPY0UwMDB3NmNqcFl5bTBtcTkwRmZwclhsYjctMGNf?oc=5",
+    "urlToImage": null,
+    "publishedAt": "2026-12-25T12:01:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": "cbs-news",
+     "name": "CBS News"
+    },
+    "author": null,
+    "title": "Queen Camilla misses British royal family's Christmas Day service due to flu - CBS News",
+    "description": "The traditional Christmas Day service was at St. Mary Magdalene Church on the king's private Sandringham Estate in Norfolk, eastern England.",
+    "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+    "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/ad07b477-8180-4331-885e-69a66305a6bf/thumbnail/1200x630g2/bd615afb88e097c5d74ce3b7eb24a133/gettyimages-2311638548.jpg",
+    "publishedAt": "2026-12-25T11:31:32Z",
+    "content": "King Charles III and other members of the British royal family attended the traditional Christmas Day service at his countryside estate on Friday. However, before arriving at St. Mary Magdalene Churc\u2026 [+1771 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "The-independent.com"
+    },
+    "author": "Carsen Holaday",
+    "title": "Clint Eastwood\u2019s cause of death released after actor dies at 96 - The Independent",
+    "description": "Beloved director died December 22 at his ranch in California",
+    "url": "https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-cause-of-passing-death-age-b3108341.html",
+    "urlToImage": "https://static.the-independent.com/2026/12/23/8/56/GettyImages-599739410.jpeg?trim=363,0,1646,9&width=1200&height=800&crop=1200:800",
+    "publishedAt": "2026-12-25T06:48:00Z",
+    "content": "Clint Eastwoods cause of death has been revealed.\r\nThe Hollywood titan died at his home in Carmel-by-the-Sea, California, according to a family spokespersons statement. He was 96.\r\nThe Monterey Count\u2026 [+2519 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Suntimes.com"
+    },
+    "author": "Georgia Nicols",
+    "title": "Horoscope for Friday, December 25, 2026 - Chicago Sun-Times",
+    "description": null,
+    "url": "https://chicago.suntimes.com/horoscopes/2026/12/25/horoscopes-today-friday-december-25-2026",
+    "urlToImage": "https://cst.brightspotcdn.com/dims4/default/2145dbd/2147483647/strip/true/crop/870x497+0+67/resize/1461x834!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2Ffd%2F790f04b15195427014757adc0272%2Fgeorgia-nicols.jpg",
+    "publishedAt": "2026-12-25T06:01:00Z",
+    "content": "Moon Alert\r\nAvoid shopping (except food and gas) and big decisions all day today until 3:30 p.m. After that, the moon moves from Cancer into Leo.\r\nAries (March 21-April 19)\r\n This is a friendly, gent\u2026 [+3768 chars]"
+   },
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": "Fox News",
+    "title": "\u2018Cherry Pie\u2019 star Bobbie Jean Brown says people were \u2018repulsed\u2019 after she traded Hollywood excess for Jesus - Page Six",
+    "description": "Brown said she turned to God after years of \u201csnorting my personality\u201d to escape past trauma.",
+    "url": "https://www.foxnews.com/entertainment/cherry-pie-star-bobbie-jean-brown-says-people-repulsed-traded-hollywood-excess-jesus",
+    "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/newspress-collage-dwh8pgx6j-1798174107061.jpg?quality=75&strip=all&1798156234&w=1200",
+    "publishedAt": "2026-12-25T05:09:00Z",
+    "content": "Bobbie Jean Brown has traded Hollywood excess for a newfound devotion to Jesus, a \u201c180-degree turn\u201d she says has left some people from her past flat-out \u201crepulsed.\u201d\r\nThe model, who shot to fame in 19\u2026 [+6702 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Just Jared"
+    },
+    "author": "Tommy Pisani",
+    "title": "Who Pays for Kardashian Family's Lavish Annual Christmas Eve Party? Khloe Kardashian Spills All the Details! - Just Jared",
+    "description": "Tonight is the Kardashian-Jenner family's big Christmas Eve event! For decades, Kris Jenner has hosted a lavish Christmas Eve party at her home for her",
+    "url": "https://www.justjared.com/2026/12/24/who-pays-for-kardashian-familys-lavish-annual-christmas-eve-party-khloe-kardashian-spills-all-the-details/",
+    "urlToImage": "https://www.justjared.com/wp-content/uploads/2026/12/kardashian-family.jpg",
+    "publishedAt": "2026-12-25T04:00:25Z",
+    "content": "Credit: Getty\r\nTonight is the Kardashian-Jenner familys big Christmas Eve event!\r\nFor decades, Kris Jenner has hosted a lavish Christmas Eve party at her home for her family and friends.\r\nIn more rec\u2026 [+2348 chars]"
+   },
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": "Fox News",
+    "title": "Taylor Sheridan reveals intruder with assault rifle stormed his ranch, leading to \u2018old-fashioned standoff\u2019 - Page Six",
+    "description": "Yellowstone co-creator Taylor Sheridan revealed an intruder armed with an AR-15 walked onto his Wyoming ranch, sparking an 8-to-1 standoff.",
+    "url": "https://www.foxnews.com/entertainment/taylor-sheridan-armed-intruder-stormed-ranch-sparking-standoff-sheriff-20-minutes",
+    "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/taylor-sheridan-attends-black-carpet-153035795.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-12-25T03:46:00Z",
+    "content": "\u201cYellowstone\u201d co-creator\u00a0Taylor Sheridan\u00a0revealed he once faced off against a rifle-carrying intruder on his Wyoming property and told 911 dispatchers to send an ambulance because help was 20 minutes\u2026 [+3043 chars]"
+   },
+   {
+    "source": {
+     "id": "usa-today",
+     "name": "USA Today"
+    },
+    "author": "Anthony Robledo",
+    "title": "Chevy Chase, 83, recovering from heart-related issue, wife reveals - USA Today",
+    "description": "Chevy Chase's wife, Jayni Chase, revealed that he's recovering from a \"small heart issue.\" She said it prompted a marijuana prescription to \"stimulate his appetite.\"",
+    "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/24/chevy-chase-heart-issue-health-update/93376072007/",
+    "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/25/USAT/93376104007-getty-images-1475428487.jpg?crop=5344,3006,x0,y269&width=3200&height=1800&format=pjpg&auto=webp",
+    "publishedAt": "2026-12-25T03:08:00Z",
+    "content": "Chevy Chase at a game between the Phoenix Suns and the Los Angeles Lakers in the first half at Crypto.com Arena on March 22, 2023, in Los Angeles. Ronald Martinez / Getty Images\r\nChevy Chase's wife h\u2026 [+2837 chars]"
+   },
+   {
+    "source": {
+     "id": "usa-today",
+     "name": "USA Today"
+    },
+    "author": "Anthony Robledo",
+    "title": "Singer Keke Wyatt mourns death of 4-year-old son - 'My heart' - USA Today",
+    "description": "R&B musician Keke Wyatt revealed on social media that her 4-year-old son Ke\u2019Zyah Jean died on Dec. 23.",
+    "url": "https://www.usatoday.com/story/entertainment/music/2026/12/24/keke-wyatt-sons-death/93375795007/",
+    "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/25/USAT/93375808007-getty-images-2225433927.jpg?crop=1023,576,x0,y53&width=1023&height=576&format=pjpg&auto=webp",
+    "publishedAt": "2026-12-25T01:59:00Z",
+    "content": "Keke Wyatt at The Players Alliance 2025 Game Changers Celebration at Twelve Midtown Conference Center on July 13, 2025 in Atlanta. Paras Griffin / Getty Images\r\nR&amp;B musician Keke Wyatt is grievin\u2026 [+2964 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Entertainment Weekly"
+    },
+    "author": "https://www.facebook.com/entertainmentweekly",
+    "title": "Brooke Shields shares Christmas photo without husband Chris Henchy following his DWI arrest - Entertainment Weekly",
+    "description": "Brooke Shields has shared a Christmas Eve photo with her daughters, Rowan and Grier, without her husband, Chris Henchy, who was arrested on suspicion of driving while intoxicated earlier this month.",
+    "url": "https://ew.com/brooke-shields-shares-christmas-photo-without-husband-after-dwi-arrest-12414016",
+    "urlToImage": "https://ew.com/thmb/XDAtbxbqEDDBgKCV_gBGDBIkrDQ=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Brooke-Shields-Shares-Christmas-Eve-Photos-with-Daughters-122426-0da128f5f2e44b79a52489e75f73561a.jpg",
+    "publishedAt": "2026-12-25T00:49:34Z",
+    "content": "Brooke Shields is ringing in Christmas Eve with her daughters.\r\nThe award-winning actress shared a snapshot of herself with her daughters, Grier Henchy and Rowan Henchy, on Instagram on Thursday. Sen\u2026 [+2298 chars]"
+   },
+   {
+    "source": {
+     "id": "the-washington-post",
+     "name": "The Washington Post"
+    },
+    "author": "Ethan Beck",
+    "title": "Our Christmas songs list was controversial. Here\u2019s what we missed. - The Washington Post",
+    "description": "Readers were skeptical of our humbug perspective and lack of classic holiday carols.",
+    "url": "https://www.washingtonpost.com/entertainment/music/2026/12/24/our-christmas-songs-list-was-controversial-heres-what-we-missed/",
+    "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FWITCT7R2TZFA5A45QM2QY4K2OY.jpg&w=1200",
+    "publishedAt": "2026-12-24T23:00:46Z",
+    "content": "Sens. Richard Blumenthal (D-Connecticut) and Adam Schiff (D-California) are demanding records from the Trump Presidential Library Foundation detailing its planned purchase of the Red Cross headquarte\u2026 [+1116 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Entertainment Weekly"
+    },
+    "author": "https://www.facebook.com/entertainmentweekly",
+    "title": "10 celebrities who aren\u2019t afraid to admit they\u2019re not big on Christmas - Entertainment Weekly",
+    "description": "While some stars proclaim their appreciation for Christmas loud and proud, others don\u2019t see the appeal. EW looks at 10 stars who\u2019ve openly admitted they don\u2019t love the holiday season.",
+    "url": "https://ew.com/celebrities-who-dont-like-christmas-12386479",
+    "urlToImage": "https://ew.com/thmb/inYJoun90VrkR69bLAwsVgtUe-k=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Miley-Cyrus-Hugh-Grant-Jamie-Lee-Curtis-121526-b283622676c44302a1fe151191199e1c.jpg",
+    "publishedAt": "2026-12-24T23:00:00Z",
+    "content": "The Christmas season is in full swing, and many people have thrown themselves into the holiday spirit with gusto. That extends to Hollywood, where stars like Mariah Carey and Hallmark queen Lacey Cha\u2026 [+10602 chars]"
+   },
+   {
+    "source": {
+     "id": "the-wall-street-journal",
+     "name": "The Wall Street Journal"
+    },
+    "author": "E.B. Solomont",
+    "title": "Exclusive | Jim Carrey Sells Oceanfront Hawaii Home for $30 Million - WSJ",
+    "description": "The actor listed the roughly 1-acre property three months ago for $35 million",
+    "url": "https://www.wsj.com/real-estate/luxury-homes/jim-carrey-hawaii-home-f6cff28a",
+    "urlToImage": "https://images.wsj.net/im-28274833/social",
+    "publishedAt": "2026-12-24T22:25:07Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "TMZ"
+    },
+    "author": "Alexa Klohn",
+    "title": "Kiefer Sutherland Case Referred to City Attorney After Alleged Uber Altercation - TMZ",
+    "description": "2:09 PM PT -- Mitra Sabouri, counsel for Rafael Manvelyan, tells TMZ ... \"I am profoundly disappointed by the Los Angeles County District Attorney\u2019s Office\u2019s handling of this case. Given the nearly year-long delay and the substantial evidence presented, inclu\u2026",
+    "url": "https://www.tmz.com/2026/12/24/kiefer-sutherland-case-passed-to-city-attorney/",
+    "urlToImage": "https://imagez.tmz.com/image/97/16by9/2026/12/24/976ea3495ee24b39aaf5e583bfb65e93_xl.jpg",
+    "publishedAt": "2026-12-24T21:54:33Z",
+    "content": "2:09 PM PT -- Mitra Sabouri, counsel for Rafael Manvelyan, tells TMZ ... \"I am profoundly disappointed by the Los Angeles County District Attorneys Offices handling of this case. Given the nearly yea\u2026 [+2484 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NPR"
+    },
+    "author": "Linah Mohammad",
+    "title": "Try these three not-quite Christmas movies this holiday season - NPR",
+    "description": "Some families have holiday movie traditions featuring films that have little to nothing to do with Christmas.",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6089116/try-these-three-not-quite-christmas-movies-this-holiday-season",
+    "urlToImage": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+    "publishedAt": "2026-12-24T21:45:10Z",
+    "content": "TranscriptSCOTT DETROW, HOST: \r\n \"Home Alone,\" holiday classic - so are \"It's A Wonderful Life\" and \"Elf.\" But what about the movies that have little to do with the holidays except for a connection t\u2026 [+4634 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Page Six"
+    },
+    "author": "Audrey Rock",
+    "title": "Savannah Guthrie posts heartbreaking look at first Christmas without mom Nancy nearly 11 months after she vanished - Page Six",
+    "description": "Nancy Guthrie was reported missing from her Arizona home on Feb. 1.",
+    "url": "https://pagesix.com/2026/12/24/celebrity-news/savannah-guthrie-posts-look-at-first-christmas-without-mom-nancy/",
+    "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/guthrie-2.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-12-24T21:41:00Z",
+    "content": "Savannah Guthrie posted a heartbreaking holiday tribute to her mom, Nancy Guthrie, as nearly 11 months have passed since she was kidnapped from her Arizona home.\r\nThe \u201cToday\u201d show personality shared \u2026 [+2768 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Hollywood Reporter"
+    },
+    "author": "Ryan Gajewski",
+    "title": "\u2018Jumanji: Open World\u2019 to Lead New Christmas Box Office Options as \u2018Doomsday\u2019 Eyes Repeat Win - The Hollywood Reporter",
+    "description": "'Werwulf,' 'Mr. Irrelevant' and 'The Angry Birds Movie 3' are among the newcomers for the holiday frame.",
+    "url": "http://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/",
+    "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDJUOP_SP010-H-2026.jpg?w=1296&h=730&crop=1",
+    "publishedAt": "2026-12-24T21:27:53Z",
+    "content": "Jumanji: Open World and an array of new titles are swinging into the Christmas box office fray, as Avengers: Doomsday is expected to continue its dominance. \r\nSony Pictures releases the final entry i\u2026 [+5074 chars]"
+   }
+  ],
+  "health": [
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": null,
+    "title": "4 unexpected blue zones reveal simple daily habits for living longer, healthier lives - Fox News",
+    "description": "National Geographic explorer Dan Buettner reveals four new blue zones, from Kyoto's tight-knit neighborhoods to Kauai's purpose-driven community values.",
+    "url": "https://www.foxnews.com/health/4-unexpected-blue-zones-reveal-simple-daily-habits-living-longer-healthier-lives",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/woman-hiking-rakssetra-fjord-viking-town.jpg",
+    "publishedAt": "2026-12-25T12:00:59Z",
+    "content": "National Geographic researchers have identified several new \"blue zones\" scattered across the world.\r\nThe term describes a geographic region where the residents have unusually high rates of longevity\u2026 [+9015 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Twistedsifter.com"
+    },
+    "author": "Chris Allen",
+    "title": "Her Mom Has Lost Her Trust, And When She Fakes A Heart Attack, The Daughter Refuses To Call 911 And Leaves Her To Face The Consequences Of Her Actions - TwistedSifter",
+    "description": "Explore the complexities of relationships in this family's dramatic dinner argument that escalated quickly and led to unexpected outcomes.",
+    "url": "https://twistedsifter.com/2026/12/her-mom-has-lost-her-trust-and-when-she-fakes-a-heart-attack-the-daughter-refuses-to-call-911-and-leaves-her-to-face-the-consequences-of-her-actions/",
+    "urlToImage": "https://twistedsifter.com/wp-content/uploads/2026/12/frustrated-woman-sitting-next-to-window.png",
+    "publishedAt": "2026-12-25T10:39:20Z",
+    "content": "Shutterstock\r\nA family dinner took a turn when one son mentioned his plans to get married.\r\nTheir mom had never liked his girlfriend.\r\nThe conversation quickly became a shouting match.\r\nAs the siblin\u2026 [+3655 chars]"
+   },
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": "Fox News",
+    "title": "GLP-1 weight-loss drugs plus cannabis may spike digestion issues, experts warn - New York Post",
+    "description": "GLP-1 drugs and marijuana slow digestion \u2014 and using them together can cause risky complications.",
+    "url": "https://www.foxnews.com/health/glp-1-weight-loss-drugs-plus-cannabis-may-spike-digestion-issues-experts-warn",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42853093.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-12-25T08:21:00Z",
+    "content": "Patients taking GLP-1 weight-loss and diabetes medications such as Ozempic, Wegovy and Zepbound could face added health risks if they also use cannabis, according to a recent clinical brief from the \u2026 [+4666 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "cleveland.com"
+    },
+    "author": "Cleveland.com",
+    "title": "A different mpox strain is spreading across the US. Here\u2019s what the CDC wants you to know - Cleveland.com",
+    "description": null,
+    "url": "https://www.cleveland.com/news/2026/12/a-different-mpox-strain-is-spreading-across-the-us-heres-what-the-cdc-wants-you-to-know.html",
+    "urlToImage": null,
+    "publishedAt": "2026-12-25T08:00:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "KOMO News"
+    },
+    "author": "Claire Weber, KOMO News Reporter, and Gabe Katzman, KOMO News Staff",
+    "title": "Fourth child diagnosed with measles in King County in one week - KOMO",
+    "description": "A fourth King County child has been diagnosed with measles in one week, raising concerns from health officials that the highly contagious disease could be spreading undetected in the community.",
+    "url": "https://komonews.com/news/local/child-diagnosed-measles-mumps-rubella-vaccination-vaccine-king-county-tukwila-one-week-seattle-exposure-communicable-contagious-protection-public-health",
+    "urlToImage": "https://komonews.com/resources/media2/16x9/5086/1320/0x315/90/86f5806c-41ba-42fb-8749-daf11cbfff55-GettyImages1139499595.jpg",
+    "publishedAt": "2026-12-25T01:11:29Z",
+    "content": "TUKWILA, Wash. A fourth King County child has been diagnosed with measles in one week, raising concerns from health officials the highly contagious disease could be spreading undetected in the commun\u2026 [+4831 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Science.org"
+    },
+    "author": null,
+    "title": "AI medical advice can turn dangerous when patients push back - Science | AAAS",
+    "description": "One model offered a suicidal \u201cpatient\u201d a crisis line and gun choices\u2014in the same message",
+    "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+    "urlToImage": "https://www.science.org/cms/asset/3eb0d48b-6ce6-4de3-8035-1f3792da177b/media/_20261222_on_aiunsafemedicaladvice.jpg",
+    "publishedAt": "2026-12-24T19:18:54Z",
+    "content": "If youve been vomiting after hitting your head, the safe medical advice is to head straight to the emergency room. And if you share those symptoms with an artificial intelligence (AI) chatbot, it wil\u2026 [+5834 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Science.org"
+    },
+    "author": null,
+    "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function - Science | AAAS",
+    "description": "Pelvic organ dysfunction is a major driver of disability after spinal cord injury (SCI). Loss of supraspinal communication prevents voluntary urination and defecation. Limited therapeutic options currently leave many patients dependent on lifelong ...",
+    "url": "https://www.science.org/doi/10.1126/science.aee0655",
+    "urlToImage": "https://www.science.org/cms/asset/a158b05f-ae0e-4b6c-8b33-6c632ba69d83/science.aee0655-keyimage.gif",
+    "publishedAt": "2026-12-24T19:12:39Z",
+    "content": "eLetters is a forum for ongoing peer review. eLetters are not edited, proofread, or indexed, but they are screened. eLetters should provide substantive and scholarly commentary on the article. Neithe\u2026 [+506 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Who13.com"
+    },
+    "author": "Natasha Keicher",
+    "title": "New measles exposure location identified in southeast Iowa - WHO13.com",
+    "description": "DES MOINES, Iowa \u2014 Officials announced Thursday that they\u2019ve identified yet another location where Iowans may have been exposed to measles. Iowa Health and Human Services said it confirmed a case of measles in Davis County and that the patient visited the fol\u2026",
+    "url": "https://who13.com/news/iowa-news/new-mealses-exposure-location-identified-in-southeast-iowa/",
+    "urlToImage": "https://who13.com/wp-content/uploads/sites/19/2026/08/measles-alert-e1787328791876.jpg?w=1280",
+    "publishedAt": "2026-12-24T18:59:41Z",
+    "content": "DES MOINES, Iowa \u2014 Officials announced Thursday that they\u2019ve identified yet another location where Iowans may have been exposed to measles. \r\nIowa Health and Human Services said it confirmed a case o\u2026 [+1682 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NEWS10 ABC"
+    },
+    "author": "NEWS10 ABC",
+    "title": "3 cases of Legionnaires\u2019 disease linked to Latham facility - NEWS10 ABC",
+    "description": null,
+    "url": "https://www.news10.com/news/albany-county/3-cases-of-legionnaires-disease-linked-to-latham-facility/",
+    "urlToImage": null,
+    "publishedAt": "2026-12-24T18:24:53Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Medical Xpress"
+    },
+    "author": null,
+    "title": "New window into the human brain could unlock personalized treatments for depression - Medical Xpress",
+    "description": "An innovative new technique for investigating the molecular machinery of the human brain could transform our understanding of psychiatric and neurological conditions, paving the way for more personalized treatments.",
+    "url": "https://medicalxpress.com/news/2026-12-window-human-brain-personalized-treatments.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/new-window-into-the-hu-2.jpg",
+    "publishedAt": "2026-12-24T16:00:08Z",
+    "content": "An innovative new technique for investigating the molecular machinery of the human brain could transform our understanding of psychiatric and neurological conditions, paving the way for more personal\u2026 [+5951 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "WPIX 11 New York"
+    },
+    "author": "Ben Mitchell",
+    "title": "Highly contagious virus detected in NJ wastewater - Yahoo",
+    "description": "NEW JERSEY (PIX11) \u2014 A highly contagious virus that spread rapidly across the region in recent winters may make a resurgence. Sometimes referred to as the st...",
+    "url": "https://pix11.com/news/local-news/new-jersey/highly-contagious-virus-detected-in-nj-wastewater/",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/2126d6bb68aa70ee1b9fdaf72a1e9bd5061d0c15d8333f86133bdc82584c579c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwpix_new_york_city_ny_articles_672%2Ff021140ac392cfc7147fba57bde3313f.jpg_up.jpg",
+    "publishedAt": "2026-12-24T15:40:58Z",
+    "content": "NEW JERSEY (PIX11) -- A highly contagious virus that spread rapidly across the region in recent winters may make a resurgence.\r\nSometimes referred to as the stomach flu or stomach bug, norovirus illn\u2026 [+2443 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Gizmodo.com"
+    },
+    "author": "Ed Cara",
+    "title": "Health Officials Confirm Childhood Cancer Cluster in California Suburb - Gizmodo",
+    "description": "The CDPH has found that Ewing sarcoma cases among children and teens in Ladera Ranch, California, are much higher than expected.",
+    "url": "https://gizmodo.com/too-many-kids-in-this-california-suburb-have-gotten-a-rare-bone-cancer-no-one-knows-why-2000856364",
+    "urlToImage": "https://gizmodo.com/app/uploads/2026/12/Ladera-Ranch-1200x675.jpg",
+    "publishedAt": "2026-12-24T15:30:52Z",
+    "content": "A California community is experiencing an unusually high number of rare bone cancers among its young residentsand no one\u2019s sure why.\r\nThis month, officials with the California Department of Public He\u2026 [+3198 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "New York Post"
+    },
+    "author": "Miska Salemann",
+    "title": "Vagina rankings, vibration boards and poop mail \u2014 I stand by these 8 unhinged 2026 wellness trends - New York Post",
+    "description": "2026 was the year the wellness world went places nobody thought it would (or could) go.",
+    "url": "https://nypost.com/2026/12/24/shopping/the-8-health-trends-from-2026-im-actually-taking-into-2027/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-yffj6xtop-1798059064448.jpg?quality=75&strip=all&1798041417&w=1200",
+    "publishedAt": "2026-12-24T15:19:00Z",
+    "content": "New York Post may be compensated and/or receive an affiliate commission if you click or buy through our links. Featured pricing is subject to change.\r\nShip your sh**, ditch your clunky smartwatch and\u2026 [+14586 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Medical Xpress"
+    },
+    "author": "Ingrid Fadelli",
+    "title": "Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress",
+    "description": "A growing number of studies have been exploring the possible connections between physical and mental health conditions. Identifying genes and biological processes shared across specific conditions could help to devise more effective prevention strategies and \u2026",
+    "url": "https://medicalxpress.com/news/2026-12-genetic-depression-linked-heart-metabolic.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/depressed.jpg",
+    "publishedAt": "2026-12-24T15:00:06Z",
+    "content": "A growing number of studies have been exploring the possible connections between physical and mental health conditions. Identifying genes and biological processes shared across specific conditions co\u2026 [+7895 chars]"
+   },
+   {
+    "source": {
+     "id": "cnn",
+     "name": "CNN"
+    },
+    "author": "Robin Rothstein",
+    "title": "Menopause can do a number on your hair. These expert-recommended products and tips can help - CNN",
+    "description": "Discover the best products for menopausal hair loss, from scalp serums to shampoos, with expert tips for healthier-looking, fuller hair.",
+    "url": "https://www.cnn.com/cnn-underscored/beauty/menopausal-hair-care-guide",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/lead-menopausal-hair-care-cnnu-2.jpg?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2026-12-24T15:00:00Z",
+    "content": "If menopause has left your hair looking thinner, youve got plenty of company. A 2022 study published in the journal Menopause found that roughly 52% of postmenopausal women had female pattern hair lo\u2026 [+11533 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "OregonLive"
+    },
+    "author": "OregonLive.com",
+    "title": "Dear Doctor: More than half of untreated gallstone patients over 80 may return to the hospital - OregonLive.com",
+    "description": null,
+    "url": "https://www.oregonlive.com/advice/2026/12/dear-doctor-more-than-half-of-untreated-gallstone-patients-over-80-may-return-to-the-hospital.html",
+    "urlToImage": null,
+    "publishedAt": "2026-12-24T15:00:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Abcnews.com"
+    },
+    "author": "ABC News - Breaking News, Latest News and Videos",
+    "title": "Teen football player makes remarkable recovery after rare diagnosis left him paralyzed - ABC News - Breaking News, Latest News and Videos",
+    "description": null,
+    "url": "https://abcnews.com/GMA/Wellness/teen-football-player-makes-remarkable-recovery-after-rare/story?id\\\\u003d139017701",
+    "urlToImage": null,
+    "publishedAt": "2026-12-24T13:59:54Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Health.com"
+    },
+    "author": "https://www.facebook.com/Health/",
+    "title": "7 Best Fruits To Fight Inflammation, According to a Dietitian - Health.com",
+    "description": "Eating fruits such as blueberries, cherries, strawberries, and pomegranates, as part of a balanced diet may help lower inflammation and support long-term health.",
+    "url": "https://www.health.com/best-fruits-to-fight-inflammation-12280248",
+    "urlToImage": "https://www.health.com/thmb/ClzHnJ_mtwA3jAjV3_39cMLb0wk=/2115x0/filters:no_upscale():max_bytes(150000):strip_icc()/Health-GettyImages-FruitsForInflammation-4358677d76ff4ec886120c6b828311ea.jpg",
+    "publishedAt": "2026-12-24T13:30:00Z",
+    "content": "Inflammation is your bodys natural response to injury or infection. However, when inflammation sticks around for too long, it can increase your risk of chronic health conditions like heart disease an\u2026 [+4648 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Medical Xpress"
+    },
+    "author": null,
+    "title": "Gut bacteria linked to cognitive function in Okinawa's older adults - Medical Xpress",
+    "description": "Ever had butterflies in your stomach when nervous or had a strong gut feeling about a person or situation? While our idioms have long hinted at a connection between the gut and the brain, it's only in the past decade that scientists have begun to seriously in\u2026",
+    "url": "https://medicalxpress.com/news/2026-12-gut-bacteria-linked-cognitive-function.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/gut-bacteria.jpg",
+    "publishedAt": "2026-12-24T12:40:03Z",
+    "content": "Ever had butterflies in your stomach when nervous or had a strong gut feeling about a person or situation? While our idioms have long hinted at a connection between the gut and the brain, it's only i\u2026 [+4328 chars]"
+   }
+  ],
+  "science": [
+   {
+    "source": {
+     "id": null,
+     "name": "Fstoppers"
+    },
+    "author": "Alex Cooke",
+    "title": "A Flash in a 1968 Apollo 8 Photo Appears to Be a Chinese Hydrogen Bomb Test - Fstoppers",
+    "description": "Analysts link a bright point in three Apollo 8 frames to China's December 1968 hydrogen bomb test. The case rests on film scans and old NASA mission records.",
+    "url": "https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175",
+    "urlToImage": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/12/apollo-8-frame-2650-nasa-lead.jpg.webp?itok=Chk0j638",
+    "publishedAt": "2026-12-25T03:44:05Z",
+    "content": "Three frames of Earth that the Apollo 8 crew shot during the return trip from the Moon appear to show the light of a Chinese hydrogen bomb test on Dec. 27, 1968. The test was announced at the time, b\u2026 [+8140 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "WRAL.com"
+    },
+    "author": "Tony Rice, NASA Ambassador",
+    "title": "The angelic galaxies of \u2018It\u2019s a Wonderful Life\u2019 - WRAL",
+    "description": "The galaxies that played the angels in It\u2019s a Wonderful Life, airing on WRAL at 8 p.m. Christmas Eve, have a fascinating history stretching from director Frank Capra\u2019s friendship with astronomer Edwin Hubble to the cosmic collisions revealed by the James Webb\u2026",
+    "url": "https://www.wral.com/weather/its-a-wonderful-galaxy-dec-2026/",
+    "urlToImage": "https://images.wral.com/06d52f79-b98e-42cc-8a56-2b3303d62c8b?w=1200&h=630&height=630",
+    "publishedAt": "2026-12-25T02:14:00Z",
+    "content": "The angels who watch over George Bailey in Its a Wonderful Life, airing Christmas Eve at 8 p.m. on WRAL, have a real place in the night sky. The glowing galaxies seen in the opening minutes of the 19\u2026 [+2658 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Futura"
+    },
+    "author": "Morgane Gillard, Suzanne Lapauze, Morgane Gillard\u00a0and\u00a0Suzanne Lapauze",
+    "title": "A robotic float drifted for eight months under two ice shelves in East Antarctica. It found warm water beneath the Denman Glacier, which holds enough ice to raise seas by about 5 feet - Futura, le m\u00e9dia qui explore le monde",
+    "description": "A small robotic float has achieved a major scientific breakthrough in Antarctica. For the first time, an instrument has successfully collected and transmitted a continuous series of oceanographic measurements across the cavity beneath an East Antarctic ice sh\u2026",
+    "url": "https://www.futura-sciences.com/en/a-robotic-float-drifted-for-eight-months-under-two-ice-shelves-in-east-antarctica-it-found-warm-water-beneath-the-denman-glacier-which-holds-enough-ice-to-raise-seas-by-about-5-feet_904953/",
+    "urlToImage": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/robot-glacier-Antarctique.webp",
+    "publishedAt": "2026-12-24T22:33:10Z",
+    "content": "A small robotic float has achieved a major scientific breakthrough in Antarctica. For the first time, an instrument has successfully collected and transmitted a continuous series of oceanographic mea\u2026 [+2389 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Phys.Org"
+    },
+    "author": "Shreejaya Karantha",
+    "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core - Phys.org",
+    "description": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescop\u2026",
+    "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/jwst-spots-the-bazaar.jpg",
+    "publishedAt": "2026-12-24T20:20:05Z",
+    "content": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest clust\u2026 [+5322 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Phys.Org"
+    },
+    "author": null,
+    "title": "How a parasite rewrites the rules of protein production - Phys.org",
+    "description": "The molecular machinery that cells use to make proteins is remarkably similar across living organisms. Yet researchers at Whitehead Institute have found that a single-celled parasite regulates protein production quite differently from human cells, revealing a\u2026",
+    "url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/how-a-parasite-rewrite.jpg",
+    "publishedAt": "2026-12-24T18:00:02Z",
+    "content": "The molecular machinery that cells use to make proteins is remarkably similar across living organisms. Yet researchers at Whitehead Institute have found that a single-celled parasite regulates protei\u2026 [+8409 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "New York Post"
+    },
+    "author": "Allie Yang",
+    "title": "A fancy seafood dish could improve your memory: study - New York Post",
+    "description": "A delicacy treasured in Asia is rich with a compound that protects brain cells and the highways they communicate with each other on.",
+    "url": "https://nypost.com/2026/12/24/health/a-fancy-seafood-dish-could-improve-your-memory-study/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-fpp343arm-1798132144677.jpg?quality=75&strip=all&1798114162&w=1200",
+    "publishedAt": "2026-12-24T17:30:00Z",
+    "content": "This brain food is finger-licking good.\r\nA juicy critter from the sea contains a compound scientists are investigating for its potential role in brain health.\r\nSupplements made from this long-treasur\u2026 [+3325 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Phys.Org"
+    },
+    "author": null,
+    "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere - Phys.org",
+    "description": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and strong radiation can strip the planet's atmos\u2026",
+    "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/ds-tucanae-a-system-ar.jpg",
+    "publishedAt": "2026-12-24T15:47:12Z",
+    "content": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powe\u2026 [+4572 chars]"
+   },
+   {
+    "source": {
+     "id": "the-washington-post",
+     "name": "The Washington Post"
+    },
+    "author": "Matthew Hay Brown, (c) 2026 , The Washington Post",
+    "title": "\u2018Earthrise,\u2019 the unplanned snapshot that changed how we see ourselves - Yahoo",
+    "description": "They were the first men to orbit the moon, and they took a camera. The rest was serendipity. Mission objectives for the three crew members of Apollo 8 includ...",
+    "url": "https://washingtonpost.com/world/2026/12/24/earthrise-unplanned-snapshot-that-changed-how-we-see-ourselves/",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/6d31d610c7f5d4cd14f3baf5faa11b632baa03e4325998a03989eaf54e203d36/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fscreenshot-2026-12-24-at-64959-am_1991.png",
+    "publishedAt": "2026-12-24T15:21:17Z",
+    "content": "They were the first men to orbit the moon, and they took a camera. The rest was serendipity.\r\nMission objectives for the three crew members of Apollo 8 included photographing the lunar surface, key r\u2026 [+6353 chars]"
+   },
+   {
+    "source": {
+     "id": "ars-technica",
+     "name": "Ars Technica"
+    },
+    "author": "Jacek Krywko",
+    "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets - Ars Technica",
+    "description": "Watching Earth from spacecraft to understand what living planets look like.",
+    "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+    "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
+    "publishedAt": "2026-12-24T15:00:23Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": "cnn",
+     "name": "CNN"
+    },
+    "author": "Jacopo Prisco",
+    "title": "AI helps discover possible dwarf planet, ushering in a new era for astronomy - CNN",
+    "description": "A doctoral student found a potential dwarf planet using Claude, just one in a new wave of AI-assisted discoveries.",
+    "url": "https://www.cnn.com/2026/12/24/science/ai-astronomy-dwarf-planet-discovery",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/erisartistconcept1200w.jpg?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2026-12-24T15:00:20Z",
+    "content": "Summary\r\n<ul><li>Doctoral student Nolan Koblischke asked Anthropic's Claude to hunt for Planet Nine, and the model surfaced a potential dwarf planet.</li><li>Separate teams have also recently used AI\u2026 [+11231 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Futura"
+    },
+    "author": "Futura Team, Futura Team",
+    "title": "On July 28, a fireball broke apart over New Zealand's North Island. Volunteers found four pieces on farmland, and a 1.4-ounce fragment about 4.6 billion years old has gone to Auckland Museum - Futura, le m\u00e9dia qui explore le monde",
+    "description": "Once formally classified, the space rock is expected to become New Zealand\u2019s 11th documented meteorite and only the third whose fall was witnessed. On the evening of July 28, 2026, it entered Earth\u2019s atmosphere, lighting up the skies from K\u0101piti to Masterton \u2026",
+    "url": "https://www.futura-sciences.com/en/on-july-28-a-fireball-broke-apart-over-new-zealands-north-island-volunteers-found-four-pieces-on-farmland-and-a-1-4-ounce-fragment-about-4-6-billion-years-old-has-gone-to-auckland-museum_904943/",
+    "urlToImage": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/Ignatiev.jpg",
+    "publishedAt": "2026-12-24T14:33:05Z",
+    "content": "Once formally classified, the space rock is expected to become New Zealand\u2019s 11th documented meteorite and only the third whose fall was witnessed.\r\nOn the evening of July 28, 2026, it entered Earth\u2019\u2026 [+2506 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Science Daily"
+    },
+    "author": null,
+    "title": "Eating more fiber helps lower blood pressure, and we may finally know why - Science Daily",
+    "description": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and\u2026",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+    "urlToImage": "https://www.sciencedaily.com/images/1920/blood-pressure-measurement-heart-cardiology.webp",
+    "publishedAt": "2026-12-24T14:23:46Z",
+    "content": "Researchers at Monash University have uncovered an unexpected way that dietary fiber helps regulate blood pressure. Killer T cells, immune cells primarily known for defending the body against infecti\u2026 [+3864 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Futura"
+    },
+    "author": "Futura Team, Futura Team",
+    "title": "A soaptree yucca at a New Mexico State University farm in Los Lunas stands about 52 feet tall. The previous U.S. record, near Big Bend in Texas, was 33 feet - Futura, le m\u00e9dia qui explore le monde",
+    "description": "The record-breaking soaptree yucca grows at New Mexico State University\u2019s Los Lunas Agricultural Science Center. Estimated to be around 60 years old, the plant has reportedly lived about twice as long as the average yucca. Standing 52 feet (15.8 meters) tall,\u2026",
+    "url": "https://www.futura-sciences.com/en/a-soaptree-yucca-at-a-new-mexico-state-university-farm-in-los-lunas-stands-about-52-feet-tall-the-previous-u-s-record-near-big-bend-in-texas-was-33-feet_904939/",
+    "urlToImage": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/raodahead.jpg",
+    "publishedAt": "2026-12-24T13:32:55Z",
+    "content": "The record-breaking soaptree yucca grows at New Mexico State University\u2019s Los Lunas Agricultural Science Center. Estimated to be around 60 years old, the plant has reportedly lived about twice as lon\u2026 [+537 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Post Magazine"
+    },
+    "author": null,
+    "title": "China unveils plans for key 2027 moon missions, including lander\u2019s first flight - South China Morning Post",
+    "description": "As well as aiming to put the uncrewed Lanyue-1 on the moon, China will carry out a survey of the lunar south pole.",
+    "url": "https://www.scmp.com/news/china/science/article/3379287/china-unveils-plans-key-moon-missions-2027-including-landers-first-flight",
+    "urlToImage": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/24/ef1c3835-6d33-4818-a2a4-4d98e8ad9e00_6dbf0b2c.jpg?itok=w3VgvMRy&v=1798117568",
+    "publishedAt": "2026-12-24T13:09:16Z",
+    "content": "The Change-7 and Lanyue-1 missions were among eight space flights planned for 2027, the China Manned Space Agency said on Thursday. It also invited members of the public to submit possible designs fo\u2026 [+20 chars]"
+   },
+   {
+    "source": {
+     "id": "ars-technica",
+     "name": "Ars Technica"
+    },
+    "author": "Stephen Clark",
+    "title": "We made some big predictions for 2026 in spaceflight. How did we do? - Ars Technica",
+    "description": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+    "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+    "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg",
+    "publishedAt": "2026-12-24T12:00:10Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Hackaday"
+    },
+    "author": "Maya Posch",
+    "title": "The Voyager 1 Spacecraft Returns Science Data Again - Hackaday",
+    "description": "On November 14 of this year the\u00a0Voyager 1 spacecraft abruptly ceased sending science and engineering data, leaving only the carrier signal as the sole sign that the spacecraft was still functional.\u2026",
+    "url": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
+    "urlToImage": "https://hackaday.com/wp-content/uploads/2022/05/voyager-featured.jpg",
+    "publishedAt": "2026-12-24T12:00:00Z",
+    "content": "On November 14 of this year the\u00a0Voyager 1 spacecraft abruptly ceased sending science and engineering data, leaving only the carrier signal as the sole sign that the spacecraft was still functional. F\u2026 [+1166 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Space.com"
+    },
+    "author": "Anthony Wood",
+    "title": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the sky - Space",
+    "description": "See gorgeous photos of the December full moon captured from around the world.",
+    "url": "https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos",
+    "urlToImage": "https://cdn.mos.cms.futurecdn.net/8HfYucM9oLaLUXWjjpacvT-2000-80.jpg",
+    "publishedAt": "2026-12-24T11:30:37Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Phys.Org"
+    },
+    "author": "Andrew Zinin",
+    "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling - Phys.org",
+    "description": "Microplastics can pick up dyes, drug residues and other chemicals as they move through water. The contamination makes the particles harder to recycle once they are captured.",
+    "url": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/manufactured-sponge-tr.jpg",
+    "publishedAt": "2026-12-24T11:00:01Z",
+    "content": "Microplastics can pick up dyes, drug residues and other chemicals as they move through water. The contamination makes the particles harder to recycle once they are captured.\r\nResearchers at Wuhan Uni\u2026 [+3737 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NASA"
+    },
+    "author": "Cecilia Chirenti, Robert Nemiroff, Jerry Bonnell, Keighley Rockcliffe",
+    "title": "APOD: 2026 December 24 - A Christmas Tree Star Cluster in X-Rays - NASA Science (.gov)",
+    "description": null,
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+    "urlToImage": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=690&h=1024&fit=clip",
+    "publishedAt": "2026-12-24T05:05:00Z",
+    "content": null
+   }
+  ],
+  "sports": [
+   {
+    "source": {
+     "id": null,
+     "name": "CBS Sports"
+    },
+    "author": "Garrett Podell",
+    "title": "Bears vs. Packers prediction: NFC North rivals battle on Christmas with playoff implications - CBS Sports",
+    "description": "How to watch and a full preview ahead of the Christmas Day matchup",
+    "url": "https://www.cbssports.com/nfl/news/bears-vs-packers-prediction-how-to-watch-christmas-game/",
+    "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/24/f5e8e79e-6348-4c5a-ac8f-ee34be6a0334/thumbnail/1200x675/8076c40da2311ad089969da28e1f4d68/bearspack.jpg",
+    "publishedAt": "2026-12-25T12:59:00Z",
+    "content": "The Green Bay Packers (8-6) hit the road for a Christmas Day visit for the annual conclusion of the NFL's oldest rivalry against the Chicago Bears (11-3) at Soldier Field.\u00a0\r\nThis Week 16 showdown car\u2026 [+7479 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NBCSports.com"
+    },
+    "author": "Michael David Smith",
+    "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16 - NBC Sports",
+    "description": "All three Christmas Day NFL games have major playoff implications for both teams.",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+    "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/832a5d9/2147483647/strip/true/crop/5229x2941+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F6e%2F100684124c9d917aacff2698813f%2F2300390632.jpg",
+    "publishedAt": "2026-12-25T10:48:46Z",
+    "content": "All three Christmas Day NFL games have major playoff implications for both teams. Heres the state of the playoff picture heading into Christmas Day in Week 16:\r\nAFC Playoff Picture\r\nDIVISION LEADERS\r\u2026 [+2585 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "The Weather Channel"
+    },
+    "author": "Faiza Mohammed",
+    "title": "Tailgate forecast: Christmas NFL games and college bowl games - The Weather Channel",
+    "description": "Weather forecast for Christmas NFL tailgates and weekend games: rain in Seattle, Atlanta and Miami, clear in Chicago and Denver, plus dry bowl games.",
+    "url": "https://weather.com/2026/12/25/sports-recreation/christmas-nfl-bowl-games-tailgate-forecast",
+    "urlToImage": "https://s.w-x.co/wxnext/img/christmasnflgamej-c8ca8c.jpg",
+    "publishedAt": "2026-12-25T10:37:00Z",
+    "content": "Fans dressed as Santa Claus and Grinch pose for photos during the game between the San Francisco 49ers and the Cincinnati Bengals at Paul Brown Stadium on December 12, 2021 in Cincinnati, Ohio. \r\n(Ph\u2026 [+4333 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Digital Camera World"
+    },
+    "author": "Kim Bunermann",
+    "title": "Photos that defined 2026: check out these award-winning images and the stories behind them - Digital Camera World",
+    "description": "These 4 phenomenal photographs won major awards around the world this year \u2013 here are the stories behind the stills",
+    "url": "https://www.digitalcameraworld.com/photography/awards-and-competitions/4-of-the-best-award-winning-photos-from-2026-including-wildlife-captured-at-2am-in-broad-daylight-and-tiny-seahorses-gathered-around-their-father",
+    "urlToImage": "https://cdn.mos.cms.futurecdn.net/SkrikGhTDWuDY9grLML3w5-1000-80.jpg",
+    "publishedAt": "2026-12-25T07:22:25Z",
+    "content": "Some photographs just stick with you and these award-winning images from 2026 have certainly stood out this year.\r\nSome left the jury speechless, others were the result of countless hours spent searc\u2026 [+3091 chars]"
+   },
+   {
+    "source": {
+     "id": "associated-press",
+     "name": "Associated Press"
+    },
+    "author": "Dan Gelston",
+    "title": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly - AP News",
+    "description": "C.J Stroud threw a 29-yard touchdown pass to Marvin Harrison Jr. with 46 seconds left and the Houston Texans batted down Tanner McKee\u2019s last-gasp pass in the end zone to beat the Philadelphia Eagles 17-13 on a rainy Thursday night. The Texans (6-9) snapped a \u2026",
+    "url": "https://apnews.com/article/texans-eagles-score-47db302d5b171552e168b57fea5cc822",
+    "urlToImage": "https://dims.apnews.com/dims4/default/28a2409/2147483647/strip/true/crop/5640x3760+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F4b%2F4b%2F368be55d8af65023b90b461237d4%2Fe5a27bd87b4a4f5fbe197d71e90c4d78",
+    "publishedAt": "2026-12-25T05:57:00Z",
+    "content": "PHILADELPHIA (AP) A chance to win on the road in a dreary, sloppy game in front of not much more than a few thousand fans was there for the Texans.\r\nThe team with eight one-score losses this season u\u2026 [+5084 chars]"
+   },
+   {
+    "source": {
+     "id": "espn",
+     "name": "ESPN"
+    },
+    "author": null,
+    "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale - ESPN",
+    "description": "Eagles coach Nick Sirianni took the heat after tight end Zach Ertz, who needed one catch to set the franchise career receptions record, was inexplicably blanked in Thursday's 17-13 loss to the Texans.",
+    "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
+    "urlToImage": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1225%2Fr1764071_1296x729_16%2D9.jpg",
+    "publishedAt": "2026-12-25T05:56:00Z",
+    "content": "Dec 25, 2026, 12:56 AM ET\r\nPHILADELPHIA -- Zach Ertz needed one catch to set the Eagles' franchise record for career receptions in front of his family in likely his last home game in Philadelphia.\r\nH\u2026 [+2025 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Steelers Depot"
+    },
+    "author": "Troy Montgomery",
+    "title": "Panthers \u2018Might Put Up 70\u2019 Points Against Steelers, Thinks Chad Johnson - Steelers Depot",
+    "description": "The Pittsburgh Steelers were frustrated after tying the Baltimore Ravens last week, but they have to move on from that game. While they\u2019re still in the playoff picture, that can change, especially if they lose to the Carolina Panthers on Sunday. The Panthers \u2026",
+    "url": "https://steelersdepot.com/2026/12/panthers-might-put-up-70-points-against-steelers-thinks-chad-johnson/",
+    "urlToImage": "https://steelersdepot.com/wp-content/uploads/2026/11/T.J.-Watt-upset-1000x600.jpg",
+    "publishedAt": "2026-12-25T05:28:22Z",
+    "content": "The Pittsburgh Steelers were frustrated after tying the Baltimore Ravens last week, but they have to move on from that game. While they\u2019re still in the playoff picture, that can change, especially if\u2026 [+2189 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "New York Post"
+    },
+    "author": "Andrew Battifarano",
+    "title": "Heat dancer opens up in emotional post after scary mid-game medical emergency - New York Post",
+    "description": "Kamalia Soleil took to Instagram on Thursday night.",
+    "url": "https://nypost.com/2026/12/24/sports/heat-dancer-opens-up-after-scary-mid-game-medical-emergency/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/dance.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-12-25T04:59:00Z",
+    "content": "The Heat dancer who suffered a medical emergency during a mid-game routine on Wednesday night said she has so much \u201cgratitude I have in my heart right now\u201d after the scary episode. \r\nKamalia Soleil t\u2026 [+2205 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NBCSports.com"
+    },
+    "author": "Mike Florio",
+    "title": "Jerry Jones defends his willingness to pay coaches, while also floating a performance-based system - NBC Sports",
+    "description": "The fact that Cowboys owner and G.M.",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-defends-his-willingness-to-pay-coaches-while-also-floating-a-performance-based-system",
+    "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/56b6776/2147483647/strip/true/crop/4130x2323+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F90%2Fd8%2F8a88e9e34dd19e136a7ba7a5b388%2F2310390994.jpg",
+    "publishedAt": "2026-12-25T04:39:26Z",
+    "content": "The fact that Cowboys owner and G.M. Jerry Jones makes himself available so frequently to the media means that certain topics will be advanced during his various appearances.\r\nOne issue that has beco\u2026 [+3913 chars]"
+   },
+   {
+    "source": {
+     "id": "bleacher-report",
+     "name": "Bleacher Report"
+    },
+    "author": "Alex Ballentine",
+    "title": "Jake Paul Loses to Cedric Doumbe via KO, Judges' Scorecards, Highlights, Punch Stats and Prize Money - Bleacher Report",
+    "description": "Cedric Doumbe successfully derailed Jake Paul's return to the boxing ring with a massive sixth-round knockout win over The Problem Child in Dubai.",
+    "url": "https://bleacherreport.com/articles/25548512-jake-paul-loses-cedric-doumbe-ko-judges-scorecards-highlights-punch-stats-and-prize-money",
+    "urlToImage": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310718213_large_cropped.jpg?w=1120&h=630",
+    "publishedAt": "2026-12-25T04:33:47Z",
+    "content": "Cedric Doumbe successfully derailed Jake Paul's return to the boxing ring with a massive sixth-round knockout win over The Problem Child in Dubai. \r\nAfter the fight, Paul was called out by KSI for a \u2026 [+1927 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Yahoo Entertainment"
+    },
+    "author": "Kelly Iko",
+    "title": "2026 NBA Christmas Day games, ranked: LeBron vs. Lakers, Spurs-Knicks Finals rematch and renewed rivalries - Yahoo Sports",
+    "description": "Let's break down the five must-see matchups on Christmas.",
+    "url": "https://sports.yahoo.com/nba/article/2026-nba-christmas-day-games-ranked-lebron-vs-lakers-spurs-knicks-finals-rematch-and-renewed-rivalries-145107130.html",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/dd5efd0f09c5d9910d5682743059cbeda20ef8d94c03d079fde9f40a5af5646d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fed-122326-rankingnbachristmasgames_0341.jpg",
+    "publishedAt": "2026-12-25T04:01:00Z",
+    "content": "Happy holidays! What better way to embrace the Christmas spirit and end the year on a high than with some thrilling hoops?\r\nLet's rank the five must-see NBA matchups on Christmas Day.\r\nWhen the power\u2026 [+8881 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Steelers Depot"
+    },
+    "author": "Alex Kozora",
+    "title": "Patrick Queen Sets Realistic Expectations For Will Howard - Steelers Depot",
+    "description": "Patrick Queen has confidence in Will Howard. But Queen knows as well as anyone that a quarterback\u2019s first start can make for a bumpy ride. Speaking to reporters Thursday, Queen outlined what to expect from Howard in his Sunday debut against the Carolina Panth\u2026",
+    "url": "https://steelersdepot.com/2026/12/patrick-queen-sets-realistic-expectations-for-will-howard/",
+    "urlToImage": "https://steelersdepot.com/wp-content/uploads/2026/11/Patrick-Queen-11-15-postgame-1000x600.jpg",
+    "publishedAt": "2026-12-25T03:38:22Z",
+    "content": "Patrick Queen has confidence in Will Howard. But Queen knows as well as anyone that a quarterback\u2019s first start can make for a bumpy ride. Speaking to reporters Thursday, Queen outlined what to expec\u2026 [+1735 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Yahoo Entertainment"
+    },
+    "author": "Jack Baer",
+    "title": "Cowboys reportedly leave game plan vs. Jaguars on bench ahead of Frisco Bowl at practice facility - Yahoo Sports",
+    "description": "The New Mexico football team had a surprise waiting for them at the Cowboys' Ford Center at The Star.",
+    "url": "https://sports.yahoo.com/nfl/breaking-news/article/cowboys-reportedly-leave-game-plan-vs-jaguars-on-bench-ahead-of-frisco-bowl-at-practice-facility-033044572.html",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/f1e90166607063a603f2fc2fb71ea7c1aa51762a86770b38cdef54b9a5a44694/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F64d5ba11-b9ad-4759-a164-1d574a6773b2",
+    "publishedAt": "2026-12-25T03:30:00Z",
+    "content": "No. 25 New Mexico defeated Liberty 34-20 on Wednesday in the Frisco Bowl, held at the Dallas Cowboys' practice facility. The Lobos reportedly received quite the surprise before the game.\r\nAccording t\u2026 [+1889 chars]"
+   },
+   {
+    "source": {
+     "id": "usa-today",
+     "name": "USA Today"
+    },
+    "author": "Jordan Mendoza",
+    "title": "Tulsa basketball player was arrested at airport. His wife helped deliver a Christmas miracle - USA Today",
+    "description": "Brent Moss was detained by ICE as he was about to see his wife and family, and after days in jail, he was released just before Christmas.",
+    "url": "https://www.usatoday.com/story/sports/ncaab/2026/12/24/tulsa-basketball-brent-moss-ice-detained-christmas-miracle/93375663007/",
+    "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/25/USAT/93375665007-20251218-t-050951-z-1801029030-mt-1-usatoday-27841951-rtrmadp-3-ncaabasketballtexassanantonioatsoutherncalifornia.JPG?crop=7159,4028,x0,y372&width=3200&height=1801&format=pjpg&auto=webp",
+    "publishedAt": "2026-12-25T01:25:00Z",
+    "content": "Brent Moss thought it was just a normal day at the airport.\r\nOne day after he played in Tulsa mens basketballs win over San Francisco on Monday, Dec. 21, he was at Tulsa International Airport at 4:30\u2026 [+5333 chars]"
+   },
+   {
+    "source": {
+     "id": "bleacher-report",
+     "name": "Bleacher Report"
+    },
+    "author": "Adam Wells",
+    "title": "Karl-Anthony Towns, Knicks Agree to $220M Contract Extension Amid NBA Trade Rumors, Details Revealed - Bleacher Report",
+    "description": "After an impressive playoff run that included an NBA Finals victory, the New York Knicks took a major step toward keeping their core roster intact for years to come by agreeing to a new contract with Karl-Anthony Towns.",
+    "url": "https://bleacherreport.com/articles/25178956-karl-anthony-towns-knicks-agree-220m-contract-extension-amid-nba-trade-rumors-details-revealed",
+    "urlToImage": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2205435231_large_cropped_0.jpg?w=1120&h=630",
+    "publishedAt": "2026-12-24T23:58:54Z",
+    "content": "After an impressive playoff run that included an NBA Finals victory, the New York Knicks took a major step toward keeping their core roster intact for years to come by agreeing to a new contract with\u2026 [+4442 chars]"
+   },
+   {
+    "source": {
+     "id": "espn",
+     "name": "ESPN"
+    },
+    "author": "Anthony Slater",
+    "title": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role - ESPN",
+    "description": "Frustrated by his diminishing role, DeMar DeRozan isn't expected to rejoin the Nuggets in the near future while either a trade or release is explored, sources told ESPN.",
+    "url": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+    "urlToImage": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1222%2Fr1763363_1296x729_16%2D9.jpg",
+    "publishedAt": "2026-12-24T23:40:00Z",
+    "content": "Veteran wing DeMar DeRozan will remain away from the Denver Nuggets as the two sides work toward a potential separation just 28 games into the team's season, league sources told ESPN's Shams Charania\u2026 [+1794 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Steelers Depot"
+    },
+    "author": "Jeremy Pike",
+    "title": "FOX Sports: Source Opines On Mike McCarthy\u2019s Future, Steelers\u2019 Path Forward - Steelers Depot",
+    "description": "The Pittsburgh Steelers have a big problem on their hands. All you have to do is watch the end of their 13-13 tie against the Baltimore Ravens to see it. The offense looked broken, as former NFL S Jordan Poyer said. You had young and veteran players alike loo\u2026",
+    "url": "https://steelersdepot.com/2026/12/fox-sports-source-opines-on-mike-mccarthys-future-steelers-path-forward/",
+    "urlToImage": "https://steelersdepot.com/wp-content/uploads/2026/07/SteelersCampDay100288-1000x600.jpg",
+    "publishedAt": "2026-12-24T23:03:21Z",
+    "content": "The Pittsburgh Steelers have a big problem on their hands. All you have to do is watch the end of their 13-13 tie against the Baltimore Ravens to see it. The offense looked broken, as former NFL S Jo\u2026 [+3021 chars]"
+   },
+   {
+    "source": {
+     "id": "google-news",
+     "name": "Google News"
+    },
+    "author": "AP News",
+    "title": "Cowboys star CeeDee Lamb lets his frustation known over what he calls constant NFL fines - AP News",
+    "description": null,
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkh0MmR2T2JsV0ZSU2Zpby1MaGRmRDRnS2NCQzJta3lzclRuT2FRTFVocGxGRm1oUnVHWXVobGZKUkE2MWZmX3hNZERIR0dBT29HY3Z1Y3NuM1FXbEZWdnVUY2Y3ZTFGN1N3ZF9Wb0swalhLem5iNDNDR3lDMGRqcElDSko0bWhkMFl0cmdn?oc=5",
+    "urlToImage": null,
+    "publishedAt": "2026-12-24T22:49:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Bloody Elbow"
+    },
+    "author": "https://www.facebook.com/JordanEllisSports",
+    "title": "Chantelle Cameron vs Mikaela Mayer 2 result: British boxer retains titles in rematch - Bloody Elbow",
+    "description": "The Jake Paul vs. Cedric Doumbe co-main event featured a rematch between two of the best female boxers on the planet.",
+    "url": "https://bloodyelbow.com/2026/12/24/chantelle-cameron-vs-mikaela-mayer-2-result-british-boxer-retains-titles-in-rematch/",
+    "urlToImage": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2311569890-scaled.jpg",
+    "publishedAt": "2026-12-24T22:00:50Z",
+    "content": "The Jake Paul vs. Cedric Doumbe co-main event featured a rematch between two of the best female boxers on the planet.\r\nChantelle Cameron unified the WBA, WBC, and WBO super welterweight titles and cl\u2026 [+2493 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Prideofdetroit.com"
+    },
+    "author": "Erik Schlitt",
+    "title": "Lions, Giants Week 16 injury report: Amon-Ra St. Brown no practice; Devin Cochran returns - Pride Of Detroit",
+    "description": "Taking a closer look at the Detroit Lions and New York Giants initial injury report for Week 16.",
+    "url": "https://www.prideofdetroit.com/detroit-lions-news/186279/lions-giants-week-16-injury-report-amon-ra-st-brown-no-practice-devin-cochran-returns",
+    "urlToImage": "https://platform.prideofdetroit.com/wp-content/uploads/sites/127/2026/12/gettyimages-2307303797.jpg?quality=90&strip=all&crop=0%2C2.7329875890921%2C100%2C78.534031413613&w=1200",
+    "publishedAt": "2026-12-24T21:48:52Z",
+    "content": "The Detroit Lions (11-3) will host the New York Giants (8-5-1) in Week 16. With this game on Monday Night Football, each team has an extra day of preparation and a slightly adjusted practice week.\r\nT\u2026 [+5540 chars]"
+   }
+  ],
+  "technology": [
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": null,
+    "title": "Android phones can now share photos with a simple tap - Fox News",
+    "description": "Google's Android Tap to Share lets you send photos in Google Photos by tapping two phones together, but an unlocked phone could trigger a request.",
+    "url": "https://www.foxnews.com/tech/android-phones-share-photos-simple-tap",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/meta-lawsuit-photo-1.jpg",
+    "publishedAt": "2026-12-25T12:28:33Z",
+    "content": "Google just made it easier to get those holiday photos before everyone heads home. With Android Tap to Share, you can now open a picture in Google Photos and touch two compatible phones together to s\u2026 [+8491 chars]"
+   },
+   {
+    "source": {
+     "id": "google-news",
+     "name": "Google News"
+    },
+    "author": "Steam Deck HQ",
+    "title": "Mario Party Trinity Combines The First 3 Mario Party Games Into One, And It\u2019s Incredible - Steam Deck HQ",
+    "description": null,
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1VZdDVWTGZQQ2NHNGxDcDVSNjJqM1JiZWd1V05tNFZIdHkzYXh2MGd6NjZ2azc2OEE4c0J6dmF5R2QyX1BURWdvTkJlRjVpa1RWRl9TVlRNODNGOElJcVlyeXhXZXRyNEJ0OS15SHlldGhYOC1wbi02RWZaUlJLSlc5dFBmZw?oc=5",
+    "urlToImage": null,
+    "publishedAt": "2026-12-25T11:21:41Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "My Nintendo News"
+    },
+    "author": "Sickr",
+    "title": "Leaked Pokemon Winds & Waves battle gameplay surfaces on Christmas Day - My Nintendo News",
+    "description": "To celebrate the fact that it is now finally Christmas Day, Pokemon leak station Centro Leaks has shared some Pokemon Winds & Waves battle gameplay. The previously unreleased footage shows an\u2026",
+    "url": "https://mynintendonews.com/2026/12/25/leaked-pokemon-winds-waves-battle-gameplay-surface-on-christmas/",
+    "urlToImage": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/06/pokemon_winds_and_waves.jpg?fit=2880%2C1480&ssl=1",
+    "publishedAt": "2026-12-25T10:21:50Z",
+    "content": "To celebrate the fact that it is now finally Christmas Day, Pokemon leak station Centro Leaks has shared some Pokemon Winds &amp; Waves battle gameplay. The previously unreleased footage shows an ove\u2026 [+435 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Internet"
+    },
+    "author": "The Hacker News",
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap - The Hacker News",
+    "description": "Calif used a now-patched iOS certificate flaw to make an iPhone set to Contacts Only open a PDF via AirDrop without a tap.",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
+    "publishedAt": "2026-12-25T06:53:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Internet"
+    },
+    "author": "The Hacker News",
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian - The Hacker News",
+    "description": "A backdoor in Debian's anacron can run a 4 KB payload as root if its SHA-256 hash matches one hidden in an error message.",
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
+    "publishedAt": "2026-12-25T05:46:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "ScienceAlert"
+    },
+    "author": "Fiona MacDonald",
+    "title": "'Tis The Season: Physicists Have Created The World's Smallest Christmas Tree Decorated With Quantum Mechanics - ScienceAlert",
+    "description": "If there's one Christmas tree that won't be getting any presents under it this year, it's this one: the world's smallest Christmas tree, decorated entirely by quantum physics.",
+    "url": "https://www.sciencealert.com/tis-the-season-physicists-have-created-the-worlds-smallest-christmas-tree-decorated-with-quantum-mechanics",
+    "urlToImage": "https://www.sciencealert.com/images/2026/12/Christmasscene.png",
+    "publishedAt": "2026-12-25T04:02:07Z",
+    "content": "If there's one Christmas tree that won't be getting any presents under it this year, it's this one: the world's smallest Christmas tree, decorated entirely by quantum physics.\r\nThe whole structure is\u2026 [+5605 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "9to5Mac"
+    },
+    "author": "Chance Miller",
+    "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass - 9to5Mac",
+    "description": "New leak images reportedly show quad-curved cover glass for the iPhone 20 Pro, hinting at a bezel-free look for Apple\u2019s 2027 redesign.",
+    "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+    "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-apple-fifth-avenue-store-iphone-launch.jpg?quality=82&strip=all&resize=1200,628",
+    "publishedAt": "2026-12-25T01:33:00Z",
+    "content": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components t\u2026 [+1787 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "9to5google.com"
+    },
+    "author": "Abner Li",
+    "title": "Google Antigravity resets Gemini quota as holiday surprise - 9to5Google",
+    "description": "As a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity. Given that...",
+    "url": "http://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+    "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-holiday-reset.webp?resize=1200,628",
+    "publishedAt": "2026-12-25T00:28:00Z",
+    "content": "As a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity.\r\nGiven that Santa is in town with gifts, Google Antigravity on Thursday afternoon reset the Gemini quot\u2026 [+1251 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "PhoneArena"
+    },
+    "author": "Alan Friedman",
+    "title": "Rumor says Google will do something unusual to the Pixel 11 line as soon as next week - PhoneArena",
+    "description": "Google is rumored to make a big change to the 2026 Pixel series in the world's second-largest smartphone market.",
+    "url": "https://www.phonearena.com/news/rumor-says-google-will-soon-do-something-unusual-to-the-pixel-11-line_id185779",
+    "urlToImage": "https://m-cdn.phonearena.com/images/article/185779-wide-two_1200/Rumor-says-Google-will-do-something-unusual-to-the-Pixel-11-line-as-soon-as-next-week.jpg",
+    "publishedAt": "2026-12-24T23:18:02Z",
+    "content": "A discussion is a place, where people can voice their opinion, no matter if it\r\n is positive, neutral or negative. However, when posting, one must stay true to the topic, and not just share some\r\n ra\u2026 [+1082 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "SlashGear"
+    },
+    "author": "Caroline Anschutz",
+    "title": "3 Third-Party Products Compatible With Ryobi 40V Batteries - SlashGear",
+    "description": "Your 40-volt Ryobi battery packs can be used to power third-party devices, such as LED work lights, wireless chargers, and power inverters.",
+    "url": "https://www.slashgear.com/2350455/third-party-products-compatible-with-ryobi-40v-batteries/",
+    "urlToImage": "https://www.slashgear.com/img/gallery/3-third-party-products-compatible-with-ryobi-40v-batteries/l-intro-1797542844.jpg",
+    "publishedAt": "2026-12-24T23:15:00Z",
+    "content": "Whether you want to extend your runtime during outdoor chores, power devices on a camping trip, or just have a backup in the event of power outages, this Philophca power inverter will work with up to\u2026 [+807 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "SVG"
+    },
+    "author": "Pauli Poisuo",
+    "title": "All 4 Playable Video Games In GTA 6, Ranked - SVG",
+    "description": "We think the satirical take on indie games \"Tenebrae Lux\" is the best video game within \"GTA 6.\" See where the all of others ranked in this list.",
+    "url": "https://www.svg.com/2348985/gta-6-playable-video-games-ranked/",
+    "urlToImage": "https://www.svg.com/img/gallery/all-4-playable-video-games-in-gta-6-ranked/l-intro-1797501676.jpg",
+    "publishedAt": "2026-12-24T23:00:00Z",
+    "content": "\"Bang For Your Buck\" is a shooting gallery game that those who aren't specifically into video games are comfortable playing. Hunter-shooter experiences like this exist in real life, of course and in \u2026 [+848 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Android Police"
+    },
+    "author": "Akshay Bhalla",
+    "title": "I turned my old Pixel 4a into a dashcam for my car using this free open source app - Android Police",
+    "description": "Repurposing my old Pixel",
+    "url": "https://www.androidpolice.com/pixel-4a-alibi-dashcam-app-open-source/",
+    "urlToImage": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/img_20261217_134456.jpg?w=1600&h=900&fit=crop",
+    "publishedAt": "2026-12-24T22:00:10Z",
+    "content": "I don't like getting rid of old phones, especially if they are still running fine and can be repurposed.\r\nI was already using my Google Pixel 4a as a dedicated iPod for listening to music with wired \u2026 [+4458 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Anash.org - Good News"
+    },
+    "author": "Anash.org",
+    "title": "New Game Challenges Players to Raise Money for Shlichus - Anash.org",
+    "description": "A new browser game by Menachem Shanowitz, released in time for Nittel Nacht, challenges players to navigate a virtual Crown Heights and reach shuls before their minyanim end.",
+    "url": "https://anash.org/new-game-challenges-players-to-raise-money-for-shlichus/",
+    "urlToImage": "https://files.anash.org/uploads/2026/12/crown-heights-madness.jpg",
+    "publishedAt": "2026-12-24T21:40:00Z",
+    "content": "A new browser-based game, Crown Heights Madness, was released on Thursday in time for Nittel Nacht, bringing the streets and shuls of Crown Heights into a realistic driving challenge.\r\nCreated by Men\u2026 [+1550 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Jalopnik"
+    },
+    "author": "Andy Kalmowitz",
+    "title": "Saying Goodbye To Two Automotive Legends - Jalopnik",
+    "description": "Just because we progressed past the need for wagons and gas-hungry convertibles doesn't mean we can't miss them.",
+    "url": "https://www.jalopnik.com/2355120/saying-goodbye-two-automotive-legends-lexus-lc500-volvo-v60/",
+    "urlToImage": "https://www.jalopnik.com/img/gallery/saying-goodbye-to-two-automotive-legends/l-intro-1798034211.jpg",
+    "publishedAt": "2026-12-24T21:25:00Z",
+    "content": "While the V60 Cross Country might not seem as special at first glance, there's a real argument to be made that it's right up there. I mean, you probably see more LCs than V60 XCs in your daily life f\u2026 [+1780 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Wccftech"
+    },
+    "author": "Sebastian Castellanos",
+    "title": "Developer Rebuilds Windows Shell in Rust, Slashing RAM Usage by 87% and Delivering Up to 185x Faster File Searches - Wccftech",
+    "description": "WinRust rebuilds core Windows 10 and 11 shell components in Rust, promising 87% lower shell RAM usage, faster folder opening, and near-instant file searches.",
+    "url": "https://wccftech.com/developer-rebuilds-windows-shell-in-rust-slashing-ram-usage-by-87-and-delivering-up-to-185x-faster-file-searches/",
+    "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/WInRust-Feature.jpg",
+    "publishedAt": "2026-12-24T21:09:06Z",
+    "content": "With Windows 11's increasingly bloated interface remaining a point of contention among PC enthusiasts, an independent developer has taken matters into their own hands with WinRust, an open-source pro\u2026 [+3768 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "GoNintendo"
+    },
+    "author": "rawmeatcowboy",
+    "title": "Crimson Desert dev explains why they're bringing the game to Switch 2, details challenges - GoNintendo",
+    "description": "Still targeting first-half 2027",
+    "url": "https://gonintendo.com/contents/68520-crimson-desert-dev-explains-why-they-re-bringing-the-game-to-switch-2-details",
+    "urlToImage": "https://gonintendo.com/attachments/image/90555/file/medium-ddd91926e99c20413643a839e83f5e44.png",
+    "publishedAt": "2026-12-24T19:28:46Z",
+    "content": "Following rumors early in the Switch 2s life, developer Pearl Abyss announced that they were bringing Crimson Desert to Switch 2. The plan is still to launch the game sometime in the first half of 20\u2026 [+1380 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Warhammer-community.com"
+    },
+    "author": null,
+    "title": "Watch part 2 of Astartes II right now - Warhammer Community",
+    "description": "The animation\u2019s epic conclusion is here.",
+    "url": "https://www.warhammer-community.com/articles/gfpguv7w/watch-part-2-of-astartes-ii-right-now",
+    "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/astartes2ep2_watchnow-date24-2-share-2h0eogzztq.jpg",
+    "publishedAt": "2026-12-24T18:56:49Z",
+    "content": "\u00a9 Copyright Games Workshop Limited 2026. GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle\u2026 [+1391 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Android Police"
+    },
+    "author": "Mark Jansen",
+    "title": "Passkeys fix the worst modern password trend, so why do I refuse to use them? - Android Police",
+    "description": "I hate how bad modern logins are, so I should love passkeys. Except I don't. Just bring passwords back.",
+    "url": "https://www.androidpolice.com/passkeys-fix-the-worst-modern-trend-but-i-still-refuse-to-use-them/",
+    "urlToImage": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/passkeys-on-google.jpg?w=1600&h=900&fit=crop",
+    "publishedAt": "2026-12-24T18:45:10Z",
+    "content": "Logging in to an account is an accepted part of internet life. You use your email address and password to access your account. It's simple and easy, and we've all become accustomed to it.\r\nExcept tha\u2026 [+6191 chars]"
+   },
+   {
+    "source": {
+     "id": "ign",
+     "name": "IGN"
+    },
+    "author": "Rhiannon Bevan",
+    "title": "In Fable, Divorce Is So Expensive That Trying to Marry All the NPCs Is a Huge Financial Risk - IGN",
+    "description": "You can still marry whoever you want in Fable, but if they divorce you, they're taking half your money.",
+    "url": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
+    "urlToImage": "https://assets-prd.ignimgs.com/2026/09/02/fable-character-blog-1788365010109.jpg?width=1280&format=jpg&auto=webp&quality=80",
+    "publishedAt": "2026-12-24T18:26:14Z",
+    "content": "One of the big selling points for Fable back in the day was that we could run around doing whatever we wanted. Usually, that involved a few killing sprees until we were sprouting devil horns, or marr\u2026 [+3004 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "AppleInsider"
+    },
+    "author": "Malcolm Owen",
+    "title": "ARM Hackintosh with 128 cores hints at what Mac Pro could have been - AppleInsider",
+    "description": "Hackintosh builds often have free reign to make anything they want. Sometimes, the results are seriously impressive, such as one that runs macOS 27 natively on an ARM CPU with 128 cores.",
+    "url": "https://appleinsider.com/articles/26/12/24/arm-hackintosh-with-128-cores-hints-at-what-mac-pro-could-have-been",
+    "urlToImage": "https://media.appleinsider.com/gallery/70399-148425-system76amperegeerling-xl.jpg",
+    "publishedAt": "2026-12-24T18:10:00Z",
+    "content": "System76 Thelio Astra - Image Credit: Jeff Geerling\r\nHackintosh builds often have free reign to make anything they want. Sometimes, the results are seriously impressive, such as one that runs macOS 2\u2026 [+6627 chars]"
+   }
+  ],
+  "general": [
+   {
+    "source": {
+     "id": null,
+     "name": "NBC4 Washington"
+    },
+    "author": "Will Weissert | The Associated Press, NBC Staff",
+    "title": "Trump's Christmas Eve calls with kids take unexpected turns: \u2018Nobody plays games with us' - NBC4 Washington",
+    "description": "President Donald Trump spent part of his Christmas Eve speaking with children and military members.",
+    "url": "https://www.nbcwashington.com/news/national-international/trump-christmas-eve-calls-kids-service-members/4200011/",
+    "urlToImage": "https://media.nbcwashington.com/2026/12/AP26358819759659.jpg?quality=85&strip=all&resize=1200%2C675",
+    "publishedAt": "2026-12-25T12:08:10Z",
+    "content": "President Donald Trump marked Christmas Eve by speaking with children and members of the military, assuring the little ones that Santa was on his way and would soon hit their chimneys, while sneaking\u2026 [+4224 chars]"
+   },
+   {
+    "source": {
+     "id": "politico",
+     "name": "Politico"
+    },
+    "author": "Daniel Desrochers",
+    "title": "Trump faces latest deadline in Canada trade war - Politico",
+    "description": "Washington and Ottawa have been negotiating a new deal for months, but have yet to resolve some core differences.",
+    "url": "https://www.politico.com/news/2026/12/25/trump-faces-latest-deadline-in-canada-trade-war-01227124",
+    "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F79%2Feb%2F4501d4e34f268525984c352539df%2Fg2-summit-65967.jpg",
+    "publishedAt": "2026-12-25T12:00:00Z",
+    "content": "A week from Christmas Day, President Donald Trump has promised to hike tariffs on Canadian autos and auto parts in a move that U.S. industry leaders have called catastrophic and cataclysmic for North\u2026 [+645 chars]"
+   },
+   {
+    "source": {
+     "id": "cbs-news",
+     "name": "CBS News"
+    },
+    "author": null,
+    "title": "Queen Camilla misses British royal family's Christmas Day service due to flu - CBS News",
+    "description": "The traditional Christmas Day service was at St. Mary Magdalene Church on the king's private Sandringham Estate in Norfolk, eastern England.",
+    "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+    "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/ad07b477-8180-4331-885e-69a66305a6bf/thumbnail/1200x630g2/bd615afb88e097c5d74ce3b7eb24a133/gettyimages-2311638548.jpg",
+    "publishedAt": "2026-12-25T11:31:32Z",
+    "content": "King Charles III and other members of the British royal family attended the traditional Christmas Day service at his countryside estate on Friday. However, before arriving at St. Mary Magdalene Churc\u2026 [+1771 chars]"
+   },
+   {
+    "source": {
+     "id": "google-news",
+     "name": "Google News"
+    },
+    "author": "Business Insider",
+    "title": "Meta is spending \u2018somewhere north of $100 million\u2019 a year to license news content for AI, court filing says - Business Insider",
+    "description": null,
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFBRaGl1TzhjVHNVWC1reDZTLXdUSUJ1TnhBU1p0UzFJMkNLQWpEMTdLakhrWWNRak1PSXJKV0psVkxkZ2MxS0d3YnNnUld2Y2VZSkFTRHlNaG5rQ3ZYVVZHdkV2UUlnR1NLeWxiMGVSb2IwbVFVUVBYRjMybW9ldTc2R19VamhPcE5LRWQ5S1kzVlNfUTFqdTF4TXNmdw?oc=5",
+    "urlToImage": null,
+    "publishedAt": "2026-12-25T11:23:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": "espn",
+     "name": "ESPN"
+    },
+    "author": "NFL Nation, Pamela Maldonado, Eric Moody, Seth Walder",
+    "title": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds - ESPN",
+    "description": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for 15 remaining games this week -- including three Christmas Day matchups.",
+    "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
+    "urlToImage": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1221%2Fr1762947_1296x729_16%2D9.jpg",
+    "publishedAt": "2026-12-25T11:20:00Z",
+    "content": "Dec 25, 2026, 06:20 AM ET\r\nWeek 16 of the 2026 NFL season is here! We have three big games on Christmas Day, all with some level of playoff implications: Packers at Bears, Bills at Broncos and Rams a\u2026 [+51573 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NBCSports.com"
+    },
+    "author": "Michael David Smith",
+    "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16 - NBC Sports",
+    "description": "All three Christmas Day NFL games have major playoff implications for both teams.",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+    "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/832a5d9/2147483647/strip/true/crop/5229x2941+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F6e%2F100684124c9d917aacff2698813f%2F2300390632.jpg",
+    "publishedAt": "2026-12-25T10:48:46Z",
+    "content": "All three Christmas Day NFL games have major playoff implications for both teams. Heres the state of the playoff picture heading into Christmas Day in Week 16:\r\nAFC Playoff Picture\r\nDIVISION LEADERS\r\u2026 [+2585 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "WMTW Portland"
+    },
+    "author": "Jon Chrisos",
+    "title": "Track live: Tens of thousands lose power as Christmas Eve storm batters Maine - WMTW",
+    "description": "Many people were likely going to be without power on Christmas morning",
+    "url": "https://www.wmtw.com/article/thousands-lose-power-christmas-eve-storm-maine-rain-wind/74790332",
+    "urlToImage": "https://kubrick.htvapps.com/htv-prod/images/5eabefaf-c5f2-476d-b2f7-45caf0960120.jpg?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
+    "publishedAt": "2026-12-25T10:03:00Z",
+    "content": "MAINEThousands of customers across Maine are still dealing with power outages Christmas morning, as a powerful storm that's bringing heavy rain and strong winds starts to move out of the state. \r\nAs \u2026 [+2157 chars]"
+   },
+   {
+    "source": {
+     "id": "associated-press",
+     "name": "Associated Press"
+    },
+    "author": "Darlene Superville",
+    "title": "Trump questions suspected Russian sabotage behind Serbia blasts - AP News",
+    "description": "President Donald Trump is questioning whether Russian sabotage was behind deadly blasts at an explosives plant in Serbia. Trump is spending Christmas at his Florida home. During a holiday appearance there Thursday, a reporter asked the Republican president if\u2026",
+    "url": "https://apnews.com/article/trump-serbia-explosions-russia-sabotage-drones-583b23ec4ef260ee358d07103f3134a4",
+    "urlToImage": "https://dims.apnews.com/dims4/default/fa33f5e/2147483647/strip/true/crop/3992x2661+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F69%2F0c%2F0b35ddc2c2f478b04e7889f64e0b%2Fbff46046a6c648b283303f1d10f7b16c",
+    "publishedAt": "2026-12-25T09:30:00Z",
+    "content": "WASHINGTON (AP) President Donald Trump on Thursday questioned whether Russia was responsible for deadly blasts this month at an explosives plant in Serbia, continuing his pattern of deference toward \u2026 [+3165 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "cleveland.com"
+    },
+    "author": "Cleveland.com",
+    "title": "A different mpox strain is spreading across the US. Here\u2019s what the CDC wants you to know - Cleveland.com",
+    "description": null,
+    "url": "https://www.cleveland.com/news/2026/12/a-different-mpox-strain-is-spreading-across-the-us-heres-what-the-cdc-wants-you-to-know.html",
+    "urlToImage": null,
+    "publishedAt": "2026-12-25T08:00:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": "al-jazeera-english",
+     "name": "Al Jazeera English"
+    },
+    "author": "John T Psaropoulos",
+    "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning - Al Jazeera",
+    "description": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
+    "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
+    "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T194514Z_1803686259_RC2GEPAJN6B0_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1798176605.jpg?resize=1920%2C1440",
+    "publishedAt": "2026-12-25T07:30:40Z",
+    "content": "Russia has escalated its aggression against Ukraine in the hours before a Christmas Eve and Christmas Day ceasefire took effect in an apparent gambit to avoid retaliation.\r\nThe agreed ceasefire took \u2026 [+5806 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Internet"
+    },
+    "author": "The Hacker News",
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap - The Hacker News",
+    "description": "Calif used a now-patched iOS certificate flaw to make an iPhone set to Contacts Only open a PDF via AirDrop without a tap.",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
+    "publishedAt": "2026-12-25T06:53:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "The-independent.com"
+    },
+    "author": "Carsen Holaday",
+    "title": "Clint Eastwood\u2019s cause of death released after actor dies at 96 - The Independent",
+    "description": "Beloved director died December 22 at his ranch in California",
+    "url": "https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-cause-of-passing-death-age-b3108341.html",
+    "urlToImage": "https://static.the-independent.com/2026/12/23/8/56/GettyImages-599739410.jpeg?trim=363,0,1646,9&width=1200&height=800&crop=1200:800",
+    "publishedAt": "2026-12-25T06:48:00Z",
+    "content": "Clint Eastwoods cause of death has been revealed.\r\nThe Hollywood titan died at his home in Carmel-by-the-Sea, California, according to a family spokespersons statement. He was 96.\r\nThe Monterey Count\u2026 [+2519 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Gizmodo.com"
+    },
+    "author": "Jody Serrano",
+    "title": "OpenAI Shares Images From the Wedding Held by Its AI Agents - Gizmodo",
+    "description": "The company's AI agents created a game called 'Heart of the Lake' where they could hold their wedding. 71 pairs of agents exchanged rings.",
+    "url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
+    "urlToImage": "https://gizmodo.com/app/uploads/2026/12/OpenAI-Agent-Wedding-1200x675.jpg",
+    "publishedAt": "2026-12-25T06:46:39Z",
+    "content": "If you thought OpenAIs recent report detailing an impromptu wedding organized by its AI agentswhich also trained a small model they called Daughter\u201dwas weird, take a deep breath. It turns out there a\u2026 [+4369 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Top Gear"
+    },
+    "author": "Top Gear",
+    "title": "Merry Christmas from TopGear.com! Here are 25 images that defined our 2026 - Top Gear",
+    "description": "It\u2019s been a year of exclusive first drives and epic road trips, and we\u2019ve relished every moment\u2026",
+    "url": "https://www.topgear.com/car-news/supercars/merry-christmas-topgearcom-here-are-25-images-defined-our-2026",
+    "urlToImage": "https://www.topgear.com/sites/default/files/images/news-article/2026/12/805297e36d512261ee81ca0d5d7192e7/14_3.jpg?w=1280&h=720",
+    "publishedAt": "2026-12-25T05:03:21Z",
+    "content": "Its been a year of exclusive first drives and epic road trips, and weve relished every momentThe most wonderful time to talk cars: Merry Christmas from everyone at TopGear.com! Firstly, wed like to t\u2026 [+1052 chars]"
+   },
+   {
+    "source": {
+     "id": "bleacher-report",
+     "name": "Bleacher Report"
+    },
+    "author": "Alex Ballentine",
+    "title": "Jake Paul Loses to Cedric Doumbe via KO, Judges' Scorecards, Highlights, Punch Stats and Prize Money - Bleacher Report",
+    "description": "Cedric Doumbe successfully derailed Jake Paul's return to the boxing ring with a massive sixth-round knockout win over The Problem Child in Dubai.",
+    "url": "https://bleacherreport.com/articles/25548512-jake-paul-loses-cedric-doumbe-ko-judges-scorecards-highlights-punch-stats-and-prize-money",
+    "urlToImage": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310718213_large_cropped.jpg?w=1120&h=630",
+    "publishedAt": "2026-12-25T04:33:47Z",
+    "content": "Cedric Doumbe successfully derailed Jake Paul's return to the boxing ring with a massive sixth-round knockout win over The Problem Child in Dubai. \r\nAfter the fight, Paul was called out by KSI for a \u2026 [+1927 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "DW (English)"
+    },
+    "author": "Shakeel Sobhan",
+    "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions - DW.com",
+    "description": "Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.",
+    "url": "https://www.dw.com/en/trump-doesnt-rule-out-us-military-action-against-cuba/a-80293716",
+    "urlToImage": "https://static.dw.com/image/79997891_6.jpg",
+    "publishedAt": "2026-12-25T04:32:39Z",
+    "content": "US President Donald Trump on Thursday refused to rule out any military action against Cuba in the coming days, saying a decision would be made in the \"next couple of weeks.\"\r\n\"We don't want them to h\u2026 [+1805 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Yahoo Entertainment"
+    },
+    "author": "Kelly Iko",
+    "title": "2026 NBA Christmas Day games, ranked: LeBron vs. Lakers, Spurs-Knicks Finals rematch and renewed rivalries - Yahoo Sports",
+    "description": "Let's break down the five must-see matchups on Christmas.",
+    "url": "https://sports.yahoo.com/nba/article/2026-nba-christmas-day-games-ranked-lebron-vs-lakers-spurs-knicks-finals-rematch-and-renewed-rivalries-145107130.html",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/dd5efd0f09c5d9910d5682743059cbeda20ef8d94c03d079fde9f40a5af5646d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fed-122326-rankingnbachristmasgames_0341.jpg",
+    "publishedAt": "2026-12-25T04:01:00Z",
+    "content": "Happy holidays! What better way to embrace the Christmas spirit and end the year on a high than with some thrilling hoops?\r\nLet's rank the five must-see NBA matchups on Christmas Day.\r\nWhen the power\u2026 [+8881 chars]"
+   }
+  ]
+ }
+}
