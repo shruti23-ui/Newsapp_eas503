@@ -1,0 +1,25 @@
+{
+ "clusters": [
+  {
+   "title": "Global Conflicts and Crises",
+   "summary": "Recent international reports highlight ongoing violence, including deadly Israeli fire in Gaza, fresh Russian strikes in Ukraine following an expired Christmas ceasefire, and a devastating Boko Haram attack in Chad. Additionally, tragic crowd crushes at holiday events in Nigeria have resulted in dozens of deaths."
+  },
+  {
+   "title": "Sports Highlights and Week 16 Action",
+   "summary": "The weekend sports slate features intense NFL Week 16 matchups, playoff picture updates, and college football bowl previews. Meanwhile, NBA highlights include standout performances from Christmas Day games and historic milestones for players like LeBron and Bronny James."
+  },
+  {
+   "title": "Scientific Discoveries and Space Exploration",
+   "summary": "Astronomers and researchers have recently uncovered remarkable cosmic phenomena, including radio signals from an exoplanet, ancient galaxies spotted by the James Webb telescope, and a massive 'giant ring' in space. On Earth and Mars, technological milestones continue as the Curiosity Rover extends its historic mission."
+  },
+  {
+   "title": "Health, Wellness, and Medical Updates",
+   "summary": "Health officials are monitoring rising respiratory illnesses and winter COVID and flu trends across the United States. Concurrently, new medical guidelines and studies offer insights into lowering heart disease risk, managing winter hangovers, and understanding various physical health symptoms."
+  },
+  {
+   "title": "Entertainment and Celebrity News",
+   "summary": "The entertainment world is buzzing with holiday celebrity gatherings, high-profile baby announcements, and retrospectives on notable figures. Film and television updates also cover box office milestones for holiday releases and tributes to veteran stars."
+  }
+ ],
+ "global_summary": "Recent news spans volatile international conflicts, major developments in space exploration, and ongoing sports highlights as teams battle through late-season playoff races. Public health updates emphasize rising winter respiratory illnesses and new medical research guidelines, while entertainment and lifestyle coverage captures holiday celebrations and celebrity milestones."
+}

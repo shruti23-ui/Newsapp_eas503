@@ -1,0 +1,1737 @@
+{
+ "snapshot": "2026-12-27",
+ "source_notebook": null,
+ "fetched_by": "live NewsAPI fetch",
+ "articles": {
+  "business": [
+   {
+    "source": {
+     "id": null,
+     "name": "24/7 Wall St."
+    },
+    "author": "David Beren",
+    "title": "JPMorgan Wouldn't Pay a Widow the $331 a Month From Her Late Husband's Pension. She Fought for 13 Years. Then Two Strangers Read About Her and Sent a Check for the Whole $53,000 - 24/7 Wall St.",
+    "description": "Elaine Silverberg's husband died at 43, and the bank said no survivor benefit existed. Her case turned on a 1984 law, a missing signature, and one date that may decide whether your own spouse's pension is worth fighting for.",
+    "url": "https://247wallst.com/personal-finance/2026/12/26/jpmorgan-wouldnt-pay-a-widow-the-331-a-month-from-her-late-husbands-pension-she-fought-for-13-years-then-two-strangers-read-about-her-and-sent-a-check-for-the-whole-53000/",
+    "urlToImage": "https://247wallst.com/wp-content/uploads/2021/07/imageForEntry49-6qQ.jpg",
+    "publishedAt": "2026-12-26T14:08:00Z",
+    "content": "Elaine Silverberg was 73 when the check came. It was for about $53,000, and it came from two insurance executives in North Carolina she\u2019d never met. They\u2019d read about her long fight with JPMorgan Cha\u2026 [+4520 chars]"
+   },
+   {
+    "source": {
+     "id": "business-insider",
+     "name": "Business Insider"
+    },
+    "author": "Samantha Grindell Pettyjohn",
+    "title": "A woman traded a life in corporate tech for an off-grid tiny house without a refrigerator or a bathroom - Business Insider",
+    "description": "Bree Hansteen lives in the woods in a tiny house. It's under 150 square feet and has an open-concept design.",
+    "url": "https://www.businessinsider.com/woman-tiny-home-maine-no-refrigerator-bathroom-2026-12#article",
+    "urlToImage": "https://i.insider.com/6ada49952a1b5bc156b1b102?width=1200&format=jpeg",
+    "publishedAt": "2026-12-26T13:23:00Z",
+    "content": "Hansteen's friend suggested that Hansteen live off-grid as a starting point to help her transition out of her corporate career. Living on the land would be more affordable than the $1,500 she paid to\u2026 [+825 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Viewfromthewing.com"
+    },
+    "author": "Gary Leff",
+    "title": "American Eagle Pilots Say Passenger In 13B Touched A Flight Attendant, Then Texted Photos Of Them \u2014 But There Was No 13B - View from the Wing",
+    "description": "The pilots of an American Eagle flight to Chicago asked for a supervisor to meet a passenger who'd touched a flight attendant during boarding, taken pictures her, and was texting those photos to someone. They even told the airline exactly where the passenger \u2026",
+    "url": "https://viewfromthewing.com/american-eagle-pilots-say-passenger-in-13b-touched-a-flight-attendant-then-texted-photos-of-them-but-there-was-no-13b/",
+    "urlToImage": "https://viewfromthewing.com/wp-content/uploads/2018/05/20180323_130308.jpg",
+    "publishedAt": "2026-12-26T13:04:12Z",
+    "content": "The pilots of an American Eagle flight to Chicago asked for a supervisor to meet a passenger who\u2019d touched a flight attendant during boarding, taken pictures her, and was texting those photos to some\u2026 [+2023 chars]"
+   },
+   {
+    "source": {
+     "id": "usa-today",
+     "name": "USA Today"
+    },
+    "author": "Charles Singh",
+    "title": "I ranked the 5 most reliable SUVs of 2026. What's No. 1? - USA Today",
+    "description": "After testing SUVs throughout 2026, I ranked five models I'd recommend for reliability, durability and long-term ownership.",
+    "url": "https://www.usatoday.com/story/cars/shopping/best/2026/12/26/most-reliable-suvs-2026-ranked/93362440007/",
+    "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2025/12/04/PNAS/87608299007-2026-toyota-sequoia.jpg?crop=1799,1011,x60,y0&width=1799&height=1011&format=pjpg&auto=webp",
+    "publishedAt": "2026-12-26T12:01:00Z",
+    "content": "In July, we ranked the best vehicles of 2026 up to that point. As the new year approaches, USA TODAY Cars is rolling out our final best vehicles of 2026 lists for key vehicle classes and segments.\r\nD\u2026 [+4383 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "New York Post"
+    },
+    "author": "Forrest McFarland",
+    "title": "Final rush to buy cult-favorite PepsiCo soda being discontinued in days: \u2018Devastated\u2019 - New York Post",
+    "description": "Soda lovers are getting hit right in the sweet spot. A beloved PepsiCo drink is being ripped away after KFC decided to swap to Coca-Cola products \u2014\u00a0as die-hard fans do everything they can to stop t\u2026",
+    "url": "https://nypost.com/2026/12/26/lifestyle/mountain-dew-sweet-lightning-is-being-discontinued-from-kfc-in-days/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-o4i68rnkr-1798055870054.jpg?quality=75&strip=all&1798037933&w=1200",
+    "publishedAt": "2026-12-26T12:00:00Z",
+    "content": "Soda lovers are getting hit right in the sweet spot.\r\nA beloved PepsiCo drink is being ripped away after KFC decided to swap to Coca-Cola products \u00a0as die-hard fans do everything they can to stop the\u2026 [+2284 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "New York Post"
+    },
+    "author": "Ally Goelz",
+    "title": "Ozempic, Wegovy among 15 prescription drugs getting major Medicare price cuts Jan. 1 \u2014 here\u2019s what patients need to know - New York Post",
+    "description": "The price cuts for Ozempic and Wegovy could amount to a 71% drop for eligible patients.",
+    "url": "https://nypost.com/2026/12/26/us-news/ozempic-wegovy-among-15-prescription-drugs-getting-major-medicare-price-cuts-jan-1-heres-what-patients-need-to-know/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42817568.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-12-26T12:00:00Z",
+    "content": "Millions of Americans with Medicare prescription drug coverage could see lower costs for some of their medications starting Jan. 1, as a new round of federal drug-price cuts takes effect.\r\nFifteen pr\u2026 [+4465 chars]"
+   },
+   {
+    "source": {
+     "id": "axios",
+     "name": "Axios"
+    },
+    "author": "Herb Scribner",
+    "title": "Americans are arming up for an uncertain 2027 - Axios",
+    "description": "The surge in gun sales offers a window into what Americans fear.",
+    "url": "https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027",
+    "urlToImage": "https://images.axios.com/jPclSIM051o8N9XKUZP4prfgsG0=/0x0:1280x720/1366x768/2026/12/18/1797622247251.png",
+    "publishedAt": "2026-12-26T11:50:07Z",
+    "content": "<ul><li>\"Anytime there's uncertainty and people are scared, and they feel like they have to do something about it personally, yeah, that can lead to people going out and buying guns,\" Stephen Gutowsk\u2026 [+2151 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Motley Fool"
+    },
+    "author": "Sean Williams",
+    "title": "A Special \"Bonus\" Awaits Up to 35 Million Social Security Retirees in the New Year, Courtesy of President Donald Trump - The Motley Fool",
+    "description": "A rare silver lining is in store for select Social Security retirees for the first time since 2023.",
+    "url": "https://www.fool.com/retirement/2026/12/26/special-bonus-awaits-up-to-35-million-social-security-retirees-new-year-courtesy-president-donald-trump/",
+    "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc7dd089bc6965bad61ce394f47a6bd8c9723c975-2048x1365.jpg&w=1200&op=resize",
+    "publishedAt": "2026-12-26T11:36:02Z",
+    "content": "A rare silver lining is in store for select Social Security retirees for the first time since 2023.\r\nBySean WilliamsDec 26, 2026 at 6:36AM EST\r\nKey Points\r\n<ul><li>Social Securitys 2027 cost-of-livin\u2026 [+7420 chars]"
+   },
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": null,
+    "title": "The identity thief may be after your 401(k), not your credit card - Fox News",
+    "description": "An unfamiliar bank account linked to your 401(k) could be the first red flag of retirement fraud. Kurt \"CyberGuy\" Knutsson shares warning signs to check.",
+    "url": "https://www.foxnews.com/tech/identity-thief-may-after-your-401k-not-your-credit-card",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Identity-Theft-Photo-1_002.jpg",
+    "publishedAt": "2026-12-26T11:34:29Z",
+    "content": "When was the last time you checked the bank account linked to your 401(k)? If you're like most people, you probably pay a lot more attention to how your investments are performing. However, one of th\u2026 [+14928 chars]"
+   },
+   {
+    "source": {
+     "id": "fortune",
+     "name": "Fortune"
+    },
+    "author": "Orianna Rosa Royle",
+    "title": "Bosses blame schools for Gen Z lacking basic work skills\u2014and Gen Z actually agrees - Fortune",
+    "description": "Bosses say their young hires don\u2019t know how to turn up on time or work in teams thanks to schools. But here\u2019s the kicker: Gen Z actually agrees.",
+    "url": "https://fortune.com/2026/12/26/bosses-slamming-schools-gen-z-workplace-appropriate-behavior-young-workers-agree/",
+    "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2178022856-e1798041871412.jpg?resize=1200,600",
+    "publishedAt": "2026-12-26T11:04:00Z",
+    "content": "Bosses have been complaining that their new Gen Z hires dont know how to show up on time or behave appropriately in the officeand theyre blaming schools.In fact, according to the Chartered Management\u2026 [+3510 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Forbes"
+    },
+    "author": "Forbes",
+    "title": "How The Boeing 737 MAX 10 Will Change Flying In 2027 - Forbes",
+    "description": null,
+    "url": "https://www.forbes.com/sites/marisagarcia/2026/12/26/how-the-boeing-737-max-10-will-change-flying-in-2027/",
+    "urlToImage": null,
+    "publishedAt": "2026-12-26T11:00:17Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": "the-wall-street-journal",
+     "name": "The Wall Street Journal"
+    },
+    "author": "WSJ",
+    "title": "Big Tech\u2019s Worst Nightmare Is a Lawyer From New Mexico - WSJ",
+    "description": null,
+    "url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
+    "urlToImage": null,
+    "publishedAt": "2026-12-26T11:00:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Yahoo Entertainment"
+    },
+    "author": "Jeannine Mancini",
+    "title": "Donald Trump Says \u2018I Don\u2019t Want to Preside over a Depression\u2019 When Asked if He Bet on the Wrong Horse by Backing Nvidia CEO Jensen Huang\u2019s Return - Yahoo Finance",
+    "description": "Quick Read President Donald Trump defended his support for Nvidia CEO Jensen Huang, saying he believes Huang is uniquely capable of keeping the chipmaker com...",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/donald-trump-says-don-t-104505339.html",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/18a15d07914f9a217a98c4b3c88d062c3bdb9b685f35be00e0d8f496b7261b75/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F6f9112d46be4c1dafba53b1717d6c27b.jpg",
+    "publishedAt": "2026-12-26T10:45:05Z",
+    "content": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\r\nQuick Read\r\nAsk a president about a slumping chip stock, and Herbert Hoover isn't the name you ex\u2026 [+3701 chars]"
+   },
+   {
+    "source": {
+     "id": "business-insider",
+     "name": "Business Insider"
+    },
+    "author": "Sarah E. Needleman",
+    "title": "I left Amazon, where I made $250K a year in total comp, to buy a window-cleaning franchise. I have no regrets. - Business Insider",
+    "description": "Arsalan Javed bought the business with about $50,000 in savings. If it grows as planned, he said he could match or beat his old pay in about a year.",
+    "url": "https://www.businessinsider.com/why-a-former-amazon-engineer-bought-a-window-cleaning-franchise-2026-12#article",
+    "urlToImage": "https://i.insider.com/6b2c3b463b3f4da208658130?width=1200&format=jpeg",
+    "publishedAt": "2026-12-26T10:14:00Z",
+    "content": "This as-told-to essay is based on a conversation with 30-year-old Arsalan Javed, a former Amazon employee who recently bought a window-washing franchise. He lives in the Sacramento, California, area.\u2026 [+5053 chars]"
+   },
+   {
+    "source": {
+     "id": "fortune",
+     "name": "Fortune"
+    },
+    "author": "Sydney Lake",
+    "title": "MacKenzie Scott was a waitress worried about rent before she gave away $1 billion in one gift - Fortune",
+    "description": "The billionaire philanthropist worked about 30 hours a week to get through Princeton, then waited tables in New York after graduation.",
+    "url": "https://fortune.com/2026/12/26/mackenzie-scott-waitress-worried-about-rent-nickels-1-billion-gift-feeding-america/",
+    "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-978341982-2-e1798055637394.jpg?resize=1200,600",
+    "publishedAt": "2026-12-26T09:56:00Z",
+    "content": "Last week, billionaire philanthropist MacKenzie Scott made the largest gift she has ever publicly disclosed: $1 billion for food banks across the country. Scott is worth nearly $37 billion today, but\u2026 [+2773 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Allrecipes.com"
+    },
+    "author": "https://www.facebook.com/allrecipes",
+    "title": "Amazon\u2019s After-Christmas Deals Start at Just 34 Cents Apiece \u2014 Save on KitchenAid, Lodge, Rubbermaid, and More - Allrecipes",
+    "description": "We found the best after-Christmas Amazon deals, including a KitchenAid stand mixer, Rubbermaid food storage containers, a Staub Dutch oven, and more, up to 70 percent off.",
+    "url": "https://www.allrecipes.com/best-amazon-after-christmas-kitchen-deals-2026-12393997",
+    "urlToImage": "https://www.allrecipes.com/thmb/sRlC-6fWpczHmv1cRT10N8AFc48=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/alr-roundup-amazon-after-christmas-kitchen-deals-40-deals-tout-e85baf576e33462183434e7ad60f523e.jpg",
+    "publishedAt": "2026-12-26T09:30:00Z",
+    "content": "The day after Christmas is made for lounging around, and snagging post-holiday deals from the comfort of your own home. Ive been compiling the best after-Christmas Amazon deals, so you can add to car\u2026 [+6624 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Motley Fool"
+    },
+    "author": "Daniel Sparks",
+    "title": "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now - The Motley Fool",
+    "description": "SpaceX's massive investments in computing power could pay off nicely, but investors are already paying a hefty premium for the stock.",
+    "url": "https://www.fool.com/investing/2026/12/26/prediction-this-is-where-spacex-shares-will-trade-2-years-from-now/",
+    "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ffa223dbf29d09693cbc24357a80a17ab367e6827-2560x1707.jpg&w=1200&op=resize",
+    "publishedAt": "2026-12-26T09:19:01Z",
+    "content": "SpaceX's massive investments in computing power could pay off nicely, but investors are already paying a hefty premium for the stock.\r\nByDaniel SparksDec 26, 2026 at 4:19AM EST\r\nKey Points\r\n<ul><li>S\u2026 [+6257 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Bring Me The News"
+    },
+    "author": "Bring Me The News",
+    "title": "Who left Twin Cities TV stations in 2026? And who were the new arrivals? - Bring Me The News",
+    "description": null,
+    "url": "https://bringmethenews.com/minnesota-lifestyle/who-left-twin-cities-tv-stations-in-2026-and-who-were-the-new-arrivals",
+    "urlToImage": null,
+    "publishedAt": "2026-12-26T09:11:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Motley Fool"
+    },
+    "author": "Sean Williams",
+    "title": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
+    "description": "Wall Street\u2019s $1.5 trillion powder keg looks ready to blow.",
+    "url": "https://www.fool.com/investing/2026/12/26/a-bursting-bubble-not-ai-threatens-to-crush-donald-trump-economy-and-bull-market-in-2027/",
+    "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa30cc9e44d78e4ec60499f9a8cdbc8dac090b2f3-2048x1365.jpg&w=1200&op=resize",
+    "publishedAt": "2026-12-26T09:06:01Z",
+    "content": "Wall Streets $1.5 trillion powder keg looks ready to blow.\r\nBySean WilliamsDec 26, 2026 at 4:06AM EST\r\nKey Points\r\n<ul><li>Statistically, the Dow Jones Industrial Average, S&amp;P 500, and Nasdaq Com\u2026 [+7661 chars]"
+   }
+  ],
+  "entertainment": [
+   {
+    "source": {
+     "id": null,
+     "name": "Deadline"
+    },
+    "author": "Anthony D'Alessandro",
+    "title": "\u2018Doomsday\u2019 At $120M+ Leading Near Record Holiday Frame; \u2018Jumanji\u2019 Posts Record $25M+ Christmas Day Bow - Deadline",
+    "description": "Christmas weekend 2026 is a near record for all films after 2015 with $280M led by 'Avengers: Doomsday' $120M, and 'Jumanji: Open World' which posted record $26M Christmas Day opening.",
+    "url": "http://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
+    "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD004.jpg?w=1024",
+    "publishedAt": "2026-12-26T16:16:00Z",
+    "content": "Refresh for more\u2026.It\u2019s close to a record Christmas weekend at the box office with all movies, pulled by the Avengers: Doomsdaysleigh, ringing up an estimated $280M, which is the second best behind 20\u2026 [+7054 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Page Six"
+    },
+    "author": "Jane Herz",
+    "title": "Emma Watson celebrates major career milestone away from Hollywood - Page Six",
+    "description": "The star shared the joyous news on Christmas day.",
+    "url": "https://pagesix.com/2026/12/26/celebrity-news/harry-potter-star-emma-watson-earns-masters-degree-from-oxford-university/",
+    "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153091646.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-12-26T15:17:00Z",
+    "content": "You\u2019re a genius, Hermione!\r\nActress Emma Watson has added another degree to her r\u00e9sum\u00e9, celebrating her masters in creative writing from the University of Oxford on Friday.\r\nWatson took to Instagram \u2026 [+3156 chars]"
+   },
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": null,
+    "title": "Judi Dench thought Clint Eastwood's phone call was a prank and nearly hung up on him - Fox News",
+    "description": "Judi Dench reveals Clint Eastwood's phone call she thought was a prank, plus her \"Cats\" regrets and hopes for James Bond in her new memoir, out now.",
+    "url": "https://www.foxnews.com/entertainment/judi-dench-thought-clint-eastwood-phone-call-prank-nearly-hung",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/judi-dench-sparkle.jpg",
+    "publishedAt": "2026-12-26T15:00:24Z",
+    "content": "Judi Dench is opening up about her decades-long career in Hollywood in her new book.\r\nIn the pages of her new memoir, \"Is it too Late to Make a Run for it?\" the 91-year-old actress shared stories fro\u2026 [+11818 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Rolling Stone"
+    },
+    "author": "John DeVore",
+    "title": "Dirty Harry Was a Pre-Fox News Hero for an Uneasy Nation - Rolling Stone",
+    "description": "Clint Eastwood's Dirty Harry movies aren't the actor's best, but they're the best movies about a right-wing kook.",
+    "url": "http://www.rollingstone.com/tv-movies/tv-movie-features/dirty-harry-conservative-values-police-1235683452/",
+    "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/12/Dirty-Harry-and-Poilitics.jpg?w=1600&h=900&crop=1",
+    "publishedAt": "2026-12-26T13:24:56Z",
+    "content": "Hamlet has his soliloquies. So does Inspector Harold Francis \u201cDirty Harry\u201d Callahan of the San Francisco Police Department:\u00a0\r\n\u201cI know what you\u2019re thinking. \u2018Did he fire six shots or only five?\u2019 Well,\u2026 [+12494 chars]"
+   },
+   {
+    "source": {
+     "id": "usa-today",
+     "name": "USA Today"
+    },
+    "author": "Morgan Evans",
+    "title": "Best celebrity wedding dresses this year, from Dua Lipa to Miley Cyrus - USA Today",
+    "description": "From Miley Cyrus and Dua Lipa's form-fitting couture dresses to Jordyn Woods' championship-worthy ball gown, here's a look back at the best celebrity wedding dresses this year.",
+    "url": "https://www.usatoday.com/story/entertainment/style/2026/12/26/best-celebrity-wedding-dresses-2026-miley-cyrus-dua-lipa/93334560007/",
+    "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/06/20/USAT/90630125007-7-1717-dua-003-b-0314-col-v-1-rgb-credit-david-sims.jpg?crop=2149,1209,x901,y2422&width=2149&height=1209&format=pjpg&auto=webp",
+    "publishedAt": "2026-12-26T13:01:00Z",
+    "content": "Love was in the air this year for the celebrity couples who tied the knot. And while fan-favorite couples like Taylor Swift and Travis Kelce and Zendaya and Tom Holland have managed to keep the detai\u2026 [+6977 chars]"
+   },
+   {
+    "source": {
+     "id": "associated-press",
+     "name": "Associated Press"
+    },
+    "author": "Laura Ungar",
+    "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available - AP News",
+    "description": "Pelvic organ prolapse is a common condition affecting millions of women around the world. According to the American College of Obstetricians and Gynecologists, it affects a quarter of women in their 40s, a third in their 60s and half in their 80s. It\u2019s one of\u2026",
+    "url": "https://apnews.com/article/pelvic-floor-disorders-obgyn-womens-health-a7166654ba6d970443ac56b5e5fd3f4f",
+    "urlToImage": "https://dims.apnews.com/dims4/default/54bc742/2147483647/strip/true/crop/2736x3648+0+0/resize/1200x1600!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F03%2F37%2F9f24befa019bde42420fc28ab164%2F55a51242927446b58e7a9d31c94b50f3",
+    "publishedAt": "2026-12-26T13:01:00Z",
+    "content": "Sherrie Palm wants to end the culture of shame and secrecy around a common condition affecting millions of women worldwide.\r\nPelvic organ prolapse happens when the muscles and tissues of the pelvic f\u2026 [+5087 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "New York Post"
+    },
+    "author": "Andrea Palladino",
+    "title": "NYC plastic surgeon kills 70-year-old exec\u2019s \u2018mob boss\u2019 look with $350K makeover - New York Post",
+    "description": "A Texas CEO underwent the ultimate glow-up after less than six hours in surgery\u2014and a cool $350,000 tag.",
+    "url": "https://nypost.com/2026/12/26/lifestyle/70-year-old-texas-ceo-shows-off-350k-plastic-surgery-glow-up/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152911764.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-12-26T12:00:00Z",
+    "content": "A Texas CEO underwent the ultimate glow-up after less than six hours in surgeryand a cool $350,000 tag.\r\nSteve, a 70-year-old entrepreneur from Austin, sought out triple board-certified NYC plastic s\u2026 [+3366 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Variety"
+    },
+    "author": "Naman Ramachandran",
+    "title": "Shah Rukh Khan\u2019s \u2018King\u2019 to Lose Sequence Following Legal Notice, Runtime Also Reduced as Indian Politician Attacks Film - Variety",
+    "description": "Shah Rukh Khan has addressed the backlash to 'King' as a Durga Puja fight scene is removed and the film's runtime is reduced.",
+    "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
+    "urlToImage": "https://variety.com/wp-content/uploads/2026/12/King-trailer-image-grab.jpg?w=1000&h=563&crop=1",
+    "publishedAt": "2026-12-26T11:05:00Z",
+    "content": "Bollywood superstar Shah Rukh Khan has spoken out on the backlash to his action thriller \u201cKing,\u201d confirming that a sequence has been removed from the film two days after it opened in theaters.\r\nIn a \u2026 [+5455 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "The-independent.com"
+    },
+    "author": "Casey Cooper-Fiske",
+    "title": "\u2018Best Christmas gift ever\u2019: Hilary Swank announces birth of third child - The Independent",
+    "description": "Million Dollar Baby star Swank, 52, has welcomed another child with husband Philip Schneider",
+    "url": "https://www.the-independent.com/arts-entertainment/films/news/hilary-swank-baby-pregnant-age-b3108576.html",
+    "urlToImage": "https://static.the-independent.com/2026/12/26/10/1246143606..?trim=164,815,5546,1759&width=1200&height=800&crop=1200:800",
+    "publishedAt": "2026-12-26T11:00:00Z",
+    "content": "Actress Hilary Swank has announced the birth of her third child.\r\nThe 52-year-old Million Dollar Baby star revealed the news with a picture of herself holding the baby posted to Instagram.\r\nThe image\u2026 [+1823 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "TVLine"
+    },
+    "author": "Emma Keates",
+    "title": "Quote Of The Day By Ted Danson: 'I Thought, I'm Incapable Of Being...' - TVLine",
+    "description": "Even though he's one of the most enduring television stars in the history of the medium, Ted Danson is still looking for ways to evolve for the better.",
+    "url": "https://www.tvline.com/2354421/quote-of-the-day-ted-danson-self-improvement/",
+    "urlToImage": "https://www.tvline.com/img/gallery/quote-of-the-day-by-ted-danson-i-thought-im-incapable-of-being/l-intro-1797965183.jpg",
+    "publishedAt": "2026-12-26T09:25:00Z",
+    "content": "Ted Danson got the help he needed from both his therapist and his wife by admitting that he needed help in the first place. It's impossible to know for certain, but if he had kept all that anxiety bo\u2026 [+703 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Deadline"
+    },
+    "author": "Nellie Andreeva",
+    "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint - Deadline",
+    "description": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post.",
+    "url": "http://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
+    "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/FrancescaEastwood-Clint.jpg?w=1024",
+    "publishedAt": "2026-12-26T06:50:00Z",
+    "content": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post. \r\nIn her first public statement following Clint Eastwood\u2019s death \u2026 [+829 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Suntimes.com"
+    },
+    "author": "Georgia Nicols",
+    "title": "Horoscope for Saturday, December 26, 2026 - Chicago Sun-Times",
+    "description": null,
+    "url": "https://chicago.suntimes.com/horoscopes/2026/12/26/horoscopes-today-saturday-december-26-2026",
+    "urlToImage": "https://cst.brightspotcdn.com/dims4/default/2145dbd/2147483647/strip/true/crop/870x497+0+67/resize/1461x834!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2Ffd%2F790f04b15195427014757adc0272%2Fgeorgia-nicols.jpg",
+    "publishedAt": "2026-12-26T06:01:00Z",
+    "content": "Moon alert\r\nThere are no restrictions to shopping or important decisions today. The moon is in Leo.\r\nAries (March 21-April 19)\r\nThink twice before bringing up an important discussion with a parent or\u2026 [+3921 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Hollywood Reporter"
+    },
+    "author": "Hilary Lewis",
+    "title": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: \u201cI\u2019m Not the Same as When I Left\u201d - The Hollywood Reporter",
+    "description": "The marketing exec and 'Real Housewives of Beverly Hills' star posted a video of herself in a wheelchair being helped out of a private jet.",
+    "url": "http://www.hollywoodreporter.com/news/general-news/bozoma-saint-john-update-three-story-fall-honeymoon-1236783989/",
+    "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2024/05/Bozoma-Saint-John-Makers-Conference-GettyImages-2046705653-H-2024.jpg?w=1296&h=730&crop=1",
+    "publishedAt": "2026-12-26T04:25:33Z",
+    "content": "Bozoma Saint John has returned to Los Angeles after she fell three stories on her honeymoon and \u201csuffered devastating and severe injuries to [her] entire body.\u201d\r\nIn a video posted to her Instagram St\u2026 [+2895 chars]"
+   },
+   {
+    "source": {
+     "id": "usa-today",
+     "name": "USA Today"
+    },
+    "author": "Bryan Alexander",
+    "title": "Elizabeth Hurley's naked Christmas Instagram has big smile, bigger stocking - USA Today",
+    "description": "From Elizabeth Hurley's cheeky Christmas photo to festive family portraits from Brooke Shields and Ellen DeGeneres, see how Hollywood celebrated.",
+    "url": "https://www.usatoday.com/story/entertainment/celebrities/2026/12/25/elizabeth-hurley-ellen-degeneres-brooke-shields-post-christmas-shots-instagram/93379847007/",
+    "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/26/USAT/93380121007-gty-2247543400-fotor-2026122520539.jpg?crop=1420,799,x0,y0&width=1420&height=799&format=pjpg&auto=webp",
+    "publishedAt": "2026-12-26T02:27:00Z",
+    "content": "Hollywood stars have their own ways of celebrating Christmas on Instagram each year.\r\nElizabeth Hurley went for a festively cheeky look, posing in front of her Christmas tree wearing nothing but a bi\u2026 [+2119 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Page Six"
+    },
+    "author": "Jolie Zenna",
+    "title": "Pink and estranged husband Carey Hart reunite to celebrate Christmas together with their kids - Page Six",
+    "description": "The singer posted the surprising reunion hours after uploading a cryptic message about finding \u201cpeace.\u201d",
+    "url": "https://pagesix.com/2026/12/25/parents/pink-and-estranged-husband-carey-hart-celebrate-christmas-together/",
+    "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153074517.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-12-26T02:10:00Z",
+    "content": "Pink and Carey Hart celebrated Christmas together with their two children weeks after the musician filed for divorce.\r\nThe Grammy winner uploaded a snap posing with her estranged husband along with t\u2026 [+3531 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Consequence.net"
+    },
+    "author": "Spencer Kaufman",
+    "title": "Zakk Wylde Shreds the National Anthem at Seahawks-Rams Game: Watch - Consequence of Sound",
+    "description": "Zakk Wylde delivered a blistering rendition of the National Anthem at the Seahawks-Rams game on Christmas night at Seattle's Lumen Field.",
+    "url": "https://consequence.net/2026/12/zakk-wylde-shreds-national-anthem-seahawks-rams-game/",
+    "urlToImage": "https://consequence.net/wp-content/uploads/2026/12/Zakk-Wylde-National-Anthem.jpg",
+    "publishedAt": "2026-12-26T01:47:22Z",
+    "content": "Zakk Wylde delivered a blistering rendition of the National Anthem at the Seahawks-Rams game on Christmas night at Seattle\u2019s Lumen Field.\r\nGet Megadeth &amp; Black Label Society Tickets\r\nThe legendar\u2026 [+352 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Just Jared"
+    },
+    "author": "David Niederhoffer",
+    "title": "Inside the Kardashian-Jenner Christmas Party 2026: See Photos of Kim, Khloe, Kylie & More in Festive Gowns! - Just Jared",
+    "description": "The Kardashian-Jenner family throws a lavish Christmas Eve party every year and the photos have arrived from the 2026 edition! Kim Kardashian, Khloe",
+    "url": "https://www.justjared.com/2026/12/25/inside-the-kardashian-jenner-christmas-party-2026-see-photos-of-kim-khloe-kylie-more-in-festive-gowns/",
+    "urlToImage": "https://www.justjared.com/wp-content/uploads/2026/12/kardashian-christmas.jpg",
+    "publishedAt": "2026-12-26T01:41:49Z",
+    "content": "Credit: Instagram / Kylie Jenner, Kris Jenner, Kim Kardashian, Khloe Kardashian, Kendall Jenner\r\nThe Kardashian-Jenner family throws a lavish Christmas Eve party every year and the photos have arrive\u2026 [+1535 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Entertainment Weekly"
+    },
+    "author": "https://www.facebook.com/entertainmentweekly",
+    "title": "The most shocking celebrity deaths of 2026 - Entertainment Weekly",
+    "description": "From private health battles to sudden illnesses, Hayden Panettiere, Dolly Parton, and Sam Neill are among the deaths that surprised fans this year.",
+    "url": "https://ew.com/most-shocking-celebrity-deaths-2026-12293217",
+    "urlToImage": "https://ew.com/thmb/es3LIkjUgPbC6_yR9kffGhdGcXc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Hayden-Panettiere-Dolly-Parton-Sam-Neill-Tout-aee091cd68644cce8f1902a629828240.jpg",
+    "publishedAt": "2026-12-26T00:04:28Z",
+    "content": "Every star lost causes a shock to the system, but in 2026, several unexpected deaths rattled the culture.\r\nWhile there were quite a few stars who died tragically young, celebrities of all ages were r\u2026 [+12496 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Page Six"
+    },
+    "author": "Jane Herz",
+    "title": "Brooke Shields shares holiday pic with husband Chris Henchy's and daughters following his DWI arrest - Page Six",
+    "description": "The holiday photos come weeks after her husband was arrested in Southampton on a misdemeanor DWI charge.",
+    "url": "https://pagesix.com/2026/12/25/celebrity-news/brooke-shields-shares-holiday-pic-with-husband-chris-henchys-and-daughters-following-his-dwi-arrest/",
+    "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153068157.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-12-25T23:10:00Z",
+    "content": "Brooke Shields and her family are putting on a united front this Christmas weeks after her husband Chris Henchy was arrested for a DWI in the Hamptons. \r\nThe model took to Instagram on Friday to shar\u2026 [+3644 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Variety"
+    },
+    "author": "Pat Saperstein",
+    "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: \u2018A Hole in Our Hearts That Will Never Be Filled\u2019 - Variety",
+    "description": "'Today' anchor Savannah Guthrie posted a touching tribute on Instagram to her missing mother, Nancy Guthrie, on Christmas Eve.",
+    "url": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/",
+    "urlToImage": "https://variety.com/wp-content/uploads/2026/02/MixCollage-07-Feb-2026-04-59-PM-7118.jpg?crop=0px%2C7px%2C1200px%2C675px&resize=1000%2C563",
+    "publishedAt": "2026-12-25T22:40:00Z",
+    "content": "Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. \r\n\u201cA hole in our hearts that will never be filled \u2014 this day and every day. Bring her home,\u201d she wrote Dec. 24 on Instagram. \r\nG\u2026 [+1346 chars]"
+   }
+  ],
+  "health": [
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": null,
+    "title": "More Americans die of heart attacks on these 3 holiday dates, research shows - Fox News",
+    "description": "Heart attack deaths peak around the holidays, with the American Heart Association reporting cardiac deaths highest on Dec. 25, Dec. 26 and Jan. 1.",
+    "url": "https://www.foxnews.com/health/more-americans-die-heart-attacks-3-holiday-dates-research-shows",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/man-with-chest-pain.jpg",
+    "publishedAt": "2026-12-26T13:00:37Z",
+    "content": "Heart disease has long been the leading cause of death among Americans, and more people die from heart attacks during the last days of December than at any other time of year, according to the Americ\u2026 [+7438 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "HuffPost"
+    },
+    "author": null,
+    "title": "Doctors Reveal The Unexpected Cough Remedy That Kicks In ASAP - HuffPost",
+    "description": "Tired of that lingering cough? This surprising option may do the trick.",
+    "url": "https://www.huffpost.com/entry/doctors-reveal-the-unexpected-cough-remedy-that-kicks-in-asap-gg_l_6b2181d5e4b00ca10327b1d3",
+    "urlToImage": "https://img.huffingtonpost.com/asset/67abb8441d000027003b5d68.jpeg?cache=FmwvZlkGzw&ops=1200_630",
+    "publishedAt": "2026-12-26T12:00:17Z",
+    "content": "A lot of us have a cough now, right? \r\nMaybe you were sick a couple of weeks ago and are better, but the coughing just wont go away. You may be popping cough drops like its your job, or maybe youve j\u2026 [+4016 chars]"
+   },
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": null,
+    "title": "7 expert tips to beat a hangover with hydration, nutrition and liver support - Fox News",
+    "description": "Holiday festivities at year end can raise the risk of painful hangovers. Dr. Mark Hyman calls alcohol \"a toxin\" that stresses the liver and shares ways to help the body detox.",
+    "url": "https://www.foxnews.com/food-drink/7-expert-tips-beat-hangover-hydration-nutrition-liver-support",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2025/05/gettyimages-2168513997.jpg",
+    "publishedAt": "2026-12-26T11:00:17Z",
+    "content": "End-of-the-year festivities may entice people to drink more than they typically would putting them at risk of a dreaded hangover.\r\nWhile its sometimes inevitable after a night of indulging, there are\u2026 [+6894 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Boredpanda.com"
+    },
+    "author": "Monika Pa\u0161ukonyt\u0117",
+    "title": "57 Unusual Allergies That Make Everyday Life A Little More Complicated - Bored Panda",
+    "description": "Allergies are a lot more common than most people think, but not every allergy is the familiar kind. Sometimes the trigger is so rare that everyday life takes extra planning. So we've collected posts from folks with some of the most unfortunate allergies from \u2026",
+    "url": "https://www.boredpanda.com/people-allergic-to-everything/",
+    "urlToImage": "https://static.boredpanda.com/blog/wp-content/uploads/2026/12/people-allergic-to-everything-fb.jpg",
+    "publishedAt": "2026-12-26T10:32:28Z",
+    "content": "Some of the oddest cases involve triggers that sneak in through unusual doors. Take alpha gal syndrome, an allergy to a sugar found in most mammals but not in humans. According to the CDC, a lone sta\u2026 [+416 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NPR"
+    },
+    "author": "Malaka Gharib",
+    "title": "Giving up alcohol for Dry January? Reach your goal with our newsletter - NPR",
+    "description": "Over the course of a month, we'll send you a weekly newsletter with tips on how to stick to your no-alcohol journey. Sign up here.",
+    "url": "https://www.npr.org/2026/12/26/g-s1-160748/giving-up-alcohol-for-dry-january-reach-your-goal-with-our-newsletter",
+    "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x2531+0+126/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fad%2F44%2F7aa4d8a1489d960c3b79a1822b82%2Flk-dry-january-newsletter-harlan-11.jpg",
+    "publishedAt": "2026-12-26T10:01:00Z",
+    "content": "So you want to take a break from drinking alcohol. Maybe it's your New Year's resolution. Or maybe you just want a clearer mind, a stronger body and, yeah, fewer hangovers!\r\nWhatever your reason may \u2026 [+1987 chars]"
+   },
+   {
+    "source": {
+     "id": "usa-today",
+     "name": "USA Today"
+    },
+    "author": "Janet Loehrke",
+    "title": "Respiratory illnesses rise ahead of New Year: See where - USA Today",
+    "description": "Respiratory illnesses are picking up across the U.S. as we head into the new year. Find out if your state is seeing an increase.",
+    "url": "https://www.usatoday.com/story/graphics/2026/12/26/flu-covid-19-and-rsv-cases-see-maps/93331124007/",
+    "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/21/USAT/93337809007-usatgraphics-repiratoryillnesses.png?crop=3554,1997,x108,y0&width=3200&height=1799&format=pjpg&auto=webp",
+    "publishedAt": "2026-12-26T09:01:00Z",
+    "content": "Winter brings more than just cold weather. Respiratory illnesses like the flu and COVID-19 tend to spread more easily as people gather indoors, especially during the holidays. Cold, dry air can also \u2026 [+3021 chars]"
+   },
+   {
+    "source": {
+     "id": "cnn",
+     "name": "CNN"
+    },
+    "author": null,
+    "title": "New heart disease guidelines change how doctors calculate risk \u2014 and how you can lower it - CNN",
+    "description": "Although 80% of cardiovascular disease is preventable, heart disease remains the leading cause of death in the United States. On Dec. 10, 2026, the American Heart Association and American College of Cardiology released new guidelines for preventing cardiovasc\u2026",
+    "url": "https://www.cnn.com/2026/12/26/health/heart-disease-risk-conversation-partner",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/c-gettyimages-909850922.jpg?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2026-12-26T09:00:22Z",
+    "content": "EDITORS NOTE:\u00a0 The views expressed in this commentary are solely those of the writer. CNN is showcasing the work of The Conversation, a collaboration between journalists and academics to provide news\u2026 [+6929 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "cleveland.com"
+    },
+    "author": "Cleveland.com",
+    "title": "Can you catch COVID and flu at the same time? What doctors want you to know this winter - Cleveland.com",
+    "description": null,
+    "url": "https://www.cleveland.com/news/2026/12/can-you-catch-covid-and-flu-at-the-same-time-what-doctors-want-you-to-know-this-winter.html",
+    "urlToImage": null,
+    "publishedAt": "2026-12-26T09:00:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "cleveland.com"
+    },
+    "author": "Cleveland.com",
+    "title": "COVID cases rising after Christmas? What new wastewater data reveals across the US - Cleveland.com",
+    "description": null,
+    "url": "https://www.cleveland.com/news/2026/12/covid-cases-rising-after-christmas-what-new-wastewater-data-reveals-across-the-us.html",
+    "urlToImage": null,
+    "publishedAt": "2026-12-26T06:20:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "ITV News"
+    },
+    "author": "ITV News",
+    "title": "Study suggests sunlight health benefits beyond Vitamin D | ITV News - ITVX",
+    "description": "Experts said the study brings together population health and molecular biology.",
+    "url": "https://www.itv.com/news/article",
+    "urlToImage": "https://images.ctfassets.net/pjshm78m9jt4/headerImage-cc2fbfe8-67ca-42f6-ba95-4d55f4783204/2d8caa18b8f6571c9b2d800944d48334/headerImage-cc2fbfe8-67ca-42f6-ba95-4d55f4783204?fm=jpg&fit=fill&f=faces&w=1600&h=1067&q=80",
+    "publishedAt": "2026-12-26T00:01:00Z",
+    "content": "Exposure to sunlight could provide health benefits beyond the impact of Vitamin D, new research has suggested.\r\nResearchers have found a link between sunlight exposure and positive changes to biomark\u2026 [+3796 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Medical Xpress"
+    },
+    "author": "Sanjukta Mondal",
+    "title": "Brighter night lights in the neighborhood linked to faster brain aging - Medical Xpress",
+    "description": "Our body's circadian rhythm is fine-tuned to the light and dark cycle of a 24-hour day. As the day moves from bright noon to soft dusk and then to a dark night, that rhythm prepares our body for a good night's sleep. The nights, however, are getting brighter \u2026",
+    "url": "https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/brighter-night-lights.jpg",
+    "publishedAt": "2026-12-25T18:40:01Z",
+    "content": "Our body's circadian rhythm is fine-tuned to the light and dark cycle of a 24-hour day. As the day moves from bright noon to soft dusk and then to a dark night, that rhythm prepares our body for a go\u2026 [+5148 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "New York Post"
+    },
+    "author": "Rachel Sacks",
+    "title": "What your pee can tell you about your health, from color changes to frequency - New York Post",
+    "description": "Toilet talk may be awkward, but health experts want you to lift the toilet lid on your urine.",
+    "url": "https://nypost.com/2026/12/25/health/what-your-pee-can-tell-you-about-your-health/",
+    "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42836895_a33a73.jpg?quality=75&strip=all&w=1200",
+    "publishedAt": "2026-12-25T17:59:00Z",
+    "content": "We\u2019re lifting the (toilet) lid on urine health.\r\nTaking a peek in the bowl after you\u2019ve done your business may not be all that pleasant but your tinkle can offer some hints about what\u2019s going on insi\u2026 [+4291 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Kstp.com"
+    },
+    "author": "Sabrina Salguero Del Cid",
+    "title": "Minnesota measles cases climb past 400 as outbreak continues - 5 EYEWITNESS NEWS",
+    "description": "Minnesota now has 408 measles cases, MDH said, with Todd County reporting the highest total and health officials urging MMR vaccination.",
+    "url": "https://kstp.com/kstp-news/top-news/minnesota-measles-cases-climb-past-400-as-outbreak-continues/",
+    "urlToImage": "https://kstp.com/wp-content/uploads/2025/03/MEASLES-VACCINE-BOOSTERS_PKG_KSTPa506_146_mxf_00.01.15.38.jpg",
+    "publishedAt": "2026-12-25T16:44:20Z",
+    "content": "Minnesota has now topped 400 measles cases this year, according to the Department of Health (MDH).\r\nMDH data shows that as of Friday, there are 408 cases, with 391 reported since mid-September. Todd \u2026 [+1169 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "A-z-animals.com"
+    },
+    "author": "Sharon Parry",
+    "title": "Routine surveillance found two wild beavers dead at separate spots in southwest England. Then the lab tests on their lesions came back - A-Z Animals",
+    "description": "TB bacteria have been found in two beavers in the UK. We examine how this finding is being managed against the backdrop of beaver releases.",
+    "url": "https://a-z-animals.com/articles/routine-surveillance-found-two-wild-beavers-dead-at-separate-spots-in-southwest-england-then-the-lab-tests-on-their-lesions-came-back/",
+    "urlToImage": "https://a-z-animals.com/media/2022/02/Eurasian-beaver.jpg",
+    "publishedAt": "2026-12-25T15:34:00Z",
+    "content": "<ul><li>One animal has long taken the blame for bovine TB, and thousands have paid for it. The article unpacks why the debate is so heated.</li><li>The beaver cases triggered a look back through old \u2026 [+7197 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Health.com"
+    },
+    "author": "https://www.facebook.com/Health/",
+    "title": "10 Spices in Your Kitchen That Can Help Lower Inflammation - Health.com",
+    "description": "Some common spices contain powerful plant compounds that may protect against chronic inflammation. Discover which ones are worth adding to your diet.",
+    "url": "https://www.health.com/anti-inflammatory-spices-12402490",
+    "urlToImage": "https://www.health.com/thmb/ly0u5VvwiGoQx_K-euhGHNCLpAc=/6016x0/filters:no_upscale():max_bytes(150000):strip_icc()/Health-GettyImages-941356864-ba235fdb50424666a1cd22686428cf14.jpg",
+    "publishedAt": "2026-12-25T14:22:16Z",
+    "content": "Inflammation is a normal immune response that helps your body protect itself. However, if you have lasting inflammation, your long-term health might be at riskchronic inflammation has been linked to \u2026 [+3570 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "nj.com"
+    },
+    "author": "NJ.com",
+    "title": "Dear Doctor: My dentist stopped using lead aprons, and I'm not comfortable with that - NJ.com",
+    "description": null,
+    "url": "https://www.nj.com/advice/2026/12/dear-doctor-my-dentist-stopped-using-lead-aprons-and-im-not-comfortable-with-that.html",
+    "urlToImage": null,
+    "publishedAt": "2026-12-25T13:02:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Thebrighterside.news"
+    },
+    "author": "Hannah Shavit-Weiner, Joshua Shavit",
+    "title": "Scientists capture first-ever recording of the brain at the time of death - The Brighter Side of News",
+    "description": "EEG recorded organized brain-wave changes around cardiac arrest, but one complex case cannot prove near-death memory replay.",
+    "url": "https://www.thebrighterside.news/post/scientists-capture-first-ever-recording-of-the-brain-at-the-time-of-death/#article",
+    "urlToImage": "https://www.thebrighterside.news/uploads/2026/12/brain-main.png?auto=webp",
+    "publishedAt": "2026-12-25T12:51:00Z",
+    "content": "<ul><li>Continuous EEG captured coordinated brain-wave activity around cardiac arrest in an 87-year-old patient with traumatic brain injury.</li><li>Gamma activity and cross-frequency coupling change\u2026 [+10146 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Prevention.com"
+    },
+    "author": "Kayla Blanton",
+    "title": "Scientists Say This Is the Number-1 Food People All Over the World Aren\u2019t Eating Enough Of - Prevention",
+    "description": "A new global study found low fruit intake is a leading diet-related health concern. Dietitians explain the benefits and how to eat more.",
+    "url": "https://www.prevention.com/food-nutrition/healthy-eating/a74770775/fruit-consumption-health-study/",
+    "urlToImage": "https://hips.hearstapps.com/hmg-prod/images/8cbff272-43ec-4030-aa53-940bf2f69b73.jpeg?crop=1xw:0.75xh;0xw,0.13xh&resize=1200:*",
+    "publishedAt": "2026-12-25T12:07:54Z",
+    "content": "In cartoons, kids bemoan the addition of broccoli to their plates, inevitably shoving it aside rather than eating up. In real life, though, it seems like it might be fruit thats actually meeting that\u2026 [+7671 chars]"
+   }
+  ],
+  "science": [
+   {
+    "source": {
+     "id": null,
+     "name": "404media.co"
+    },
+    "author": "Becky Ferreira",
+    "title": "Scientists Discover \u2018Giant Ring\u2019 In Space That Defies the Laws of the Universe - 404 Media",
+    "description": "Scientists have spotted a \u201cGiant Ring\u201d of matter in space that stretches across hundreds of millions of light years, a discovery with \u201cprofound implications for cosmology,\u201d according to a new study.",
+    "url": "https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/",
+    "urlToImage": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-28cf8b50-3ab9-4afd-bcb9-96c87b3b5b8b-1-1.jpeg",
+    "publishedAt": "2026-12-26T13:03:44Z",
+    "content": "Welcome to the last Abstract of 2026! Here are the studies this week that opened a door to the past, defied the laws of the universe, muddied the scientific waters, and rode into the twilight.\u00a0\u00a0\r\nFir\u2026 [+8920 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Science Daily"
+    },
+    "author": null,
+    "title": "James Webb spots a monster black hole from the dawn of time - Science Daily",
+    "description": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormo\u2026",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+    "urlToImage": "https://www.sciencedaily.com/images/1920/ancient-quasar-artists-concept.webp",
+    "publishedAt": "2026-12-26T10:09:25Z",
+    "content": "Astronomers have discovered the most distant quasar ever observed, offering an extraordinary glimpse into the universe just 630 million years after the Big Bang. Powered by a supermassive black hole \u2026 [+8256 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Science Daily"
+    },
+    "author": null,
+    "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock - Science Daily",
+    "description": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-mil\u2026",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+    "urlToImage": "https://www.sciencedaily.com/images/1920/tomlinsoniella-pedicellata.webp",
+    "publishedAt": "2026-12-26T04:29:46Z",
+    "content": "A remarkably preserved flower that bloomed when dinosaurs roamed Earth has been discovered hidden inside a rock collected more than 130 years ago. The unexpected find offers a rare glimpse into the e\u2026 [+7662 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Gizmodo.com"
+    },
+    "author": "Jody Serrano",
+    "title": "Anthropic Researcher Says AI Found a Nuclear Test in Old Apollo 8 Photos - Gizmodo",
+    "description": "The researcher says Opus 5.6 found images of China's nuclear test in 1968 taken by the Apollo 8 mission, which went unnoticed for 58 years.",
+    "url": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
+    "urlToImage": "https://gizmodo.com/app/uploads/2026/12/Anthropic-China-Nuclear-Test-1968-Photo-1200x675.jpg",
+    "publishedAt": "2026-12-26T03:29:07Z",
+    "content": "The year 1968 has long been a year of firsts in U.S. history. It was the year of the Apollo 8 missionthe first crewed spaceflight to circumnavigate the Moonand the year humans first saw the far side \u2026 [+4608 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "ScienceAlert"
+    },
+    "author": "David Nield",
+    "title": "Astronomers Have Detected Radio Signals Coming Directly From an Exoplanet For The First Time - ScienceAlert",
+    "description": "There's no proof of other life beyond Earth yet, but scientists are constantly looking out and listening for signs that we're not actually alone in the Universe.",
+    "url": "https://www.sciencealert.com/astronomers-have-detected-radio-signals-coming-directly-from-an-exoplanet-for-the-first-time",
+    "urlToImage": "https://www.sciencealert.com/images/2026/09/first-radio-signals-from-exoplanet-.jpg",
+    "publishedAt": "2026-12-26T03:02:07Z",
+    "content": "There's no proof of other life beyond Earth yet, but scientists are constantly looking out and listening for signs that we're not actually alone in the Universe.\r\nEarlier this year, a team from the C\u2026 [+4190 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Futura"
+    },
+    "author": "Futura Team, Futura Team",
+    "title": "In a 2017 Japanese study, cats remembered where their food bowls were after a 15-minute break. Researchers put a cat's long-term memory at about three years - Futura, le m\u00e9dia qui explore le monde",
+    "description": "Cats, our often enigmatic companions, possess memory capabilities far more complex than previously thought. Their selective and efficient memory plays a fundamental role in their survival and social interactions. Let\u2019s explore the different aspects of feline \u2026",
+    "url": "https://www.futura-sciences.com/en/in-a-2017-japanese-study-cats-remembered-where-their-food-bowls-were-after-a-15-minute-break-researchers-put-a-cats-long-term-memory-at-about-three-years_904996/",
+    "urlToImage": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/chat-memoire-souvenirs.webp",
+    "publishedAt": "2026-12-25T21:37:15Z",
+    "content": "Cats, our often enigmatic companions, possess memory capabilities far more complex than previously thought. Their selective and efficient memory plays a fundamental role in their survival and social \u2026 [+4176 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Phys.Org"
+    },
+    "author": "Ingrid Fadelli",
+    "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago - Phys.org",
+    "description": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
+    "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/study-uncovers-tiny-ho.jpg",
+    "publishedAt": "2026-12-25T20:20:01Z",
+    "content": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives\u2026 [+7630 chars]"
+   },
+   {
+    "source": {
+     "id": "the-times-of-india",
+     "name": "The Times of India"
+    },
+    "author": "TOI World Desk",
+    "title": "Meet Matteo Paz: California teenager who used AI to sift through 200 billion entries of NASA data and fla - The Times of India",
+    "description": "A California teenager who developed an artificial intelligence model to search nearly 200 billion astronomical data entries has turned an ambitious school",
+    "url": "https://timesofindia.indiatimes.com/world/us/meet-matteo-paz-california-teenager-who-used-ai-to-sift-through-200-billion-entries-of-nasa-data-and-flagged-1-5-million-potential-new-space-objects-his-discovery-won-him-a-250000-science-prize-and-took-him-to-mit/articleshow/137008536.cms",
+    "urlToImage": "https://static.toiimg.com/thumb/msid-137008628,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+    "publishedAt": "2026-12-25T19:25:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "BBC Focus Magazine"
+    },
+    "author": "Roland Hughes",
+    "title": "Scientists may be close to the biggest planetary discovery in nearly 200 years - BBC Science Focus Magazine",
+    "description": "A hidden planet beyond Neptune could explain the strange orbits of icy objects in the outer Solar System. Here's what we know about Planet X2.",
+    "url": "https://www.sciencefocus.com/news/scientists-think-a-hidden-planet-could-be-lurking-beyond-neptune",
+    "urlToImage": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/48452020-54c1-4231-82c6-052522a22fd4/thumbnails/7c444360-0ce2-40f5-b942-6605d5e28dc7.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=1200",
+    "publishedAt": "2026-12-25T19:00:00Z",
+    "content": "A hidden planet may be lurking in the far reaches of the Solar System, scientists suggest and its presence could help solve a longstanding puzzle.\r\nA new study led by Patryk Sofia Lykawka, an adjunct\u2026 [+5733 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Hackaday"
+    },
+    "author": "Maya Posch",
+    "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission - Hackaday",
+    "description": "Although the\u00a0Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its\u00a0Ingenuity helicopter buddy, the\u00a0Curiosity rover is still going \u2026",
+    "url": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/",
+    "urlToImage": "https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg",
+    "publishedAt": "2026-12-25T18:00:00Z",
+    "content": "Although the\u00a0Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its\u00a0Ingenuity helicopter buddy, the\u00a0Curiosity rover is still going st\u2026 [+1524 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NPR"
+    },
+    "author": "Jonathan Lambert",
+    "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult - NPR",
+    "description": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+    "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2121x1193+0+110/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2F51%2F2f54115e43aab8f43fe2407bedfa%2Fgettyimages-1334543280.jpg",
+    "publishedAt": "2026-12-25T17:33:44Z",
+    "content": "For humans, peeing is pretty straightforward, since gravity does most of the work. But for smaller creatures like insects, the physics can get complicated.\r\n\"These things are so tiny, it's not as if \u2026 [+3310 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Nautil.us"
+    },
+    "author": "David Nield",
+    "title": "Check Out the World\u2019s Largest Telescope Dome Perform Its First Ever Half-Turn - Nautilus | Science Connected",
+    "description": "Needless to say, moving a 6,000 metric ton structure isn\u2019t quick or easy",
+    "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+    "urlToImage": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-dome.jpg",
+    "publishedAt": "2026-12-25T17:01:39Z",
+    "content": "Behold the Extremely Large Telescope (ELT) being constructed at the European South Observatory (ESO) in Chiles Atacama Desert. It wont become fully operational until 2029, but it still just reached a\u2026 [+2052 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Space.com"
+    },
+    "author": "Chelsea Gohd, Hanneke Weitering",
+    "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan - Space",
+    "description": "After Huygens parted with Cassini, the descent to Titan's surface took three whole weeks.",
+    "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
+    "urlToImage": "https://cdn.mos.cms.futurecdn.net/hbqVz2qDQbbcGPXn7vcUkg-1920-80.jpg",
+    "publishedAt": "2026-12-25T16:02:17Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Phys.Org"
+    },
+    "author": null,
+    "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired - Phys.org",
+    "description": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role \u2026",
+    "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/2026/george-mason-researche-1.jpg",
+    "publishedAt": "2026-12-25T16:00:02Z",
+    "content": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that inc\u2026 [+6449 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Phys.Org"
+    },
+    "author": "Shreejaya Karantha",
+    "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years - Phys.org",
+    "description": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale\u2014Universit\u00e9 Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTEC\u2026",
+    "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/two-intensely-star-for.jpg",
+    "publishedAt": "2026-12-25T14:30:01Z",
+    "content": "In a new study led by Shuowen Jin of the Institut d'Astrophysique SpatialeUniversit\u00e9 Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe\u2026 [+4506 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Live Science"
+    },
+    "author": "Jamie Carter",
+    "title": "7 things the James Webb telescope taught us since its Christmas Day launch 5 years ago - Live Science",
+    "description": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
+    "url": "https://www.livescience.com/space/5-years-since-launch-the-james-webb-telescope-has-revolutionized-our-view-of-the-universe",
+    "urlToImage": "https://cdn.mos.cms.futurecdn.net/VAmfEogHYZUUz7zxBrasR7-1920-80.jpg",
+    "publishedAt": "2026-12-25T13:00:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Futura"
+    },
+    "author": "Futura Team, Futura Team",
+    "title": "In 2004, biologists banded a roseate spoonbill chick on Florida's Gulf Coast with a red tag numbered 43. Sixteen years later, a photographer spotted it at the sanctuary where it hatched - Futura, le m\u00e9dia qui explore le monde",
+    "description": "In 2004, Jerry Lorenz, Ph.D., research director at Audubon\u2019s Everglades Science Center, and members of the Florida Coastal Islands Sanctuaries team in Tampa Bay carefully weighed and measured a roseate spoonbill chick. After briefly removing the young bird fr\u2026",
+    "url": "https://www.futura-sciences.com/en/in-2004-biologists-banded-a-roseate-spoonbill-chick-on-floridas-gulf-coast-with-a-red-tag-numbered-43-sixteen-years-later-a-photographer-spotted-it-at-the-sanctuary-where-it-hatched_904964/",
+    "urlToImage": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/Donyanedomam.jpg",
+    "publishedAt": "2026-12-25T12:17:41Z",
+    "content": "In 2004, Jerry Lorenz, Ph.D., research director at Audubon\u2019s Everglades Science Center, and members of the Florida Coastal Islands Sanctuaries team in Tampa Bay carefully weighed and measured a rosea\u2026 [+2714 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Phys.Org"
+    },
+    "author": "Krystal Kasal",
+    "title": "Which molecular properties allow us to detect smells? It depends on the smell - Phys.org",
+    "description": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new st\u2026",
+    "url": "https://phys.org/news/2026-12-molecular-properties.html",
+    "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/which-molecular-proper.jpg",
+    "publishedAt": "2026-12-25T12:00:01Z",
+    "content": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular p\u2026 [+5052 chars]"
+   }
+  ],
+  "sports": [
+   {
+    "source": {
+     "id": null,
+     "name": "Prideofdetroit.com"
+    },
+    "author": "Jeremy Reisman",
+    "title": "Detroit Lions vs. New York Giants preview, prediction: On Paper - Pride Of Detroit",
+    "description": "A preview and prediction for Detroit Lions vs. New York Giants on \u201cMonday Night Football.\u201c",
+    "url": "https://www.prideofdetroit.com/detroit-lions-analysis/186554/detroit-lions-vs-new-york-giants-preview-prediction-on-paper",
+    "urlToImage": "https://platform.prideofdetroit.com/wp-content/uploads/sites/127/2026/12/gettyimages-2250868744.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "publishedAt": "2026-12-26T15:00:00Z",
+    "content": "The Detroit Lions will try to keep pace with the Chicago Bears in the NFC North race this Monday with a primetime game against the New York Giants. While the Lions already have their postseason ticke\u2026 [+12924 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Football.London"
+    },
+    "author": "Alasdair Gold",
+    "title": "Tottenham confirmed team vs Bournemouth - Omar Marmoush absence explained - Football London",
+    "description": "Here's the Tottenham team that Roberto De Zerbi has selected to face Bournemouth in the Premier League on Boxing Day",
+    "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-confirmed-team-vs-bournemouth-35106545",
+    "urlToImage": "https://i2-prod.football.london/article34980266.ece/ALTERNATES/s1200d/0_GettyImages-2305653120-1.jpg",
+    "publishedAt": "2026-12-26T14:11:54Z",
+    "content": "Roberto De Zerbi has named his Tottenham team with two changes for the beginning of a Christmas schedule that brings four games in 12 days.\r\nSpurs welcome Bournemouth on Boxing Day and then three day\u2026 [+1974 chars]"
+   },
+   {
+    "source": {
+     "id": "espn",
+     "name": "ESPN"
+    },
+    "author": "Pamela Maldonado",
+    "title": "Best bets and top prop plays for Saturday's Commanders-Vikings game - ESPN",
+    "description": "Odds, analysis and picks to help you bet Commanders-Vikings on Saturday night.",
+    "url": "https://www.espn.com/espn/betting/story/_/id/50873046/nfl-week-16-odds-commanders-vikings-betting-preview",
+    "urlToImage": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1224%2Fr1763945_1296x729_16%2D9.jpg",
+    "publishedAt": "2026-12-26T13:00:00Z",
+    "content": "The Washington Commanders like to send extra defenders, but they haven't been particularly good at getting to the quarterback when they do, ranking 20th in pressure rate when blitzing. That leaves op\u2026 [+3128 chars]"
+   },
+   {
+    "source": {
+     "id": "cnn",
+     "name": "CNN"
+    },
+    "author": "Carma Hassan",
+    "title": "Visa executive working at FIFA World Cup says hotel won\u2019t pay for losing $100,000 in jewelry - CNN",
+    "description": "A top FIFA executive\u2019s wife who works for Visa Inc. has sued a hotel chain, saying it refused to return $100,000 in family heirlooms she left in a Manhattan hotel\u2019s room safe after claiming the jewelry was lost during hotel renovations.",
+    "url": "https://www.cnn.com/2026/12/26/us/visa-executive-working-at-fifa-world-cup-hotel-jewelry",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2289912960.jpg?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2026-12-26T12:40:27Z",
+    "content": "A top FIFA executives wife who works for Visa Inc. has sued a hotel chain, saying it refused to return $100,000 in family heirlooms she left in a Manhattan hotels room safe after claiming the jewelry\u2026 [+1499 chars]"
+   },
+   {
+    "source": {
+     "id": "usa-today",
+     "name": "USA Today"
+    },
+    "author": "Eddie Timanus",
+    "title": "Bowl game schedule today: Previewing five college football bowls on Dec. 26 - USA Today",
+    "description": "The day after Christmas is about college football with five bowl games scheduled Saturday. Breaking down every matchup.",
+    "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/26/college-football-bowl-games-schedule-today-dec-26/93319728007/",
+    "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/10/26/USAT/92438392007-20261024-t-224243-z-1141331552-mt-1-usatoday-30176326-rtrmadp-3-ncaafootballbrighamyoungatcentralflorida.JPG?crop=3810,2143,x573,y510&width=3200&height=1800&format=pjpg&auto=webp",
+    "publishedAt": "2026-12-26T11:05:07Z",
+    "content": "<ul><li>The Pinstripe Bowl and Fenway Bowl will be held in baseball stadiums in New York and Boston.</li><li>Later games include the Duke's Mayo Bowl, 68 Ventures Bowl, and Cactus Bowl.</li><li>Sever\u2026 [+6325 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NBCSports.com"
+    },
+    "author": "Michael David Smith",
+    "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16 - NBC Sports",
+    "description": "The Seahawks' win over the Rams puts the defending Super Bowl champions in Seattle in great shape to return to the playoffs, and leaves the preseason Super Bowl favorites in Los Angeles with almost no chance of making the playoffs.",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+    "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/832a5d9/2147483647/strip/true/crop/5229x2941+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F6e%2F100684124c9d917aacff2698813f%2F2300390632.jpg",
+    "publishedAt": "2026-12-26T10:49:48Z",
+    "content": "The Seahawks win over the Rams puts the defending Super Bowl champions in Seattle in great shape to return to the playoffs, and leaves the preseason Super Bowl favorites in Los Angeles with almost no\u2026 [+2493 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NBCSports.com"
+    },
+    "author": "Michael David Smith",
+    "title": "Photo shows Pat Bryant down by contact before getting back up and fumbling - NBC Sports",
+    "description": "The TV replays didn't show it, but a still photograph published after the game shows that Bryant's key fumble should not have counted.",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/photo-shows-pat-bryant-down-by-contact-before-getting-back-up-and-fumbling",
+    "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/6fb3d81/2147483647/strip/true/crop/5653x3180+0+398/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2Fc0%2F6bff8f5c408aab54443030f8c00e%2F2310751229.jpg",
+    "publishedAt": "2026-12-26T10:14:26Z",
+    "content": "Broncos wide receiver Pat Bryants crucial fumble at the end of the Christmas Day loss to the Bills came after the play should have been blown dead. Although the on-field officials, the league replay \u2026 [+1827 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NBCSports.com"
+    },
+    "author": "Kurt Helin",
+    "title": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James were winners - NBC Sports",
+    "description": "In the Christmas spirit, we go heavy on winners, like Boston and Chet Holmgren's coat.",
+    "url": "https://www.nbcsports.com/nba/news/winners-losers-from-nba-christmas-day-victor-wembanyama-lebron-james-were-winners",
+    "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/485f574/2147483647/strip/true/crop/5326x2996+0+278/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa6%2Fce%2F66244cc241c3b2f1dd9874ab4f8b%2F2311697565.jpg",
+    "publishedAt": "2026-12-26T07:50:31Z",
+    "content": "Christmas is a showcase day for the NBA, so lets break down who the big winners and losers were from the five games. In the spirit of Christmas, well focus on the winners.\r\nWinner: Victor Wembanyama \u2026 [+4030 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Field Gulls"
+    },
+    "author": "Mookie Alexander",
+    "title": "How Jaxon Smith-Njigba made more NFL history against the Rams - Field Gulls",
+    "description": "Smith-Njigba is proving to be the NFL\u2019s ultimate cheat code at wide receiver.",
+    "url": "https://www.fieldgulls.com/seattle-seahawks-game-analysis/183382/seahawks-jaxon-smith-njigba-made-more-nfl-history-vs-rams",
+    "urlToImage": "https://platform.fieldgulls.com/wp-content/uploads/sites/81/2026/12/gettyimages-2311733850.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "publishedAt": "2026-12-26T07:35:00Z",
+    "content": "The push for Seattle Seahawks receiver Jaxon Smith-Njigba to surpass Calvin Johnsons all-time single season mark for receiving yards will come down to the wire, but that doesnt mean JSN hasnt done th\u2026 [+2106 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "CBS Sports"
+    },
+    "author": "Carter Bahns",
+    "title": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East? - CBS Sports",
+    "description": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
+    "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
+    "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/24/e666057c-404c-4494-8c3a-7f575187a98f/thumbnail/1200x675/cb5492cfc02b717e3e04067b94f5b2fb/gettyimages-2308163631-1.jpg",
+    "publishedAt": "2026-12-26T06:35:00Z",
+    "content": "As we recover from a loaded Christmas Day NFL slate, we shouldn't forget that we have even more marquee matchups on deck. None is bigger than the monumental battle between the\u00a0San Francisco 49ers\u00a0and\u2026 [+9648 chars]"
+   },
+   {
+    "source": {
+     "id": "espn",
+     "name": "ESPN"
+    },
+    "author": "Sarah Barshop",
+    "title": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall - ESPN",
+    "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+    "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss",
+    "urlToImage": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764257_1024x576_16%2D9.jpg",
+    "publishedAt": "2026-12-26T06:14:00Z",
+    "content": "SEATTLE -- After the Rams' Christmas Day defeat left Los Angeles on the brink of playoff elimination, coach Sean McVay blamed himself for the call on a game-changing fourth-down play.\r\nOn Friday nigh\u2026 [+2002 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Sports Illustrated"
+    },
+    "author": "Gilberto Manzano",
+    "title": "NFL Week 16 Good, Bad and Ugly: Seahawks Are Peaking, Rams Are Cooked - Sports Illustrated",
+    "description": "Seattle likely ended L.A.\u2019s season for the second year in a row. Plus, Josh Allen vs. Bo Nix delivered, a cheap shot in Chicago and more.",
+    "url": "https://www.si.com/nfl/nfl-week-16-good-bad-ugly-bears-toughness-christmas-day",
+    "urlToImage": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_125,w_2964,h_1667/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01marbgchrdaa17w8q7v.jpg",
+    "publishedAt": "2026-12-26T05:01:44Z",
+    "content": "Jump to a topic\r\n<ol><li>GOOD: Jaxon Smith-Njigba cant be contained</li><li>BAD: Sean McVay kills momentum with strange QB sneak\u00a0</li><li>UGLY: Rams are cooked after being heavy preseason Super Bowl \u2026 [+20139 chars]"
+   },
+   {
+    "source": {
+     "id": "bleacher-report",
+     "name": "Bleacher Report"
+    },
+    "author": "Doric Sam",
+    "title": "Gary Trent Jr. Lands Blazers Contract After Mutually Agreeing to Bucks Release - Bleacher Report",
+    "description": "The Milwaukee Bucks and veteran guard Gary Trent Jr. have parted ways after the NBA found the team guilty of salary cap circumvention, and he has quickly found a new home.",
+    "url": "https://bleacherreport.com/articles/25547531-gary-trent-jr-lands-blazers-contract-after-mutually-agreeing-bucks-release",
+    "urlToImage": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310768977_large_cropped.jpg?w=1120&h=630",
+    "publishedAt": "2026-12-26T04:09:40Z",
+    "content": "The Milwaukee Bucks and veteran guard Gary Trent Jr. have parted ways after the NBA found the team guilty of salary cap circumvention, and he has quickly found a new home.\r\nThe Portland Trail Blazers\u2026 [+1828 chars]"
+   },
+   {
+    "source": {
+     "id": "espn",
+     "name": "ESPN"
+    },
+    "author": "Dave McMenamin",
+    "title": "Bronny James defends LeBron, bests dad in NBA's first father-son duel - ESPN",
+    "description": "Bronny James got the best of LeBron in the NBA's first father-son duo to play against one another after successfully defending the elder James' fadeaway jumper.",
+    "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+    "urlToImage": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764238_1024x576_16%2D9.jpg",
+    "publishedAt": "2026-12-26T03:17:00Z",
+    "content": "LOS ANGELES -- While the Philadelphia 76ers' 126-104 win Friday over the Los Angeles Lakers didn't take on the look of an NBA Finals preview with Luka Doncic and Joel Embiid unavailable because of in\u2026 [+4195 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NBCSports.com"
+    },
+    "author": "Mike Florio",
+    "title": "Brian Schottenheimer admits \"scout team packet\" of Jaguars plays was left on bench before Frisco Bowl - NBC Sports",
+    "description": "At a time when the status of Cowboys coach Brian Schottenheimer is undecided at best, someone on his staff got sloppy.",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-admits-scout-team-packet-of-jaguars-plays-was-left-on-bench-before-frisco-bowl",
+    "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/79e34d1/2147483647/strip/true/crop/7283x4097+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F44%2F79%2Fcf8fd3134cdfa35872c5881228ab%2F2310694971.jpg",
+    "publishedAt": "2026-12-26T02:15:31Z",
+    "content": "At a time when the status of Cowboys coach Brian Schottenheimer is undecided at best, someone on his staff got sloppy.\r\nOn Friday, coach Brian Schottenheimer admitted that a scout team packet of the \u2026 [+694 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "RotoBaller"
+    },
+    "author": "Joey Pollizze",
+    "title": "Fantasy Football Start 'Em, Sit 'Em for Week 16 (2026) - RotoBaller",
+    "description": "Fantasy football Start 'Em, Sit 'Em and lineup advice for all 2026 Week 16 matchups. Joey analyzes in-depth Week 16 matchups via game-by-game breakdowns.",
+    "url": "https://www.rotoballer.com/fantasy-football-start-em-sit-em-for-week-16-2026/2029640",
+    "urlToImage": "https://www.rotoballer.com/wp-content/uploads/2025/12/Cameron-Ward-fantasy-football-rankings-draft-sleeers-NFL-injury-news-icon-rotoballer-1220x813.jpg",
+    "publishedAt": "2026-12-26T01:28:00Z",
+    "content": "Fantasy football Start 'Em, Sit 'Em and lineup advice for all 2026 Week 16 matchups. Joey analyzes in-depth Week 16 matchups via game-by-game breakdowns.\r\nWelcome, RotoBallers, to our weekly Start 'e\u2026 [+33279 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Rochester Democrat and Chronicle"
+    },
+    "author": "Ryan Miller",
+    "title": "Bills playoff picture: Buffalo can clinch No. 1 seed if Cowboys beat Jaguars - Democrat and Chronicle",
+    "description": "The Bills beat the Broncos on Christmas Day. Now Buffalo can clinch the AFC's No. 1 seed if the Cowboys beat or tie the Jaguars in Week 16.",
+    "url": "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/25/bills-playoff-picture-cowboys-jaguars-number-one-seed/93379965007/",
+    "urlToImage": "https://www.democratandchronicle.com/gcdn/authoring/authoring-images/2026/12/26/PROC/93379985007-20261225-t-224403-z-494897727-mt-1-usatoday-30661931-rtrmadp-3-nflbuffalobillsatdenverbroncos.JPG?crop=4178,2352,x2,y214&width=3200&height=1802&format=pjpg&auto=webp",
+    "publishedAt": "2026-12-26T01:24:00Z",
+    "content": "The Buffalo Bills got what they wanted for Christmas.\r\nNow they need a little help from the Dallas Cowboys.\r\nBuffalo moved within one game of clinching the AFC's No. 1 seed, a first-round bye and hom\u2026 [+4113 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "ChicagoBears.com"
+    },
+    "author": null,
+    "title": "FULL HIGHLIGHTS: Bears' Christmas Day victory over Packers - Chicago Bears",
+    "description": "<p>Watch complete game highlights from the Bears' 21-19 Week 16 victory over the Green Bay Packers at Soldier Field.</p>",
+    "url": "https://www.chicagobears.com/video/full-highlights-bears-christmas-day-victory-over-packers",
+    "urlToImage": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/m3itblguayfzfwsktoki",
+    "publishedAt": "2026-12-26T01:10:22Z",
+    "content": "Dec 25, 2026\r\nRunning back D'Andre Swift recorded 80 total yards and two touchdowns, tying him for the single-season franchise record with 14, in the Bears' 21-19 Christmas Day victory over the Packe\u2026 [+2 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Yahoo Entertainment"
+    },
+    "author": "Kari Anderson",
+    "title": "Bills receiver DJ Moore limps off field, returns to catch game-winning touchdown vs. Broncos - Yahoo Sports",
+    "description": "Moore appeared to injure his left knee in the third quarter, but later returned and wrangled in an incredible go-ahead touchdown that gave Buffalo the win.",
+    "url": "https://sports.yahoo.com/nfl/article/bills-receiver-dj-moore-limps-off-field-returns-to-catch-game-winning-touchdown-vs-broncos-005933670.html",
+    "urlToImage": "https://s.yimg.com/lo/mysterio/api/90c566e0b3b2711f70aa4e242fdd8676e699ca2a1f3b8e16c68cbca9cb9feaaf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fb759c170-2fcf-4923-9e15-48f29215cac4",
+    "publishedAt": "2026-12-26T00:59:00Z",
+    "content": "Buffalo Bills wide receiver DJ Moore had an up-and-down game Friday. Though Moore left Buffalo's Christmas Day matchup in the third quarter with an apparent knee injury, the receiver later returned a\u2026 [+2218 chars]"
+   }
+  ],
+  "technology": [
+   {
+    "source": {
+     "id": null,
+     "name": "Digitalfoundry.net"
+    },
+    "author": "William Judd",
+    "title": "Final Fantasy 7 Rebirth's New Path Tracing Mod Is Incredible - Digital Foundry",
+    "description": "A wakeup call for Square Enix?",
+    "url": "https://www.digitalfoundry.net/features/final-fantasy-7-rebirths-new-path-tracing-mod-is-incredible",
+    "urlToImage": "https://images.digitalfoundry.net/37f0dc0200066/1280x720.jpg",
+    "publishedAt": "2026-12-26T15:00:00Z",
+    "content": "Final Fantasy 7 Rebirth is an acclaimed game in a legendary series, but its dated Unreal Engine 4 underpinnings and some curious technical decisions meant that its lighting quality doesn't match the \u2026 [+5701 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Jalopnik"
+    },
+    "author": "Aidan Eckhardt",
+    "title": "12 James Bond Car Gadgets From Across Generations Of Film, Ranked From Most To Least Realistic - Jalopnik",
+    "description": "Many iconic James Bond car gadgets have proven less unrealistic over the years. Others, like a submarine car or one that turns invisible, are still ridiculous.",
+    "url": "https://www.jalopnik.com/2352727/james-bond-car-gadgets-across-generations-actors-film-most-to-least-realistic/",
+    "urlToImage": "https://www.jalopnik.com/img/gallery/12-james-bond-car-gadgets-from-across-generations-of-film-ranked-from-most-to-least-realistic/l-intro-1797537947.jpg",
+    "publishedAt": "2026-12-26T13:45:00Z",
+    "content": "The Aston Martin DB5 in \"Goldfinger,\" was stuffed to the gills with gadgets. We've covered a few already, and next up on the list is 007's trusty tire slasher. The Aston Martin DB5 is a thing of beau\u2026 [+1294 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "TrueAchievements"
+    },
+    "author": null,
+    "title": "Xbox Countdown Sale 2026: Games at their lowest-ever price - TrueAchievements",
+    "description": "This year's Xbox Countdown Sale is huge, and to help find the best bargains, we've listed all the games on sale at their lowest-ever price.",
+    "url": "https://www.trueachievements.com/news/xbox-countdown-sale-2026-games-at-their-lowest-ever-price",
+    "urlToImage": "https://www.trueachievements.com/imgs/182146/xbox-countdown-sale-2026-games-at-their-lowestever-price.jpg",
+    "publishedAt": "2026-12-26T13:40:07Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Nintendo Life"
+    },
+    "author": "Nile Bowie",
+    "title": "Feature: The Bittersweet Business Of Recalling Pok\u00e9mania - Nintendo Life",
+    "description": "Trying to find Pallet Town",
+    "url": "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
+    "urlToImage": "https://images.nintendolife.com/80bd8242ea231/1280x720.jpg",
+    "publishedAt": "2026-12-26T13:00:00Z",
+    "content": "Image: Nile Bowie / Nintendo Life\r\n2026 marked three decades of Pocket Monsters. To cap off our Pok\u00e9mon 30th anniversary coverage for the year, Nile takes us back to the very beginning...\r\nWhen I thi\u2026 [+5350 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Pure Xbox"
+    },
+    "author": "Fraser Gilbert",
+    "title": "These Six Games Are Coming To Xbox Next Week (December 28-31) - Pure Xbox",
+    "description": "The final new releases of 2026",
+    "url": "https://www.purexbox.com/news/2026/12/these-six-games-are-coming-to-xbox-next-week-december-28-31",
+    "urlToImage": "https://images.purexbox.com/5cf13d3686ce2/1280x720.jpg",
+    "publishedAt": "2026-12-26T13:00:00Z",
+    "content": "Welcome to your Xbox games roundup for December 28-31! It's obviously very quiet for new Xbox releases over the final few days of the year, but we do still have a few games bravely choosing to launch\u2026 [+2316 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Videocardz.com"
+    },
+    "author": null,
+    "title": "Gamer pulls an unexpected Christmas surprise from his Thermalright PSU - VideoCardz.com",
+    "description": "A Thermalright SFX power supply appears to have lost its entire 16-pin socket. The connector remained attached to the 600W cable.",
+    "url": "https://videocardz.com/newz/gamer-pulls-an-unexpected-christmas-surprise-from-his-thermalright-psu",
+    "urlToImage": "https://cdn.videocardz.com/1/2026/12/PSU-FAIL-GPU-CABLE.jpg",
+    "publishedAt": "2026-12-26T12:32:41Z",
+    "content": "We have covered plenty of incidents involving damaged 16-pin power connectors, but this one is a little different. A member of the Korean DCInside SFF community shared a photo of his power supply sho\u2026 [+1273 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Jalopnik"
+    },
+    "author": "Bront\u00eb Wieland",
+    "title": "7 Muscle Cars With 6-Cylinder Engines - Jalopnik",
+    "description": "Despite not having a V8, cars like the Buick GNX, Chevy Monte Carlo SS, Dodge Charger Sixpack, and V6 Mustangs and Camaros all deserve to be called muscle cars.",
+    "url": "https://www.jalopnik.com/2354968/muscle-cars-with-6-cylinder-engines/",
+    "urlToImage": "https://www.jalopnik.com/img/gallery/7-muscle-cars-with-6-cylinder-engines/l-intro-1798002342.jpg",
+    "publishedAt": "2026-12-26T12:05:00Z",
+    "content": "When the 1967 Chevy Camaro debuted, buyers could choose between six different V8s, but Chevrolet actually gave the base model a relatively modest 3.8-liter straight-6 only\u00a0capable of producing a pidd\u2026 [+1550 chars]"
+   },
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": null,
+    "title": "BMW design team helps develop stair-climbing AI wheelchair - Fox News",
+    "description": "PixelWerks says its AI electric wheelchair could climb stairs using robotic legs and LiDAR, reaching up to 50 miles per charge at 20 to 24 mph.",
+    "url": "https://www.foxnews.com/tech/bmw-design-team-helps-develop-stair-climbing-ai-wheelchair",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-BMW-design-team-helps-develop-stair-climbing-AI-wheelchair.jpg",
+    "publishedAt": "2026-12-26T12:01:10Z",
+    "content": "The same design studio behind some of BMW's vehicles is helping develop an AI wheelchair that could climb stairs and navigate uneven ground. An Arizona startup called PixelWerks recently unveiled pla\u2026 [+8546 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Timeextension.com"
+    },
+    "author": "Jack Yarwood",
+    "title": "'I Was Making Fixes Right Up Until the Deadline' - the Story of Hudson Soft's Bizarre Super Mario Bros. \"Spin-Off\" - Time Extension",
+    "description": "\"It was too much for the specs we had available, and I think it was hard to play\"",
+    "url": "https://www.timeextension.com/features/best-of-2026-i-was-making-fixes-right-up-until-the-deadline-the-story-of-hudson-softs-bizarre-super-mario-bros-spin-off",
+    "urlToImage": "https://images.timeextension.com/2c7b1792b9121/1280x720.jpg",
+    "publishedAt": "2026-12-26T12:00:00Z",
+    "content": "Image: Hudson Soft\r\nNo, you're not suffering from d\u00e9j\u00e0 vu we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy!\r\n\u2026 [+12376 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "autoevolution"
+    },
+    "author": "Razvan Calin",
+    "title": "Car Nut Finds Hidden Muscle Car Stash, Takes Home Challenger R/Ts, 1970 GTX, '67 Nova SS, and More - autoevolution",
+    "description": "Five classic Mopars, one Chevy Super Sport, and one Pontiac Firebird should keep him occupied for a while; he left behind a 1971 Mustang and a Dodge van",
+    "url": "https://www.autoevolution.com/news/car-nut-finds-hidden-muscle-car-stash-takes-home-challenger-r-ts-1970-gtx-67-nova-ss-and-more-280427.html",
+    "urlToImage": "https://s1.cdn.autoevolution.com/images/news/car-nut-finds-hidden-muscle-car-stash-takes-home-challenger-r-ts-1970-gtx-67-nova-ss-and-more-280427_1.jpg",
+    "publishedAt": "2026-12-26T11:10:03Z",
+    "content": "What\u2019s the most thrilling part of being a car addict? The wrenching? The endless hunt for parts? The discovery of decade-matured classics? The rescue? The anticipation before laying eyes on a mysteri\u2026 [+7185 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Financial Times"
+    },
+    "author": null,
+    "title": "The evolution of music mogul Lyor Cohen - Financial Times",
+    "description": "Former Def Jam boss says proliferation of AI-generated content could make musician-fan relationship more valuable",
+    "url": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6\\\\u003d1",
+    "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb224af67-9a41-4416-8a2e-e0f245b2bb4d.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
+    "publishedAt": "2026-12-26T11:00:09Z",
+    "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
+   },
+   {
+    "source": {
+     "id": "the-washington-post",
+     "name": "The Washington Post"
+    },
+    "author": "Violet Jira",
+    "title": "She sold her likeness to an AI firm \u2014 then watched her bot go viral - Yahoo",
+    "description": "California dancer and actress Courtney Goffney on what it\u2019s like to be the face of \u201cEmma,\u201d a viral AI avatar by Nuance Labs.",
+    "url": "https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/",
+    "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/WKOX2WL22NUXDFP4SH5YMCHSPM.jpeg&w=1440",
+    "publishedAt": "2026-12-26T11:00:00Z",
+    "content": "As more people turn to chatbots for everything from health advice to emotional support, some companies are giving artificial intelligence human faces and voices to match.\r\nCourtney Goffney, a 29-year\u2026 [+579 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "cleveland.com"
+    },
+    "author": "Cleveland.com",
+    "title": "Another rumor claims Apple will change iPhone to cut costs - Cleveland.com",
+    "description": null,
+    "url": "https://www.cleveland.com/news/2026/12/another-rumor-claims-apple-will-change-iphone-to-cut-costs.html",
+    "urlToImage": null,
+    "publishedAt": "2026-12-26T11:00:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": "wired",
+     "name": "Wired"
+    },
+    "author": "David Nield",
+    "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use - WIRED",
+    "description": "Level up your AI interactions, even if you\u2019re not on a paid Gemini plan.",
+    "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+    "urlToImage": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/191:100/w_1280,c_limit/GettyImages-2248947426.jpg",
+    "publishedAt": "2026-12-26T10:30:00Z",
+    "content": "You can transition Gems over to Skills yourself if you prefer, which gives you an opportunity to check they work properly. Head to Gemini on the web, then click Gems on the left. Next to one of the G\u2026 [+1575 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Neowin"
+    },
+    "author": "Neowin",
+    "title": "User finds an unnecessary Microsoft feature that blocks crucial Windows 11 update - Neowin",
+    "description": null,
+    "url": "https://www.neowin.net/news/user-discovers-an-unnecessary-microsoft-feature-breaks-windows-11-update-installs/",
+    "urlToImage": null,
+    "publishedAt": "2026-12-26T08:18:01Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Hackaday"
+    },
+    "author": "Tyler August",
+    "title": "WeAreAllScrewed Is The Fallout Simulator You Wish We Didn\u2019t Need - Hackaday",
+    "description": "Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to the point that [Brian McLoug\u2026",
+    "url": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
+    "urlToImage": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-\u2013-Nuclear-Fallout-Catastrophe-Simulator.png",
+    "publishedAt": "2026-12-26T03:00:00Z",
+    "content": "Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to the point that [Brian McLoughl\u2026 [+1707 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Gematsu"
+    },
+    "author": "Sal Romano",
+    "title": "Japanese game creators discuss 2027 ambitions - Gematsu",
+    "description": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators. The website interviewed 182 creators this year, several of which tease new titles and announ\u2026",
+    "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
+    "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/12/Famitsu-Creator-Interviews-2027_12-25-26.jpg",
+    "publishedAt": "2026-12-26T01:27:49Z",
+    "content": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators. The website interviewed 182 creators this year, several of which tease new titles and announce\u2026 [+12199 chars]"
+   },
+   {
+    "source": {
+     "id": "polygon",
+     "name": "Polygon"
+    },
+    "author": "Oli Welsh",
+    "title": "The 25 Best Switch 2 Games - Polygon.com",
+    "description": "The best Nintendo Switch 2 games include Zelda: Ocarina of Time, Fire Emblem: Fortune's Weave, and plenty more.",
+    "url": "https://www.polygon.com/best-switch-2-games-december-2026/",
+    "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-of-time-great-deku-tree-and-link.jpg?w=1600&h=900&fit=crop",
+    "publishedAt": "2026-12-26T00:24:00Z",
+    "content": "A year and a half in, the Switch 2's software lineup could scarcely be looking healthier. About the only games the console is lacking are a new 3D Mario platformer and an all-new Zelda. Meanwhile, Ni\u2026 [+8576 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "BGR"
+    },
+    "author": "Shahmeer Shahzad",
+    "title": "Which Windows Laptop Is The Equivalent To The M6 MacBook Pro? - BGR",
+    "description": "If you like the look of Apple's latest MacBook Pro but don't want to jump into Apple's ecosystem just yet, there are Windows equivalents you can look at.",
+    "url": "https://www.bgr.com/2353573/windows-laptop-equivalent-to-m6-macbook-pro/",
+    "urlToImage": "https://www.bgr.com/img/gallery/which-windows-laptop-is-the-equivalent-to-the-m6-macbook-pro/l-intro-1797900142.jpg",
+    "publishedAt": "2026-12-25T23:47:00Z",
+    "content": "In terms of performance, the Zenbook A16's 18-core Snapdragon X2 Elite Extreme (X2E-96-100 variant) chipset mirrors the 12-core M6 chip. A Geekbench 6 test by Nanoreview shows the X2 is 9% faster in \u2026 [+1402 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "ComicBook.com"
+    },
+    "author": "Tyler Fischer",
+    "title": "Bethesda First-Person Shooter Free for 24 Hours - ComicBook.com",
+    "description": "A Bethesda first-person shooter game is free to download and keep, but only for roughly the next 24 hours.",
+    "url": "http://comicbook.com/gaming/news/bethesda-free-game-first-person-shooter-december-25/",
+    "urlToImage": "https://comicbook.com/wp-content/uploads/sites/4/2025/02/b-e-t-h-e-s-d-a.png?resize=2000,1125",
+    "publishedAt": "2026-12-25T23:02:40Z",
+    "content": "A Bethesda first-person shooter from 2021 is free for 24 hours. Bethesda is primarily known for the games it makes through its in-house studio, Bethesda Game Studios, which makes The Elder Scrolls an\u2026 [+2340 chars]"
+   }
+  ],
+  "general": [
+   {
+    "source": {
+     "id": "cnn",
+     "name": "CNN"
+    },
+    "author": "Rupert Neate",
+    "title": "Two crowd crushes at Christmas events in Nigeria leave dozens dead - CNN",
+    "description": "At least 39 people have been killed in crowd crushes at Christmas gatherings in Nigeria in the past two days, local authorities said.",
+    "url": "https://www.cnn.com/2026/12/26/africa/nigeria-christmas-crowd-crush-intl",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-26t131553z-1784145376-rc2pfpabfgkr-rtrmadp-3-nigeria-crush.jpg?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2026-12-26T16:05:05Z",
+    "content": "At least 39 people have been killed in crowd crushes at Christmas gatherings in Nigeria in the past two days, local authorities said.\r\nA stampede in the southern city of Calabar killed at least 19 pe\u2026 [+1586 chars]"
+   },
+   {
+    "source": {
+     "id": "politico",
+     "name": "Politico"
+    },
+    "author": "Daniel Miller",
+    "title": "'It\u2019s a dire situation right now': Raman's Hollywood challenge - Politico",
+    "description": "Nithya Raman made reinvigorating Hollywood a focus of her campaign for Los Angeles mayor. It\u2019s unclear how much difference she can make.",
+    "url": "https://www.politico.com/news/2026/12/26/raman-mayor-hollywood-01228081",
+    "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F5e%2Fbf%2F4ec969714a01a8a45b6aa76dcff5%2Fgettyimages-2302412959.jpg",
+    "publishedAt": "2026-12-26T16:00:00Z",
+    "content": "LOS ANGELES Hollywoods recent box office comeback has been the hit the business needed. But for many of the people who make the movies and TV shows here, the industry remains in crisis.\r\nRattled by a\u2026 [+553 chars]"
+   },
+   {
+    "source": {
+     "id": "the-wall-street-journal",
+     "name": "The Wall Street Journal"
+    },
+    "author": "WSJ",
+    "title": "Rich Retirees Are Flooding This Florida Town\u2014and Pricing Out Workers - WSJ",
+    "description": null,
+    "url": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0",
+    "urlToImage": null,
+    "publishedAt": "2026-12-26T15:00:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": "associated-press",
+     "name": "Associated Press"
+    },
+    "author": "Koral Saeed, Hamza Fahmy",
+    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news - AP News",
+    "description": "Health officials say Israeli fire has killed at least four people in Gaza. Two Palestinian men were shot and a 12-year-old girl was wounded. Two others died in a strike on a refugee camp. Israel's military claims they were militants posing an immediate threat\u2026",
+    "url": "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-26-december-2026-d7a6af6987eec5bfa5d93818ef3c0b5a",
+    "urlToImage": "https://dims.apnews.com/dims4/default/0d1b287/2147483647/strip/true/crop/8640x5760+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F13%2Fac%2F5f24f180d885c674d96dc9bb6c90%2F4494c9beea874dd58ff81ce9a807fecc",
+    "publishedAt": "2026-12-26T14:50:00Z",
+    "content": "Israeli fire killed at least four people in Gaza, bringing to at least 81 the number of Palestinians killed since Gadi Eisenkot became prime minister on Dec. 10, the territorys Health Ministry said. \u2026 [+5325 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Rolling Stone"
+    },
+    "author": "John DeVore",
+    "title": "Dirty Harry Was a Pre-Fox News Hero for an Uneasy Nation - Rolling Stone",
+    "description": "Clint Eastwood's Dirty Harry movies aren't the actor's best, but they're the best movies about a right-wing kook.",
+    "url": "http://www.rollingstone.com/tv-movies/tv-movie-features/dirty-harry-conservative-values-police-1235683452/",
+    "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/12/Dirty-Harry-and-Poilitics.jpg?w=1600&h=900&crop=1",
+    "publishedAt": "2026-12-26T13:24:56Z",
+    "content": "Hamlet has his soliloquies. So does Inspector Harold Francis \u201cDirty Harry\u201d Callahan of the San Francisco Police Department:\u00a0\r\n\u201cI know what you\u2019re thinking. \u2018Did he fire six shots or only five?\u2019 Well,\u2026 [+12494 chars]"
+   },
+   {
+    "source": {
+     "id": "newsweek",
+     "name": "Newsweek"
+    },
+    "author": "Joe Edwards",
+    "title": "Map Shows Where Millions Could Be Hit By Bomb Cyclone Days After Christmas - Newsweek",
+    "description": "A \"major coastal storm\" could bring heavy rain, snow, strong winds and flooding as forecasters expect more severe weather to hit.",
+    "url": "https://www.newsweek.com/map-shows-where-millions-could-be-hit-by-bomb-cyclone-days-after-christmas-12874912",
+    "urlToImage": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2311556987.jpg?w=1200&crop=1",
+    "publishedAt": "2026-12-26T13:09:00Z",
+    "content": "A powerful storm may develop into a bomb cyclone, forecasters have said, bringing the threat of heavy rain, snow, damaging winds and flooding just days after Christmas.\r\nThe latest forecasts follow s\u2026 [+3365 chars]"
+   },
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": null,
+    "title": "More Americans die of heart attacks on these 3 holiday dates, research shows - Fox News",
+    "description": "Heart attack deaths peak around the holidays, with the American Heart Association reporting cardiac deaths highest on Dec. 25, Dec. 26 and Jan. 1.",
+    "url": "https://www.foxnews.com/health/more-americans-die-heart-attacks-3-holiday-dates-research-shows",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/man-with-chest-pain.jpg",
+    "publishedAt": "2026-12-26T13:00:37Z",
+    "content": "Heart disease has long been the leading cause of death among Americans, and more people die from heart attacks during the last days of December than at any other time of year, according to the Americ\u2026 [+7438 chars]"
+   },
+   {
+    "source": {
+     "id": "usa-today",
+     "name": "USA Today"
+    },
+    "author": "Charles Singh",
+    "title": "I ranked the 5 most reliable SUVs of 2026. What's No. 1? - USA Today",
+    "description": "After testing SUVs throughout 2026, I ranked five models I'd recommend for reliability, durability and long-term ownership.",
+    "url": "https://www.usatoday.com/story/cars/shopping/best/2026/12/26/most-reliable-suvs-2026-ranked/93362440007/",
+    "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2025/12/04/PNAS/87608299007-2026-toyota-sequoia.jpg?crop=1799,1011,x60,y0&width=1799&height=1011&format=pjpg&auto=webp",
+    "publishedAt": "2026-12-26T12:01:00Z",
+    "content": "In July, we ranked the best vehicles of 2026 up to that point. As the new year approaches, USA TODAY Cars is rolling out our final best vehicles of 2026 lists for key vehicle classes and segments.\r\nD\u2026 [+4383 chars]"
+   },
+   {
+    "source": {
+     "id": "nbc-news",
+     "name": "NBC News"
+    },
+    "author": "Freddie Clayton",
+    "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires - NBC News",
+    "description": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
+    "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+    "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/AP26359481498546-7604e8.jpg",
+    "publishedAt": "2026-12-26T11:17:02Z",
+    "content": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefire ended late Friday, prompting urgent warnings across the country and dashing faint hopes that the first of three Christmas truces\u2026 [+5916 chars]"
+   },
+   {
+    "source": {
+     "id": "the-washington-post",
+     "name": "The Washington Post"
+    },
+    "author": "Violet Jira",
+    "title": "She sold her likeness to an AI firm \u2014 then watched her bot go viral - Yahoo",
+    "description": "California dancer and actress Courtney Goffney on what it\u2019s like to be the face of \u201cEmma,\u201d a viral AI avatar by Nuance Labs.",
+    "url": "https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/",
+    "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/WKOX2WL22NUXDFP4SH5YMCHSPM.jpeg&w=1440",
+    "publishedAt": "2026-12-26T11:00:00Z",
+    "content": "As more people turn to chatbots for everything from health advice to emotional support, some companies are giving artificial intelligence human faces and voices to match.\r\nCourtney Goffney, a 29-year\u2026 [+579 chars]"
+   },
+   {
+    "source": {
+     "id": "associated-press",
+     "name": "Associated Press"
+    },
+    "author": null,
+    "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died - AP News",
+    "description": "Boko Haram has attacked Chadian soldiers, killing 56 and wounding 145 others. The attack happened Thursday in the Lake Chad region when gunmen stormed a military patrol, according to an army spokesperson. It was one of the deadliest attacks against Chad's mil\u2026",
+    "url": "https://apnews.com/article/chad-boko-haram-soldiers-killed-7d6c29d23b1cfffc204b7e7ec250dc31",
+    "urlToImage": "https://dims.apnews.com/dims4/default/8b6c4de/2147483647/strip/true/crop/2000x1333+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Ff7%2F8d%2F665debf218ab2bc2d8482bc1d485%2F85735fd7895449cca4580f21ad7a6100",
+    "publishedAt": "2026-12-26T10:33:00Z",
+    "content": "NDJAMENA, Chad (AP) An attack by the Muslim militant group Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said. \r\nThe attack occurred Thursday in the Lake Chad reg\u2026 [+1313 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "NPR"
+    },
+    "author": "Danielle Kurtzleben",
+    "title": "Ahead of 2028, Vance navigates the VP trap - NPR",
+    "description": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+    "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3197+0+296/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg",
+    "publishedAt": "2026-12-26T10:00:00Z",
+    "content": "If you pay close attention to JD Vance's recent speeches, you know that the vice president has been working on his comedy bits.\r\nJust after the midterm elections, for example, he tried to find the la\u2026 [+5607 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Motley Fool"
+    },
+    "author": "Daniel Sparks",
+    "title": "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now - The Motley Fool",
+    "description": "SpaceX's massive investments in computing power could pay off nicely, but investors are already paying a hefty premium for the stock.",
+    "url": "https://www.fool.com/investing/2026/12/26/prediction-this-is-where-spacex-shares-will-trade-2-years-from-now/",
+    "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ffa223dbf29d09693cbc24357a80a17ab367e6827-2560x1707.jpg&w=1200&op=resize",
+    "publishedAt": "2026-12-26T09:19:01Z",
+    "content": "SpaceX's massive investments in computing power could pay off nicely, but investors are already paying a hefty premium for the stock.\r\nByDaniel SparksDec 26, 2026 at 4:19AM EST\r\nKey Points\r\n<ul><li>S\u2026 [+6257 chars]"
+   },
+   {
+    "source": {
+     "id": "usa-today",
+     "name": "USA Today"
+    },
+    "author": "Janet Loehrke",
+    "title": "Respiratory illnesses rise ahead of New Year: See where - USA Today",
+    "description": "Respiratory illnesses are picking up across the U.S. as we head into the new year. Find out if your state is seeing an increase.",
+    "url": "https://www.usatoday.com/story/graphics/2026/12/26/flu-covid-19-and-rsv-cases-see-maps/93331124007/",
+    "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/21/USAT/93337809007-usatgraphics-repiratoryillnesses.png?crop=3554,1997,x108,y0&width=3200&height=1799&format=pjpg&auto=webp",
+    "publishedAt": "2026-12-26T09:01:00Z",
+    "content": "Winter brings more than just cold weather. Respiratory illnesses like the flu and COVID-19 tend to spread more easily as people gather indoors, especially during the holidays. Cold, dry air can also \u2026 [+3021 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Internet"
+    },
+    "author": "The Hacker News",
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs - The Hacker News",
+    "description": "Nexi says attackers stole card data linked to about 42,000 transactions and accessed CVV numbers in a small number of cases.",
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
+    "publishedAt": "2026-12-26T08:47:00Z",
+    "content": null
+   },
+   {
+    "source": {
+     "id": "fox-news",
+     "name": "Fox News"
+    },
+    "author": null,
+    "title": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas - Fox News",
+    "description": "A deported migrant faces a warrant in the fatal Spring, Texas hit-and-run that killed a father of four, and his wife and daughter face charges.",
+    "url": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas",
+    "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/rosalinda-vazquez-david-vazquez-solis-josephine-popoca.jpg",
+    "publishedAt": "2026-12-26T07:30:24Z",
+    "content": "A previously deported illegal migrant is wanted in a fatal hit-and-run that killed a 32-year-old father of four in Spring, Texas. Authorities have also arrested his wife and daughter for allegedly he\u2026 [+2416 chars]"
+   },
+   {
+    "source": {
+     "id": null,
+     "name": "Deadline"
+    },
+    "author": "Nellie Andreeva",
+    "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint - Deadline",
+    "description": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post.",
+    "url": "http://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
+    "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/FrancescaEastwood-Clint.jpg?w=1024",
+    "publishedAt": "2026-12-26T06:50:00Z",
+    "content": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post. \r\nIn her first public statement following Clint Eastwood\u2019s death \u2026 [+829 chars]"
+   },
+   {
+    "source": {
+     "id": "espn",
+     "name": "ESPN"
+    },
+    "author": "Sarah Barshop",
+    "title": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall - ESPN",
+    "description": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
+    "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss",
+    "urlToImage": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764257_1024x576_16%2D9.jpg",
+    "publishedAt": "2026-12-26T06:14:00Z",
+    "content": "SEATTLE -- After the Rams' Christmas Day defeat left Los Angeles on the brink of playoff elimination, coach Sean McVay blamed himself for the call on a game-changing fourth-down play.\r\nOn Friday nigh\u2026 [+2002 chars]"
+   }
+  ]
+ }
+}
