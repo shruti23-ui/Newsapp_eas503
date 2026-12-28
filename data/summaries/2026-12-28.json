@@ -1,0 +1,29 @@
+{
+ "clusters": [
+  {
+   "title": "Entertainment and Celebrity Updates",
+   "summary": "The entertainment world mourns losses and celebrates holiday moments with various star updates and film news. Notable box office performances and posthumous tributes highlight the latest in pop culture."
+  },
+  {
+   "title": "Scientific Discoveries and Space Exploration",
+   "summary": "Researchers and astronomers have unveiled major findings, ranging from distant space structures to historical artifacts on Earth. NASA missions and deep-space observations continue to expand our understanding of the universe."
+  },
+  {
+   "title": "Health, Wellness, and Medical Research",
+   "summary": "Recent health reports cover disease outbreaks, dietary tips, and advancements in medical treatments. Experts are sharing vital guidance on dementia prevention, heart health, and managing seasonal illnesses."
+  },
+  {
+   "title": "NFL and Sports Action",
+   "summary": "Week 16 of the NFL season brings crucial matchups, playoff scenarios, and injury updates for teams battling down the stretch. College football and international sports also see shifting rosters and coaching news."
+  },
+  {
+   "title": "Technology, Gaming, and Gadgets",
+   "summary": "The tech and gaming sectors are buzzing with hardware rumors, emulator updates, and new product announcements. Industry developments highlight everything from AI integrations to upcoming console software."
+  },
+  {
+   "title": "Global News, Politics, and Weather",
+   "summary": "International tensions flare as military actions and political warnings emerge involving Cuba and the Middle East. Meanwhile, the East Coast braces for a powerful nor'easter threatening severe weather conditions."
+  }
+ ],
+ "global_summary": "Today's news spans a diverse array of developments, highlighted by international political tensions, severe weather warnings, and ongoing scientific breakthroughs. In entertainment and sports, fans are tracking weekend box office results alongside critical NFL matchups as the season heats up. Meanwhile, advancements in technology and health research continue to shape future consumer trends and medical understandings."
+}
