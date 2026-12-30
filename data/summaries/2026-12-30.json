@@ -1,0 +1,29 @@
+{
+ "clusters": [
+  {
+   "title": "Entertainment & Pop Culture",
+   "summary": "Recent developments in television, cinema, and celebrity news include record-breaking viewership for HBO's Harry Potter series and ongoing box office updates for 'Avengers: Doomsday.' Additionally, various celebrity announcements, relationship updates, and passing tributes have captured public attention."
+  },
+  {
+   "title": "Health & Medical News",
+   "summary": "Health officials are addressing rising concerns as measles cases surge toward 10,000 in the U.S. alongside climbing winter rates of flu, COVID-19, and RSV. Meanwhile, new medical studies highlight innovative Alzheimer\u2019s blood tests and discuss potential risks tied to common drugs and sugar substitutes."
+  },
+  {
+   "title": "Science & Space Exploration",
+   "summary": "Scientific achievements feature new astronomical discoveries, lunar satellite network proposals by SpaceX, and radio bursts detected from distant planet Beta Pictoris b. Researchers also continue to analyze unique data ranging from deep-core earth pressure experiments to feline vocalization models."
+  },
+  {
+   "title": "Sports Updates & NFL Action",
+   "summary": "As Week 17 of the NFL season approaches, playoff scenarios and injury reports are dominating sports headlines alongside college football bowl game predictions. In other sports news, major coaching changes, player trades, and upcoming Hall of Fame voting announcements are making waves."
+  },
+  {
+   "title": "Technology & AI Developments",
+   "summary": "The tech industry faces ongoing scrutiny and changes regarding artificial intelligence, including security breaches involving Google's Gemini AI model code and fingerprint module removals by Anthropic. Other hardware leaks, software updates, and gaming news continue to shape the digital landscape."
+  },
+  {
+   "title": "Global Politics & Current Events",
+   "summary": "Political headlines focus on international developments, including upcoming U.S. House votes on Cuba war powers resolutions and local budget agreements in Chicago. Severe weather events and ongoing diplomatic challenges also remain top of mind globally."
+  }
+ ],
+ "global_summary": "Today's news spans a wide range of developments, highlighted by major entertainment milestones, shifting sports landscapes as the NFL regular season concludes, and ongoing health concerns regarding rising respiratory illnesses and measles cases. In technology and science, discussions center on artificial intelligence security, space exploration advancements, and new astronomical discoveries. Meanwhile, political and global updates cover legislative votes, international affairs, and severe winter weather across various regions."
+}
